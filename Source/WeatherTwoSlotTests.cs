@@ -1,0 +1,37 @@
+﻿using System;using System.IO;using System.Linq;using System.Threading;using System.Web.Script.Serialization;using System.Drawing;
+namespace DeviceDesk {
+ internal static class WeatherTwoSlotTests {
+  static void Check(bool ok,string text){if(!ok)throw new IOException("Weather two slots: "+text);}
+  static WeatherStatus Status(WeatherDisplay service){return (WeatherStatus)service.Execute(new WeatherRequest{Action="status"});}
+  static WeatherStatus Update(WeatherDisplay service){service.DrainTest();return Status(service);}
+  internal static void Run(string directory){
+   Check(WeatherTiles.Count(0)==1&&WeatherTiles.Count(1)==1&&WeatherTiles.Count(2)==2,"legacy count defaults to one");
+   var serializer=new JavaScriptSerializer();var time=new DateTime(2026,11,24,10,0,0,DateTimeKind.Utc);var location=WeatherData.Presets[2];var reading=new WeatherReading{Schema=2,LocationKey=WeatherData.Key(location),CurrentTime="2026-11-24T19:00",Temperature=18,Code=2,Rain=30,Humidity=65,Uv=2.4,WindMps=3.5,Hours=Enumerable.Range(0,30).Select(i=>new WeatherHour{Time=new DateTime(2026,11,24,19,0,0).AddHours(i).ToString("yyyy-MM-dd'T'HH:mm"),Code=i%2==0?0:61,Temperature=18-i/4,Rain=30}).ToArray()};
+   var appearance=new WeatherConfig{Location=location,SlotCount=2,SecondSlot=1,BackgroundColor="#000000",BackgroundOpacity=40};
+   foreach(string view in new[]{"current","humidity","uv","wind","forecast3","forecast6"}){appearance.View=view;var images=WeatherTiles.Images(appearance,reading);Check(images.Length==2&&images.All(p=>p.Length==142*148*4&&p[3]==102),"two images and alpha for "+view);var fronts=WeatherTiles.Images(appearance,reading,true);Check(fronts.All(p=>p[3]==0),"foreground remains transparent");Check(!images[0].SequenceEqual(images[1]),"distinct contents "+view);}
+   appearance.View="current";var pair=WeatherTiles.Images(appearance,reading);using(var sample=new Bitmap(300,148))using(var g=Graphics.FromImage(sample)){g.Clear(Color.FromArgb(20,15,55));using(var a=WeatherMore.Bitmap(pair[0]))using(var b=WeatherMore.Bitmap(pair[1])){g.DrawImageUnscaled(a,0,0);g.DrawImageUnscaled(b,158,0);}sample.Save(Path.Combine(directory,"weather-two-slots.png"));}
+   int writes=0,clears=0,fetches=0,reads=0;bool failSecond=false;int blocked=-1;var slotsWritten=new System.Collections.Generic.List<int>();
+   var current=new DisplayResult{Success=true,Device="KB7",Profile=0,ActiveProfile=0,EndpointId="0000000000000001",Raw="initial",KeysRaw=Convert.ToBase64String(new byte[584]),Pages=Enumerable.Range(0,3).Select(_=>Enumerable.Repeat(254,12).ToArray()).ToArray()};
+   Func<DisplayRequest,DisplayResult> device=q=>{if(q.Action=="read"){reads++;return serializer.Deserialize<DisplayResult>(serializer.Serialize(current));}Check(q.Baseline==current.Raw&&q.KeyBaseline==current.KeysRaw,"guard every write");if(q.Action=="icon"&&q.Slot==1&&failSecond)return new DisplayResult{Success=false,Error="simulated second image failure"};var next=serializer.Deserialize<DisplayResult>(serializer.Serialize(current));var keys=Convert.FromBase64String(next.KeysRaw);int at=6+(q.Page*12+q.Slot)*16;if(q.Action=="write"){Check(q.Widget==0&&q.Slot==1,"only retired weather slot cleared");clears++;Array.Clear(keys,at,16);next.Pages[q.Page][q.Slot]=0;}else{Check(q.Action=="icon"&&q.KeepCurrentPage&&!q.RedrawAfterIcon,"targeted refresh");writes++;slotsWritten.Add(q.Slot);keys[at+2]=1;keys[at+3]=11;keys[at+4]=(byte)(q.Slot+1);next.Pages[q.Page][q.Slot]=DisplayTransaction.CustomWidget("KB7");}next.KeysRaw=Convert.ToBase64String(keys);next.Raw="layout-"+writes+"-"+clears;current=next;return next;};
+   Func<WeatherLocation,WeatherReading> network=p=>{fetches++;var value=serializer.Deserialize<WeatherReading>(serializer.Serialize(reading));value.FetchedAt=time.ToString("o");return value;};
+   string folder=Path.Combine(directory,"two-slot-fixture-"+Guid.NewGuid().ToString("N"));Directory.CreateDirectory(folder);string file=Path.Combine(folder,"weather.json");
+   try{using(var gate=new SemaphoreSlim(1,1))using(var service=new WeatherDisplay(gate,c=>c.Slot==blocked,file,device,network,()=>time)){
+    Func<int,WeatherRequest> request=count=>new WeatherRequest{Action="save",Location=location,Profile=0,Page=0,Slot=0,SlotCount=count,SecondSlot=count==2?(int?)1:null,BackgroundColor="#000000",Auto=false};
+    service.Execute(request(2));Check(writes==0&&fetches==0,"save has no transfer or network");Check(service.Reserves(new WeatherConfig{EndpointId=current.EndpointId,Profile=0,Page=0,Slot=1}),"second slot reserved against calendar");
+    var state=Update(service);Check(state.Config.Error==null&&writes==2&&fetches==1&&state.PreviewTiles.Length==2&&state.ForegroundTiles.Length==2,"one fetch, two tiles");int beforeReads=reads;Update(service);Check(writes==2&&fetches==1&&reads==beforeReads,"unchanged pair skips all hardware IO");
+    time=time.AddHours(1);reading.WindMps=4.2;Update(service);Check(writes==3&&slotsWritten.Last()==1&&fetches==2,"only changed details transferred");
+    time=time.AddHours(1);reading.Temperature++;Update(service);Check(writes==4&&slotsWritten.Last()==0,"only changed weather transferred");
+    time=time.AddHours(1);reading.Temperature++;reading.Humidity=70;failSecond=true;var auto=request(2);auto.Auto=true;service.Execute(auto);state=Update(service);Check(writes==5&&!state.Config.Auto&&state.Config.Error!=null,"partial pair failure stops auto and retains first progress");
+    failSecond=false;Update(service);Check(writes==6&&slotsWritten.Last()==1&&fetches==4,"retry sends remaining tile without new fetch");
+    var previewObject=service.Execute(new WeatherRequest{Action="preview",Location=location,SlotCount=2,SecondSlot=1,View="forecast3"});Check(serializer.Serialize(previewObject).Contains("ForegroundTiles"),"two previews API");
+    service.Execute(request(1));Update(service);state=Status(service);Check(clears==1&&current.Pages[0][1]==0&&state.PreviewTiles.Length==1&&!service.Reserves(new WeatherConfig{EndpointId=current.EndpointId,Profile=0,Page=0,Slot=1}),"switching to one clears only former weather tile");
+    bool rejected=false;var duplicate=request(2);duplicate.SecondSlot=0;int priorReads=reads;try{service.Execute(duplicate);}catch(InvalidDataException){rejected=true;}Check(rejected&&reads==priorReads,"duplicate slots rejected before hardware IO");
+    blocked=1;rejected=false;try{service.Execute(request(2));}catch(IOException){rejected=true;}Check(rejected&&Status(service).Config.SlotCount==1,"binding prevents two-slot configuration");blocked=-1;
+    current.Pages[0][1]=58;rejected=false;try{service.Execute(request(2));}catch(IOException){rejected=true;}Check(rejected,"occupied second slot protected");
+   }
+   using(var gate=new SemaphoreSlim(1,1))using(var service=new WeatherDisplay(gate,c=>false,file,device,network,()=>time)){Check(Status(service).Config.SlotCount==1&&Status(service).Config.OwnedTiles.Length==1&&Status(service).PreviewTiles.Length==1,"layout and ownership persist");}
+   }finally{foreach(var path in Directory.GetFiles(folder))File.Delete(path);Directory.Delete(folder);}
+   JsonFiles.Write(Path.Combine(directory,"weather-two-slot-tests.json"),new{Passed=true,HardwareIo=false,ExternalRequests=0,SlotCounts=new[]{1,2},Views=6,SharedApiCache=true,ChangedTileOnly=true,SecondarySlotReserved=true,RetiredWeatherTileCleared=true,PartialFailureRetried=true,DuplicateAndOccupiedSlotsProtected=true,LegacyDefaultsToOne=true,Persistence=true});
+  }
+ }
+}

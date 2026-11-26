@@ -1,0 +1,11 @@
+'use strict';
+const assert=require('node:assert/strict');const {api:t,scope,listeners}=require('./localized-panels.cjs');
+(async()=>{t.state.device='KB7';t.state.busy=false;t.ext.mixer={Active:false,Audio:{EndpointId:'fixture',Master:{Name:'全体の音量',DeviceName:'Master',Volume:50},Apps:[{Id:'one',Name:'Test',DeviceName:'Test',Volume:20}]}};t.ext.mixerApps=['one','','','','',''];
+assert.equal(t.ext.mixerSyncNames,false);assert(t.mixerView().includes('data-mixer-sync-names'));const sent=[];
+scope.fetch=async(route,request)=>{assert.equal(route,'/api/mixer');const q=JSON.parse(request.body);sent.push(q);return {ok:true,status:200,json:async()=>({ok:true,data:{...t.ext.mixer,Active:q.Action==='start'}})};};
+await t.extensionAction('mixer-observe',{});assert.equal(sent.at(-1).SyncNames,false);assert.equal(sent.at(-1).Apply,false);
+t.ext.mixer.Active=false;const el={checked:true,hasAttribute:name=>name==='data-mixer-sync-names'};for(const listener of listeners.change||[])await listener({target:el});assert.equal(t.ext.mixerSyncNames,true);
+await t.extensionAction('mixer-observe',{});assert.equal(sent.at(-1).SyncNames,true);assert.equal(t.ext.mixerSyncNames,false,'Name save permission is consumed once');
+t.ext.mixer.Active=false;await t.extensionAction('mixer-start',{});assert.equal(sent.at(-1).SyncNames,false);assert.equal(sent.at(-1).Apply,true);
+console.log(JSON.stringify({Passed:true,NamesSaveOffByDefault:true,ExplicitOptInRequired:true,OptInConsumedOnce:true,ObserveDoesNotApplyAudio:true,NextStartDoesNotSaveNames:true,HardwareIo:false}));
+})().catch(e=>{console.error(e);process.exitCode=1;});

@@ -1,0 +1,36 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'..'),fixture=fs.readFileSync(path.join(__dirname,'localized-panels.cjs'),'utf8').split('let code=')[0],ctx={require,__dirname,console,URLSearchParams};vm.createContext(ctx);vm.runInContext(fixture+';globalThis.fixtureScope=scope;globalThis.fixtureListeners=listeners;',ctx);const scope=ctx.fixtureScope,calls=[];
+const pages=()=>Array.from({length:3},()=>Array(12).fill(0));
+const layout=profile=>({Success:true,Device:'KB7',Profile:profile,ActiveProfile:0,EndpointId:'fixture',Pages:pages(),Raw:'layout-'+profile,KeysRaw:'keys'});
+const weather={Config:{EndpointId:'fixture',Profile:1,Page:2,Slot:4,Tiles:[{Slot:4,View:'conditions'},{Slot:5,View:'wind'}],OwnedSlots:[4,5]},Presets:[]};
+const calendar={Config:{EndpointId:'fixture',Profile:0,Page:1,Slot:2,Layout:'list',Slots:[2,3],OwnedSlots:[2,3]},Events:[]};
+const config=(source,profile,page,slot)=>({Source:source,EndpointId:'fixture',Profile:profile,Page:page,Slot:slot,Slots:[slot],OwnedSlots:[slot],Query:source==='news'?'nhk-general':source==='fx'?'USD/JPY':'^N225',IntervalMinutes:60});
+const info={Feeds:{fx:{Config:config('fx',0,0,0)},stocks:{Config:config('stocks',2,1,6)},news:{Config:config('news',3,2,8)}},StockSymbols:{}};
+scope.fetch=async(route,request)=>{const q=JSON.parse(request.body);calls.push({route,q});assert(['status','read'].includes(q.Action),'Selection must not write: '+JSON.stringify(q));let data;if(route==='/api/display')data=layout(q.Profile);else if(route==='/api/weather')data=weather;else if(route==='/api/calendar-display')data=calendar;else if(route==='/api/calendar-connections')data={Providers:[]};else if(route==='/api/info-feeds')data=info;else throw Error(route);return {ok:true,status:200,json:async()=>({ok:true,data})};};
+let code=fs.readFileSync(path.join(root,'Web/app.js'),'utf8');code=code.replace('  boot();',`render=()=>{};globalThis.selectionTest={state,ext,openDisplayTool,extensionAction,focusDisplayPlacement,revealSelectedDisplayItem,infoPanel,displayTool};`);vm.runInNewContext(code,scope);const t=scope.selectionTest;
+(async()=>{
+t.state.device='KB7';t.state.tab='screen';t.ext.display.KB7=layout(0);t.ext.infoFeeds=info;
+await t.openDisplayTool('weather');assert.equal(t.state.profiles.KB7,1);assert.equal(t.ext.page,2);assert.equal(t.ext.slot,4);assert.equal(t.ext.workspaceTool,'weather');
+await t.openDisplayTool('calendar');assert.equal(t.state.profiles.KB7,0);assert.equal(t.ext.page,1);assert.equal(t.ext.slot,2);
+await t.openDisplayTool('info');assert.equal(t.ext.page,0);assert.equal(t.ext.slot,0);
+await t.extensionAction('info-kind',{dataset:{kind:'stocks'}});assert.equal(t.state.profiles.KB7,2);assert.equal(t.ext.page,1);assert.equal(t.ext.slot,6);
+await t.extensionAction('info-kind',{dataset:{kind:'news'}});assert.equal(t.state.profiles.KB7,3);assert.equal(t.ext.page,2);assert.equal(t.ext.slot,8);assert(t.infoPanel().includes('nhk-general'));
+await t.extensionAction('display-slot',{dataset:{slot:'9'}});assert.equal(t.ext.workspaceTool,'edit');assert.equal(t.ext.slot,9);
+await t.extensionAction('display-slot',{dataset:{slot:'8'}});assert.equal(t.ext.workspaceTool,'info');assert(t.infoPanel().includes('nhk-general'));
+await t.focusDisplayPlacement(weather.Config,[5]);await t.extensionAction('display-slot',{dataset:{slot:'5'}});assert.equal(t.ext.workspaceTool,'weather');assert.equal(t.ext.slot,5);
+await t.focusDisplayPlacement(calendar.Config,[3]);await t.extensionAction('display-slot',{dataset:{slot:'3'}});assert.equal(t.ext.workspaceTool,'calendar');assert.equal(t.ext.slot,3);
+// Current custom action and native widget are reflected without setting dirty flags.
+t.ext.display.KB7.Pages[1][7]=327685;t.ext.actions.KB7={Bindings:[{Profile:0,Page:1,Slot:7,Kind:'hotkey',Keys:'Ctrl+C'}]};
+await t.extensionAction('display-slot',{dataset:{slot:'7'}});assert.equal(t.ext.workspaceTool,'edit');assert.equal(t.ext.actionKeys,'Ctrl+C');assert.equal(t.ext.actionKind,'hotkey');assert.equal(t.ext.imageSource,'file');assert(!t.ext.actionDirty);
+t.ext.display.KB7.Pages[1][9]=58;await t.extensionAction('display-slot',{dataset:{slot:'9'}});assert.equal(t.ext.imageSource,'builtin');assert.equal(t.ext.widget,58);assert(!t.ext.builtinDirty);
+await t.extensionAction('display-page',{dataset:{page:'2'}});assert.equal(t.ext.page,2);assert.equal(t.ext.workspaceTool,'edit');
+await t.extensionAction('info-kind',{dataset:{kind:'news'}});t.infoPanel();
+const oldQuery=scope.document.querySelector;scope.document.querySelector=s=>s==='[data-info-page]'?{value:'1'}:oldQuery(s);
+const change=ctx.fixtureListeners.change.find(fn=>fn.toString().includes('scopeChange='));
+await change({target:{attributes:[{name:'data-info-page'}],hasAttribute:name=>name==='data-info-page'}});
+assert.equal(t.ext.page,1,'Right-hand destination changes must update the left preview');assert.equal(t.ext.slot,8);
+scope.document.querySelector=oldQuery;
+assert(calls.some(c=>c.route==='/api/display'&&c.q.Profile===3));assert(calls.every(c=>['read','status'].includes(c.q.Action)));
+console.log(JSON.stringify({Passed:true,SavedPlacementShownOnOpen:true,InfoKindsFollowTheirSavedPage:true,LeftSlotSelectsRightTool:true,RightDestinationUpdatesLeft:true,WeatherAndCalendarRecognized:true,CustomActionReflected:true,NativeWidgetReflected:true,PageAndProfileReadOnly:true,HardwareWrites:0,KeysSent:0}));
+})().catch(e=>{console.error(e);process.exitCode=1;});

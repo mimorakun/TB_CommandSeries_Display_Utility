@@ -1,0 +1,54 @@
+using System;using System.Drawing;using System.IO;using System.Linq;using System.Threading;using System.Web.Script.Serialization;
+namespace DeviceDesk {
+ internal static class InPlaceIconUpdate {
+  // KB7 V1.41: A3 command 1 changes only the image-button's RAM state.
+  // The existing descriptor remains connected to the same dedicated image store.
+  internal static int ReferenceCount(string device,int index,byte[][] profiles){int size=device=="KB7"?584:162;if(profiles==null||profiles.Length!=5||profiles.Any(p=>p==null||p.Length!=size))throw new IOException("画像の共有状態を確認できません。");int count=0;foreach(var keys in profiles)for(int page=0;page<3;page++)for(int slot=0;slot<(device=="KB7"?12:4);slot++){int offset=device=="KB7"?6+(page*12+slot)*16:page*54+9+(3-slot)*11;if(keys[offset+4]==index)count++;}return count;}
+  internal static bool Exclusive(DisplayRequest q,DisplayResult current,byte[][] profiles){return ReferenceCount(q.Device,IconActionCodec.Record(current,q.Page,q.Slot)[4],profiles)==1;}
+  internal static int Validate(DisplayRequest q,DisplayResult current,byte[][] profiles){
+   if(q.Action!="icon"||(!q.KeepCurrentPage&&!q.ReuseExistingImage)||q.RedrawAfterIcon||current.Device!=q.Device||current.Profile!=q.Profile||q.Baseline!=current.Raw||q.KeyBaseline!=current.KeysRaw||!IconActionCodec.IsCustom(current,q.Page,q.Slot)||q.KeepCurrentPage&&(q.Device!="KB7"||current.ActiveProfile!=q.Profile))throw new IOException("表示枠または使用中のプロファイルが変わりました。読み直してください。");
+   var record=IconActionCodec.Record(current,q.Page,q.Slot);int index=record[4];if(record.Length!=(q.Device=="KB7"?16:11)||!record.Take(4).SequenceEqual(new byte[]{0,0,1,11})||index<1||index>(q.Device=="KB7"?15:20))throw new IOException("この画像枠は既存領域の上書きに対応していません。");if(ReferenceCount(q.Device,index,profiles)!=1)throw new IOException("同じ画像をほかの枠でも使用しているため、上書きを停止しました。");return index-1;
+  }
+  internal static void EnsureCapacity(int required,byte[][] profiles){if(required<1||required>12||profiles==null||profiles.Length!=5||profiles.Any(p=>p==null||p.Length!=584))throw new InvalidDataException("画像の保存領域を確認できません。");var used=new System.Collections.Generic.HashSet<int>();foreach(var keys in profiles)for(int n=0;n<36;n++){int index=keys[6+n*16+4];if(index>=1&&index<=15)used.Add(index);}int free=15-used.Count;if(free<required)throw new IOException("カスタム画像の保存領域が不足しています。追加に必要な数: "+required+"、空き: "+free+"。他のページの不要なカスタム画像枠を空にしてから更新してください。");}
+  internal static byte[][] Packets(int page,int slot){if(page<0||page>2||slot<0||slot>11)throw new InvalidDataException("表示枠が不正です。");return new[]{1,0}.Select(state=>{var packet=new byte[64];packet[0]=0xa3;packet[2]=1;packet[3]=(byte)(page+1);packet[4]=(byte)slot;packet[5]=1;packet[6]=(byte)state;return packet;}).ToArray();}
+  internal static byte[] Pixels(string png){return Pixels("KB7",png);}
+  internal static byte[] Pixels(string device,string png){if(png==null||!png.StartsWith("data:image/png;base64,",StringComparison.Ordinal)||png.Length>400000)throw new IOException("復元用の画像がありません。");using(var bytes=new MemoryStream(Convert.FromBase64String(png.Substring(22))))using(var image=new Bitmap(bytes)){if(image.Width!=(device=="KB7"?142:64)||image.Height!=(device=="KB7"?148:62))throw new IOException("復元用の画像サイズが一致しません。");if(device=="MC7")image.RotateFlip(RotateFlipType.Rotate270FlipNone);int width=device=="KB7"?142:62,height=device=="KB7"?148:64;var rgba=new byte[width*height*4];for(int y=0;y<height;y++)for(int x=0;x<width;x++){var c=image.GetPixel(x,y);int n=4*(width*y+x);rgba[n]=c.R;rgba[n+1]=c.G;rgba[n+2]=c.B;rgba[n+3]=c.A;}return rgba;}}
+  internal static void Transaction(Action write,Action redraw,Action verify,Action restore){try{write();redraw();verify();}catch(Exception error){try{restore();}catch(Exception rollback){throw new IOException("画像更新と元画像の復元に失敗しました。自動更新を停止します。USB接続を確認し、手動で更新してください。",new AggregateException(error,rollback));}throw new IOException("画像を更新できなかったため、元の画像へ復元しました。 "+error.Message,error);}}
+  internal static DisplayResult Execute(DisplayConnection session,DisplayRequest q,DisplayResult current,ref bool written){
+   byte[][] profiles=Enumerable.Range(0,5).Select(p=>session.Keys(p)).ToArray();int index=Validate(q,current,profiles);byte[] record=IconActionCodec.Record(current,q.Page,q.Slot);
+   string cache=Path.Combine(AppDomain.CurrentDomain.BaseDirectory,"LocalState","display-previews",q.Device+"-"+current.EndpointId+"-"+(index+1)+".json");
+   string folder=Path.Combine(AppDomain.CurrentDomain.BaseDirectory,"LocalState","icon-update-backups");Directory.CreateDirectory(folder);string backup=Path.Combine(folder,q.Device+"-"+current.EndpointId+"-"+(index+1)+".json"),pending=backup+".pending";
+   string originalFile=File.Exists(pending)?backup:cache;
+   if(!File.Exists(originalFile)||new FileInfo(originalFile).Length>400000)throw new IOException("復元用の画像がありません。画像をこのアプリから設定し直してください。");
+   var json=new JavaScriptSerializer();var saved=json.Deserialize<SavedTileImage>(File.ReadAllText(originalFile));if(saved.Device!=q.Device||saved.EndpointId!=current.EndpointId||saved.Index!=index+1||!SameImage(saved.Record,Convert.ToBase64String(record)))throw new IOException("復元画像と本体の参照が一致しません。更新を停止しました。");
+   byte[] original=Pixels(q.Device,saved.Image),data=DisplayTransaction.EncodeImage(q.Device,Convert.FromBase64String(q.Rgba??""));
+   byte[] background=q.Device=="KB7"?session.ReadBackgroundSelection():null;
+   Action redraw=()=>{if(q.Device=="KB7"){if(current.ActiveProfile==q.Profile)foreach(var packet in Packets(q.Page,q.Slot)){session.SendTransient(packet);Thread.Sleep(100);}}else{var keys=Convert.FromBase64String(current.KeysRaw);session.KeyPage(keys,q.Profile,q.Page);session.Layout(Convert.FromBase64String(current.Raw),keys);}};
+   Func<DisplayResult> verify=()=>{var after=session.Read(q.Profile,true);if(after.Raw!=current.Raw||!SameKeys(q.Device,after.KeysRaw,current.KeysRaw)||after.ActiveProfile!=current.ActiveProfile||q.Device=="KB7"&&!background.SequenceEqual(session.ReadBackgroundSelection()))throw new IOException("転送中に本体の設定が変わりました。");return after;};
+   if(File.Exists(pending)){
+    if(!File.Exists(backup)||new FileInfo(backup).Length>400000)throw new IOException("前回の画像転送が中断されています。復元用データを確認してください。");
+    var recovery=json.Deserialize<SavedTileImage>(File.ReadAllText(backup));if(recovery.Device!=saved.Device||recovery.EndpointId!=saved.EndpointId||recovery.Index!=saved.Index||recovery.Record!=saved.Record)throw new IOException("中断した転送の復元先が一致しません。");
+    written=true;DisplayTransaction.UploadIconData(session,q,index,DisplayTransaction.EncodeImage(q.Device,Pixels(q.Device,recovery.Image)));redraw();verify();JsonFiles.Write(cache,recovery);File.Delete(pending);throw new IOException("中断していた転送の元画像を復元しました。自動更新は停止します。手動でもう一度更新してください。");
+   }
+   verify();JsonFiles.Write(backup,saved);File.WriteAllText(pending,DateTime.UtcNow.ToString("o"));written=true;DisplayResult result=null;
+   Transaction(()=>DisplayTransaction.UploadIconData(session,q,index,data),redraw,()=>{result=verify();result.IconIndex=index;DisplayTilePreviews.Remember(q,result,"既存画像領域への上書き",true);File.Delete(pending);},()=>{
+    // Never restore across a changed endpoint/profile/layout/key reference.
+    verify();DisplayTransaction.UploadIconData(session,q,index,DisplayTransaction.EncodeImage(q.Device,original));redraw();verify();JsonFiles.Write(cache,saved);File.Delete(pending);
+   });
+   result.Written=true;result.ReusedImageStore=true;result.PagePreservingRefresh=q.Device=="KB7";result.Warning="既存の画像領域を上書きしました。新しい保存領域は使用していません。";return result;
+  }
+  internal static bool SameImage(string a,string b){try{return Convert.FromBase64String(a).Take(5).SequenceEqual(Convert.FromBase64String(b).Take(5));}catch{return false;}}
+  static bool SameKeys(string device,string a,string b){if(device=="KB7")return a==b;try{var left=new DisplayResult{Device=device,KeysRaw=a};var right=new DisplayResult{Device=device,KeysRaw=b};for(int page=0;page<3;page++)for(int slot=0;slot<4;slot++)if(!IconActionCodec.Record(left,page,slot).SequenceEqual(IconActionCodec.Record(right,page,slot)))return false;return true;}catch{return false;}}
+  internal static void Tests(){var stores=Enumerable.Range(0,5).Select(i=>new byte[584]).ToArray();EnsureCapacity(12,stores);for(int i=0;i<14;i++)stores[0][6+i*16+4]=(byte)(i+1);bool capacityBlocked=false;try{EnsureCapacity(2,stores);}catch(IOException){capacityBlocked=true;}if(!capacityBlocked)throw new IOException("Batch capacity was not checked before transfer");
+   var q=new DisplayRequest{Device="KB7",Action="icon",KeepCurrentPage=true,Profile=0,Page=1,Slot=4,Baseline="layout",KeyBaseline=""};var keys=new byte[584];int at=6+(q.Page*12+q.Slot)*16;keys[at+2]=1;keys[at+3]=11;keys[at+4]=2;q.KeyBaseline=Convert.ToBase64String(keys);
+   var state=new DisplayResult{Device="KB7",Profile=0,ActiveProfile=0,Raw=q.Baseline,KeysRaw=q.KeyBaseline,Pages=new[]{new int[12],new int[12],new int[12]}};state.Pages[1][4]=DisplayTransaction.CustomWidget("KB7");var all=Enumerable.Range(0,5).Select(i=>i==0?(byte[])keys.Clone():new byte[584]).ToArray();if(Validate(q,state,all)!=1)throw new IOException("Dedicated image rejected");
+   all[1][10]=2;bool blocked=false;try{Validate(q,state,all);}catch(IOException){blocked=true;}if(!blocked)throw new IOException("Shared image overwritten");all[1][10]=0;
+   state.ActiveProfile=1;blocked=false;try{Validate(q,state,all);}catch(IOException){blocked=true;}if(!blocked)throw new IOException("Inactive GUI update allowed");state.ActiveProfile=0;
+   foreach(int p in new[]{0,1,2})foreach(int s in new[]{0,4,11}){var packets=Packets(p,s);if(packets.Length!=2||packets[0][6]!=1||packets[1][6]!=0||packets.Any(v=>v.Length!=64||v[0]!=163||v[2]!=1||v[3]!=p+1||v[4]!=s||v[5]!=1||v.Skip(7).Any(n=>n!=0)))throw new IOException("Targeted redraw changed");}
+   var order="";Transaction(()=>order+="w",()=>order+="d",()=>order+="v",()=>order+="r");if(order!="wdv")throw new IOException("Success order changed");
+   foreach(int fail in new[]{0,1,2}){order="";int step=0;Action action=()=>{if(step++==fail)throw new IOException("test");order+="x";};blocked=false;try{Transaction(action,action,action,()=>order+="r");}catch(IOException){blocked=true;}if(!blocked||!order.EndsWith("r"))throw new IOException("Partial transfer not rolled back");}
+   blocked=false;try{Transaction(()=>{throw new IOException("write failed");},()=>{},()=>{},()=>{throw new IOException("restore failed");});}catch(IOException e){blocked=e.InnerException is AggregateException;}if(!blocked)throw new IOException("Rollback failure hidden");
+   var rgba=new byte[142*148*4];for(int i=0;i<rgba.Length;i++)rgba[i]=(byte)(i*13);if(!DisplayTransaction.EncodeImage("KB7",rgba).SequenceEqual(DisplayTransaction.EncodeImage("KB7",Pixels(DisplayTilePreviews.Png("KB7",rgba)))))throw new IOException("Recovery changed original wire pixels");
+  }
+ }
+}

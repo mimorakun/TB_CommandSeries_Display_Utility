@@ -1,0 +1,7944 @@
+{
+  "%（反映ボタンで変更）": [
+    "LegacyAudioPanel.cs"
+  ],
+  "+ 上": [
+    "KeyboardLeds.cs"
+  ],
+  "+ 下": [
+    "KeyboardLeds.cs"
+  ],
+  "0%で透明、100%で塗りつぶし。絵柄の不透明度は変えません。": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "0.4mmだけ戻す": [
+    "Web/app.js"
+  ],
+  "0.4mm押し直す": [
+    "Web/app.js"
+  ],
+  "0.5 dB単位。編集すると機器の選択中プリセットはカスタム状態になります。": [
+    "HeadsetControl.cs"
+  ],
+  "0.5 dB単位で調整できます。": [
+    "Web/app.js"
+  ],
+  "0〜10 ms。2つの内部値を同じ値に設定します。": [
+    "Web/app.js"
+  ],
+  "1 · 編集する場所": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "1.2mmまで押す": [
+    "Web/app.js"
+  ],
+  "10分": [
+    "HeadsetControl.cs"
+  ],
+  "1〜30。本体の設定値として扱います。": [
+    "Web/app.js"
+  ],
+  "1つ目": [
+    "Web/app.js"
+  ],
+  "1つ目、2つ目の順にクリックします。選択だけでは保存しません。": [
+    "Web/app.js"
+  ],
+  "1台の機器に複数の接続口があるため、台数とは異なります。": [
+    "Web/app.js"
+  ],
+  "1行にキーを1つ。待機は WAIT 100（ミリ秒）。最大32行・30秒、押すたびに1回だけ実行します。": [
+    "Web/app.js"
+  ],
+  "1行にキーを1つ入力。WAIT 100で0.1秒待ちます。": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "2 · 内容を編集": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "2.4GHz 無線受信機": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "20分": [
+    "HeadsetControl.cs"
+  ],
+  "220 × 76pxのPNGを保存しました": [
+    "Web/mouse-display-studio.html",
+    "Web/mouse-display-studio.js"
+  ],
+  "220 × 76pxの画像を作成します。切り抜き・回転・反転と、明るさ・コントラスト・ガンマ・色温度・トーンカーブを調整できます。": [
+    "Web/app.js"
+  ],
+  "220 × 76px・24bitのBMPを保存しました": [
+    "Web/mouse-display-studio.html",
+    "Web/mouse-display-studio.js"
+  ],
+  "2つのキーを組み合わせ、同時押しでは後から押したキーを優先します。": [
+    "Web/app.js"
+  ],
+  "2つのキーを組み合わせ、後から押したキーを優先。": [
+    "Web/app.js"
+  ],
+  "2つ目": [
+    "Web/app.js"
+  ],
+  "30分": [
+    "HeadsetControl.cs"
+  ],
+  "33か所の照明・製品画像": [
+    "Web/app.js"
+  ],
+  "4 / 6 を選ぶ": [
+    "Web/app.js"
+  ],
+  "40MB以下の画像を選んでください": [
+    "Web/mouse-display-studio.html",
+    "Web/mouse-display-studio.js"
+  ],
+  "480 × 800 PNGを保存": [
+    "Web/kb7-background.html"
+  ],
+  "480 × 800pxの背景画像と、3列 × 4行の画像配置を編集できます。位置・余白・角丸を調整し、編集データを保存・再読込できます。": [
+    "Web/app.js"
+  ],
+  "480×800pxのPNGを書き出しました": [
+    "Web/kb7-background.html",
+    "Web/kb7-background.js"
+  ],
+  "4を保持 → 6も押す → 後から押した6を優先": [
+    "Web/app.js"
+  ],
+  "50〜30,000 DPI・50刻み。現在使う段階も選べます。": [
+    "Web/app.js"
+  ],
+  "5分": [
+    "HeadsetControl.cs"
+  ],
+  "8 / 2 を選ぶ": [
+    "Web/app.js"
+  ],
+  "A / D を選ぶ": [
+    "Web/app.js"
+  ],
+  "AIでオリジナルを作る": [
+    "Web/app.js"
+  ],
+  "AIでオリジナルアイコンを作る": [
+    "community seed translations"
+  ],
+  "AIでマクロ案を作る": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "AIで作る": [
+    "community seed translations"
+  ],
+  "AIの文章がありません。": [
+    "AiStudio.cs"
+  ],
+  "AIアイコンを編集欄に取り込みました。保存すると本体へ反映します。": [
+    "Web/app.js"
+  ],
+  "AI一覧の形式が不正です。": [
+    "AiStudio.cs"
+  ],
+  "AI応答が大きすぎます。": [
+    "AiStudio.cs"
+  ],
+  "AI応答の形式が不正です。": [
+    "AiStudio.cs"
+  ],
+  "AI応答の項目が不足しています。": [
+    "AiStudio.cs"
+  ],
+  "AI接続先が不正です。": [
+    "AiStudio.cs"
+  ],
+  "AI操作の指定が不正です。": [
+    "AiStudio.cs"
+  ],
+  "AI設定が大きすぎます。": [
+    "AiStudio.cs"
+  ],
+  "AI設定を読めません。": [
+    "AiStudio.cs"
+  ],
+  "AMD監視APIがありません:": [
+    "HostMetrics.cs"
+  ],
+  "AMD監視を初期化できません。": [
+    "HostMetrics.cs"
+  ],
+  "AMD監視ライブラリを開けません。": [
+    "HostMetrics.cs"
+  ],
+  "ANCの強さ": [
+    "HeadsetControl.cs"
+  ],
+  "ANC・Superhuman Hearing": [
+    "Web/app.js"
+  ],
+  "ANC・音": [
+    "HeadsetControl.cs"
+  ],
+  "ANC切替": [
+    "HeadsetControl.cs"
+  ],
+  "APIで行う操作": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "APIの失敗・中止時も、処理状況によっては料金が発生する場合があります。自動再試行は行いません。マクロ案の操作は、対象アプリの版や設定に応じて確認・編集してください。": [
+    "Web/app.js"
+  ],
+  "APIキーは保存済みです。生成時だけOpenAIへ接続します。": [
+    "AiStudio.cs"
+  ],
+  "API一覧の形式が不正です。": [
+    "ApiIntegrations.cs"
+  ],
+  "API応答が大きすぎます。": [
+    "ApiIntegrations.cs"
+  ],
+  "API応答の形式が不正です。": [
+    "ApiIntegrations.cs"
+  ],
+  "API応答を確認できません。": [
+    "ApiIntegrations.cs"
+  ],
+  "API接続の操作が不正です。": [
+    "ApiIntegrations.cs"
+  ],
+  "API接続設定を読み取れません。": [
+    "ApiIntegrations.cs"
+  ],
+  "API操作": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "API操作の対象名": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "API操作は、接続を有効にしたアプリへ直接送ります。手前の画面へキーは送りません。接続に失敗した場合のキー送信への自動切り替えも行いません。": [
+    "Web/app.js"
+  ],
+  "Aを保持 → Dも押す → 後から押したDを優先": [
+    "Web/app.js"
+  ],
+  "BMPを保存（24bit）": [
+    "Web/mouse-display-studio.html"
+  ],
+  "CPU 使用": [
+    "Web/app.js"
+  ],
+  "CPU 使用率": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "CPU 温度": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "CPU・GPUなどの使用率と温度を表示・更新します。": [
+    "Web/app.js"
+  ],
+  "CPU温度が有効範囲外です。": [
+    "CpuTemperature.cs"
+  ],
+  "CPU温度が表示されない場合": [
+    "Web/app.js"
+  ],
+  "CPU温度には専用補助が必要です。": [
+    "Web/app.js"
+  ],
+  "CPU温度の取得は停止中です。": [
+    "CpuTemperatureBridge.cs"
+  ],
+  "CPU温度の応答が不正です。": [
+    "CpuTemperatureBridge.cs"
+  ],
+  "CPU温度の応答が大きすぎます。": [
+    "CpuTemperatureBridge.cs"
+  ],
+  "CPU温度の応答形式が一致しません。": [
+    "CpuTemperature.cs"
+  ],
+  "CPU温度の接続先を検証できません。": [
+    "CpuTemperatureBridge.cs"
+  ],
+  "CPU温度の操作が不正です。": [
+    "CpuTemperatureBridge.cs"
+  ],
+  "CPU温度の補助は、必要なときに起動してください。": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "CPU温度の補助を停止": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "CPU温度の補助を起動": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "CPU温度の補助ドライバーへのアクセスが拒否されました。": [
+    "CpuTemperature.cs"
+  ],
+  "CPU温度の補助ドライバー（PawnIO）が未導入か停止中です。": [
+    "CpuTemperature.cs"
+  ],
+  "CPU温度の補助機能との接続が終了しました。": [
+    "CpuTemperatureBridge.cs"
+  ],
+  "CPU温度の補助機能を終了しました。": [
+    "Web/app.js"
+  ],
+  "CPU温度の計測は待機中です。": [
+    "CpuTemperatureBridge.cs"
+  ],
+  "CPU温度の読み取りに失敗しました（": [
+    "CpuTemperature.cs"
+  ],
+  "CPU温度レジスターが無効です。": [
+    "CpuTemperature.cs"
+  ],
+  "CPU温度補助のファイルがありません。更新版を展開し直してください。": [
+    "CpuTemperatureBridge.cs"
+  ],
+  "DPIの段階と、各段階の感度を設定します。": [
+    "Web/app.js"
+  ],
+  "DPIの設定形式を確認できません。": [
+    "MouseControl.cs"
+  ],
+  "DPIは50〜30,000、50刻みで指定してください。": [
+    "MouseControl.cs"
+  ],
+  "DPIを反映": [
+    "MouseControl.cs"
+  ],
+  "DPIインジケーター": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "DPIステージ": [
+    "MouseControl.cs",
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "DPI・ポーリング・センサー・照明": [
+    "Web/app.js"
+  ],
+  "DPI・応答速度・照明を、使いやすく調整。": [
+    "Web/app.js"
+  ],
+  "DPI上げ": [
+    "Web/app.js"
+  ],
+  "DPI下げ": [
+    "Web/app.js"
+  ],
+  "DPI切り替え": [
+    "Web/app.js"
+  ],
+  "DPI表示色が不正です。": [
+    "MouseControl.cs"
+  ],
+  "DeviceDesk   /   デバイス管理": [
+    "LegacyMainForm.cs"
+  ],
+  "DeviceDesk CPU温度補助": [
+    "CpuTemperatureEntry.cs"
+  ],
+  "DeviceDesk Meet リアクション確認": [
+    "MeetingReactions.cs",
+    "Web/reaction-check.html"
+  ],
+  "DeviceDesk — 4機種のデバイス管理": [
+    "LegacyMainForm.cs"
+  ],
+  "DeviceDesk 入力確認": [
+    "BrowserServer.cs",
+    "Web/input-check.html"
+  ],
+  "DeviceDeskまたはDisplayDeskが起動中です。タスクトレイから既存のアプリを終了して、DisplayDeskを開いてください。": [
+    "BrowserServer.cs"
+  ],
+  "DeviceDeskを終了し、DeviceDesk-Web.exeを直接開いてください。管理者権限は不要です。": [
+    "IconActions.cs"
+  ],
+  "DeviceDesk転送時の保存画像": [
+    "DisplayTransaction.cs"
+  ],
+  "Discord Developer Portalを開く": [
+    "Web/app.js"
+  ],
+  "Discord RPCが認証・読み取りを許可しませんでした。アプリの承認・テスター登録・要求権限を確認してください。": [
+    "DiscordOAuth.cs"
+  ],
+  "Discord RPCの応答を確認できません。": [
+    "DiscordOAuth.cs"
+  ],
+  "Discord RPCの接続を開始できません。": [
+    "DiscordOAuth.cs"
+  ],
+  "Discord RPC接続が終了しました。権限とテスター登録を確認してください。": [
+    "DiscordOAuth.cs"
+  ],
+  "Discord · OAuth認証": [
+    "Web/app.js"
+  ],
+  "Discordが認証要求を受け付けませんでした。": [
+    "DiscordOAuth.cs"
+  ],
+  "Discordが認証要求を受け付けませんでした。アプリ設定・要求権限・接続を確認してください。": [
+    "DiscordOAuth.cs"
+  ],
+  "Discordで認証が許可されませんでした。以前の認可があれば保持しています。": [
+    "DiscordOAuth.cs"
+  ],
+  "DiscordのIPCへアクセスできません。Discordとエディターを同じWindowsユーザー・通常権限で起動してください。": [
+    "DiscordOAuth.cs"
+  ],
+  "Discordの処理中です。完了を待ってください。": [
+    "DiscordOAuth.cs"
+  ],
+  "Discordの認可画面をブラウザーで開く ↗": [
+    "Web/app.js"
+  ],
+  "Discordの認可画面を開き、ご自身で許可してください。3分で待ち受けを終了します。": [
+    "DiscordOAuth.cs"
+  ],
+  "Discordの認証を更新しました。RPC権限は確認し直してください。": [
+    "DiscordOAuth.cs"
+  ],
+  "Discordの認証コードを確認できませんでした。": [
+    "DiscordOAuth.cs"
+  ],
+  "Discordの認証状態はこの画面で確認できます。": [
+    "DiscordOAuth.cs"
+  ],
+  "Discordへ接続できません。アプリの設定・認可・起動状態を確認してください。": [
+    "DiscordOAuth.cs"
+  ],
+  "Discord側の認可を取り消し、保存したトークンを削除しました。": [
+    "DiscordOAuth.cs"
+  ],
+  "Discord接続設定が大きすぎます。": [
+    "DiscordOAuth.cs"
+  ],
+  "Discord接続設定を読めません。": [
+    "DiscordOAuth.cs"
+  ],
+  "Discord認証の待ち時間が終了しました。もう一度認証を開始してください。": [
+    "DiscordOAuth.cs"
+  ],
+  "Discord認証の応答が大きすぎます。": [
+    "DiscordOAuth.cs"
+  ],
+  "Discord認証の操作が不正です。": [
+    "DiscordOAuth.cs"
+  ],
+  "DisplayDesk.exeを開くと専用ウィンドウが表示されます。": [
+    "Web/app.js"
+  ],
+  "DisplayDeskから開いてください": [
+    "Web/app.js"
+  ],
+  "DisplayDeskの常駐が必要です。ブラウザーを閉じても動作します。管理者権限のアプリにはキーを送れない場合があります。本体画像の保存し直しは行いません。": [
+    "Web/app.js"
+  ],
+  "ECOは他の省電力設定との組み合わせを確認できていないため、現在は表示のみです。": [
+    "MouseExtended.cs"
+  ],
+  "ECOモード": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "Easy-Shiftレイヤー": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "Easy-Shift切り替え": [
+    "Web/app.js"
+  ],
+  "Easy-Shift（押している間）": [
+    "Web/app.js"
+  ],
+  "Enter 上": [
+    "KeyboardLeds.cs",
+    "Web/app.js"
+  ],
+  "Enter 下": [
+    "KeyboardLeds.cs",
+    "Web/app.js"
+  ],
+  "Enterの受信：": [
+    "Web/input-check.html"
+  ],
+  "F5とIは純正の対応表で同じ位置が指定されているため、取り違えを防ぐために現在は選べません。": [
+    "Web/app.js"
+  ],
+  "FN（本体専用）": [
+    "PhysicalKeys.cs"
+  ],
+  "GPU 使用率": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "GPU 温度": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "GPUの共有メモリ監視を開始できません。": [
+    "HostMetrics.cs"
+  ],
+  "GPU一覧を取得できません。": [
+    "HostMetrics.cs"
+  ],
+  "GPU情報を取得できません。": [
+    "HostMetrics.cs"
+  ],
+  "GPU情報を読み取れません。": [
+    "HostMetrics.cs"
+  ],
+  "GPU情報取得を時間制限で停止しました。": [
+    "HostMetrics.cs"
+  ],
+  "Google Chatの画面を手前に表示します。Chromeなら対象アプリをchrome.exeへ変更してください。画面タイトルが異なる場合は下の条件も合わせて変更します。": [
+    "IntegrationTemplates.cs"
+  ],
+  "Google Chatの画面タイトルを確認してから送ります。メッセージの送信はしません。": [
+    "IntegrationTemplates.cs"
+  ],
+  "Google Chatを手前に表示して使います。Chromeなら対象アプリをchrome.exeへ変更してください。": [
+    "IntegrationTemplates.cs"
+  ],
+  "HIDパスのサイズを取得できません。": [
+    "HidInventory.cs"
+  ],
+  "HIDパスを取得できません。Windows error": [
+    "HidInventory.cs"
+  ],
+  "HID一覧を取得できません。Windows error": [
+    "HidInventory.cs"
+  ],
+  "HID列挙に失敗しました。Windows error": [
+    "HidInventory.cs"
+  ],
+  "HORIZON · サンプル": [
+    "Web/mouse-display-studio.html",
+    "Web/mouse-display-studio.js"
+  ],
+  "JSON 診断結果|*.json": [
+    "LegacyMainForm.cs"
+  ],
+  "JSON形式で指定してください。": [
+    "BrowserServer.cs"
+  ],
+  "KB7 ディスプレイ背景エディター": [
+    "Web/app.js"
+  ],
+  "KB7 ボリュームミキサー": [
+    "Web/app.js"
+  ],
+  "KB7が切断されました。": [
+    "IconActions.cs",
+    "KeyboardMixer.cs"
+  ],
+  "KB7が画面の読み取りを拒否しました。": [
+    "KeyboardIconRead.cs"
+  ],
+  "KB7のタッチ通知口を確認できません。KB7を1台接続してください。": [
+    "IconActions.cs"
+  ],
+  "KB7のミキサーを使用可能にできません。": [
+    "KeyboardControl.cs"
+  ],
+  "KB7のミキサー通知口を確認できません。KB7を1台接続してください。": [
+    "KeyboardMixer.cs"
+  ],
+  "KB7の使用中プロファイルが不正です。": [
+    "KeyboardControl.cs"
+  ],
+  "KB7の接続が変わったため停止しました。": [
+    "KeyboardMixer.cs"
+  ],
+  "KB7の接続を1台に絞ってください。": [
+    "DisplayTransaction.cs"
+  ],
+  "KB7の画面キー設定が一致しません。": [
+    "DisplayTransaction.cs",
+    "KeyboardIconRead.cs"
+  ],
+  "KB7の画面読み取り応答がありません。": [
+    "KeyboardControl.cs"
+  ],
+  "KB7の画面読み取り指定が不正です。": [
+    "KeyboardControl.cs"
+  ],
+  "KB7の画面転送は別の処理で使用中です。": [
+    "KeyboardStream.cs"
+  ],
+  "KB7の画面転送口を開けません。": [
+    "KeyboardStream.cs"
+  ],
+  "KB7の表示枠にあるPrintScreenなどの標準キーをカスタム画像に置き換えると、その枠のキー操作には「カスタムアイコンのタッチ操作を有効にする」と、このアプリの常駐が必要です。一時停止中やアプリ終了後は、画像が表示されていても、その枠から標準キーを入力できません。": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "KB7の読み取り応答が不正です。": [
+    "KeyboardIconRead.cs"
+  ],
+  "KB7の通知を受信できません。": [
+    "KeyboardMixer.cs"
+  ],
+  "KB7を1台接続してください。": [
+    "DisplayControl.cs"
+  ],
+  "KB7専用の常駐通知です。": [
+    "KeyboardControl.cs"
+  ],
+  "KB7画像転送 0x": [
+    "DisplayTransaction.cs"
+  ],
+  "KB7画像転送の段階が一致しません。": [
+    "DisplayTransaction.cs"
+  ],
+  "KB7画面のページが一致しません。": [
+    "DisplayControl.cs"
+  ],
+  "KB7画面設定の形式またはチェックサムが一致しません。": [
+    "DisplayControl.cs"
+  ],
+  "KB7画面転送がタイムアウトしました。": [
+    "KeyboardStream.cs"
+  ],
+  "KP7では現在、固定色と明るさの変更に対応しています。": [
+    "KeyboardControl.cs"
+  ],
+  "KP7の本体照明への復帰送信を確認できません。": [
+    "KeypadLive.cs"
+  ],
+  "KP7の照明制御を開始できません。": [
+    "KeypadLive.cs"
+  ],
+  "KP7の照明口を開けません。": [
+    "KeypadLive.cs"
+  ],
+  "KP7の照明変更は実機で一致を確認できていないため、現在は読み取り専用です。": [
+    "KeyboardControl.cs"
+  ],
+  "KP7の照明接続口を1つに絞れません。": [
+    "KeypadLive.cs"
+  ],
+  "KP7の照明送信がタイムアウトしました。": [
+    "KeypadLive.cs"
+  ],
+  "KP7は別の設定処理で使用中です。": [
+    "KeypadLive.cs"
+  ],
+  "KP7は常駐中のライブ照明です。ほかのキーの編集中の色を保持して反映します。本体への永続保存ではありません。": [
+    "Web/app.js"
+  ],
+  "KP7は照明の読み取りに対応しています。書き込みは実機で一致を確認できていないため、現在は無効です。": [
+    "Web/app.js"
+  ],
+  "KP7照明の指定が不正です。": [
+    "KeypadLive.cs"
+  ],
+  "KP7照明の操作指定がありません。": [
+    "KeypadLive.cs"
+  ],
+  "KP7照明の開始確認がタイムアウトしました。": [
+    "KeypadLive.cs"
+  ],
+  "KP7照明を停止してから再開してください。": [
+    "KeypadLive.cs"
+  ],
+  "KP7照明を停止中です。数秒後に状態を確認してください。": [
+    "KeypadLive.cs"
+  ],
+  "KP7照明を開始できません。": [
+    "KeypadLive.cs"
+  ],
+  "KP7照明フレームの値が不正です。": [
+    "KeypadLive.cs"
+  ],
+  "LED消灯値は0〜30です。": [
+    "MouseControl.cs"
+  ],
+  "MC7が設定コマンドを拒否しました（": [
+    "MouseControl.cs"
+  ],
+  "MC7のカスタム画像付き動作は未対応です。画像の転送・表示は使えます。": [
+    "Web/app.js"
+  ],
+  "MC7のセンサー応答が一致しません。": [
+    "MouseControl.cs"
+  ],
+  "MC7の使用中プロファイルを確認できません。": [
+    "DisplayControl.cs"
+  ],
+  "MC7の処理を中止しました。接続と現在値を確認してください。": [
+    "MouseControl.cs"
+  ],
+  "MC7の処理結果を取得できません。": [
+    "MouseControl.cs"
+  ],
+  "MC7の変更前の値を確認し、設定を反映しています…": [
+    "MouseControl.cs"
+  ],
+  "MC7の応答口を1つに絞れません。": [
+    "MouseExtended.cs"
+  ],
+  "MC7の接続を1台に絞ってください。": [
+    "DisplayControl.cs",
+    "DisplayTransaction.cs"
+  ],
+  "MC7の接続を1台に絞れません。接続方法を選び直し、現在値を取得してください。": [
+    "MouseExtended.cs"
+  ],
+  "MC7の照明形式またはチェックサムを確認できません。": [
+    "MouseControl.cs"
+  ],
+  "MC7の照明応答が一致しません。": [
+    "MouseControl.cs"
+  ],
+  "MC7の現在値を取得しています…": [
+    "MouseControl.cs"
+  ],
+  "MC7の設定を取得できません。": [
+    "MouseControl.cs"
+  ],
+  "MC7の設定応答がありません。現在値を読み直してください。": [
+    "MouseControl.cs"
+  ],
+  "MC7の設定応答口を開けません。": [
+    "MouseControl.cs"
+  ],
+  "MC7の設定通信口を開けません。": [
+    "MouseControl.cs"
+  ],
+  "MC7は画像表示に対応しています。画像付きのキー・アプリ操作はまだ利用できません。": [
+    "Web/app.js"
+  ],
+  "MC7画像パケットを送信できません。": [
+    "MouseControl.cs"
+  ],
+  "MC7画像転送の応答を取得できません。": [
+    "MouseControl.cs"
+  ],
+  "MC7画像転送の段階が一致しません。": [
+    "MouseControl.cs"
+  ],
+  "MC7画面のページが一致しません。": [
+    "DisplayControl.cs"
+  ],
+  "MC7画面キーの形式が一致しません。": [
+    "MouseControl.cs"
+  ],
+  "MC7画面キーを取得できません。": [
+    "MouseControl.cs"
+  ],
+  "MC7画面設定の形式が一致しません。": [
+    "DisplayControl.cs"
+  ],
+  "MC7設定の読み戻しが一致しません。現在値を再取得してください。": [
+    "MouseExtended.cs"
+  ],
+  "MC7設定を送信できません。": [
+    "MouseControl.cs"
+  ],
+  "Meetの会議タブを手前に表示して使います。Chromeでは対象アプリをchrome.exeに変更します。ウィンドウ名が異なる場合は画面名の条件も合わせてください。": [
+    "IntegrationTemplates.cs"
+  ],
+  "Modeボタン": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "Modeボタンの機能": [
+    "HeadsetControl.cs"
+  ],
+  "Modeボタン・下側ダイヤル・自動電源オフ": [
+    "Web/app.js"
+  ],
+  "Mouse Display Studio / オフライン対応 · サーバー送信なし": [
+    "Web/mouse-display-studio.html"
+  ],
+  "Mouse Display Studioを開く": [
+    "Web/app.js"
+  ],
+  "Num Lock灯": [
+    "Web/app.js"
+  ],
+  "Num Lock表示灯": [
+    "KeyboardLeds.cs"
+  ],
+  "OAuth認証が完了しました。実際の付与権限を表示しています。RPCは別途、読み取り専用で確認できます。": [
+    "DiscordOAuth.cs"
+  ],
+  "OAuth認証が必要です。期限切れの場合は認証を更新してください。": [
+    "DiscordOAuth.cs"
+  ],
+  "OBS APIが操作を受け付けました。": [
+    "ApiIntegrations.cs"
+  ],
+  "OBS Helloがありません。": [
+    "ApiIntegrations.cs"
+  ],
+  "OBS WebSocket 5の接続を確認しました（状態の変更なし）。": [
+    "ApiIntegrations.cs"
+  ],
+  "OBSの応答を確認できません。": [
+    "ApiIntegrations.cs"
+  ],
+  "OBSの認証パスワードを指定してください。": [
+    "ApiIntegrations.cs"
+  ],
+  "OBSを開く": [
+    "IntegrationTemplates.cs"
+  ],
+  "OBS操作が不正です。": [
+    "ApiIntegrations.cs"
+  ],
+  "OBS操作が拒否されました。": [
+    "ApiIntegrations.cs"
+  ],
+  "OBS認証を確認できません。": [
+    "ApiIntegrations.cs"
+  ],
+  "OpenAI APIキーの管理を開く": [
+    "Web/app.js"
+  ],
+  "OpenAI APIキーは未設定です。": [
+    "AiStudio.cs"
+  ],
+  "OpenAI APIキーを入力してください。": [
+    "AiStudio.cs"
+  ],
+  "OpenAI APIキーを正しく入力してください。": [
+    "AiStudio.cs"
+  ],
+  "OpenAI APIキーを確認してください。": [
+    "AiStudio.cs"
+  ],
+  "OpenAIとの通信を完了できませんでした。自動再試行は行いません。": [
+    "AiStudio.cs"
+  ],
+  "OpenAIの対応するモデルIDを入力してください。": [
+    "AiStudio.cs"
+  ],
+  "OpenAIへ接続できません。APIキー・モデルの利用権限・接続を確認してください。": [
+    "AiStudio.cs"
+  ],
+  "OpenAI側の利用上限・残高・混雑を確認してください。自動再試行は行いません。": [
+    "AiStudio.cs"
+  ],
+  "Outlook（クラシック）": [
+    "IntegrationTemplates.cs"
+  ],
+  "PCでの確認を停止": [
+    "Web/app.js"
+  ],
+  "PCに保存されている設定ファイルをバックアップします。機器の現在値とは異なる場合があります。": [
+    "Web/app.js"
+  ],
+  "PCの保存ファイル": [
+    "Web/app.js"
+  ],
+  "PCの値は約2秒、本体は約5秒ごとに更新します。本体への数値更新では画像の保存・再転送を行いません。画面を閉じても常駐中は更新を続けます。": [
+    "Web/app.js"
+  ],
+  "PCの値を確認": [
+    "Web/app.js"
+  ],
+  "PC内の保存内容です。機器の現在値とは異なる場合があります。": [
+    "LegacySettingsPanel.cs"
+  ],
+  "PC版Discordの公式IPCに接続できません。Discordを起動してください。": [
+    "DiscordOAuth.cs"
+  ],
+  "PNGで保存": [
+    "community seed translations"
+  ],
+  "PNGと編集データ（JSON）": [
+    "Web/app.js"
+  ],
+  "PNGと編集データ（JSON）を保存できます。本体背景への直接転送は未対応です。画像はこのPC内だけで処理します。": [
+    "Web/app.js"
+  ],
+  "PNGを書き出す ↗": [
+    "Web/kb7-background.html"
+  ],
+  "PNG・BMPと補正設定（JSON）": [
+    "Web/app.js"
+  ],
+  "PNG・BMPと補正設定（JSON）を保存できます。本体背景への直接転送は未対応です。画像はこのPC内だけで処理します。": [
+    "Web/app.js"
+  ],
+  "PNG・JPEG・WebP ／ 5MBまで": [
+    "Web/app.js"
+  ],
+  "PNG画像 (*.png)|*.png|BMP画像 (*.bmp)|*.bmp|編集データ (*.json)|*.json|すべてのファイル (*.*)|*.*": [
+    "DesktopWindow.cs"
+  ],
+  "PNG画像ではありません。": [
+    "AiStudio.cs"
+  ],
+  "PrintScreenなども、この画像枠からキーを入力するには「カスタムアイコンのタッチ操作を有効にする」とアプリの常駐が必要です。": [
+    "Web/app.js"
+  ],
+  "PrintScreenなども、画像に置き換えた枠の操作にはタッチ操作の有効化とアプリの常駐が必要です": [
+    "community seed translations"
+  ],
+  "RAM 使用率": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "RGB・画面上下の微調整": [
+    "Web/mouse-display-studio.html"
+  ],
+  "RPCの付与権限を確認できません。": [
+    "DiscordOAuth.cs"
+  ],
+  "RT 有効": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "RT有効": [
+    "Web/app.js"
+  ],
+  "Ryzen 5950Xの温度には、導入済みのPawnIOとCPU温度補助を使います。補助の起動時だけWindowsの管理者確認が必要です。": [
+    "Web/app.js"
+  ],
+  "SOCDのオン・オフを選んでください。": [
+    "AdvancedKeyboard.cs"
+  ],
+  "SOCDの組み合わせが相互に一致しません。純正アプリで確認してください。": [
+    "AdvancedKeyboard.cs"
+  ],
+  "SVGではありません。": [
+    "DisplayTilePreviews.cs"
+  ],
+  "Shift灯": [
+    "Web/app.js"
+  ],
+  "Shift表示灯": [
+    "KeyboardLeds.cs"
+  ],
+  "Slack APIが操作を受け付けました。": [
+    "ApiIntegrations.cs"
+  ],
+  "SlackのUser OAuth Token（xoxp-）を指定してください。": [
+    "ApiIntegrations.cs"
+  ],
+  "Slackの認証を確認しました。操作権限は実行時に確認されます。": [
+    "ApiIntegrations.cs"
+  ],
+  "SockJS応答が不正です。": [
+    "ApiIntegrations.cs"
+  ],
+  "SockJS応答数が不正です。": [
+    "ApiIntegrations.cs"
+  ],
+  "Stealth Pro IIの通信口を1つに絞れません。接続する送信機を1台にしてください。": [
+    "HeadsetControl.cs"
+  ],
+  "Steamを開く": [
+    "IntegrationTemplates.cs"
+  ],
+  "Streamlabs APIが操作を受け付けました。": [
+    "ApiIntegrations.cs"
+  ],
+  "Streamlabs Desktopの接続を確認しました（状態の変更なし）。": [
+    "ApiIntegrations.cs"
+  ],
+  "Streamlabsの完了応答を確認できません。": [
+    "ApiIntegrations.cs"
+  ],
+  "Streamlabsの接続を開始できません。": [
+    "ApiIntegrations.cs"
+  ],
+  "Streamlabs操作が拒否されました。": [
+    "ApiIntegrations.cs"
+  ],
+  "Streamlabs認証失敗": [
+    "ApiIntegrations.cs"
+  ],
+  "Superhuman Hearingの強さ": [
+    "HeadsetControl.cs"
+  ],
+  "Superhuman Hearingの種類": [
+    "HeadsetControl.cs"
+  ],
+  "Swarm IIとMC7 Studioを終了してから操作してください。": [
+    "DisplayControl.cs",
+    "MouseExtended.cs"
+  ],
+  "Swarm IIとOpenRGBを終了してから照明を開始してください。": [
+    "KeypadLive.cs"
+  ],
+  "Swarm IIなど同じ機器を設定するアプリを終了してください。": [
+    "DisplayTransaction.cs"
+  ],
+  "Swarm IIの内蔵アイコン（静的プレビュー）": [
+    "DisplayTilePreviews.cs"
+  ],
+  "Swarm IIの製品画像が見つかりません。画像を使うにはSwarm II本体を残してください。": [
+    "DeviceMaps.cs"
+  ],
+  "Swarm IIを終了し、操作中はキーを押さずにお待ちください。": [
+    "KeyboardControl.cs"
+  ],
+  "Swarm IIを終了してからミキサーを開始してください。": [
+    "KeyboardMixer.cs"
+  ],
+  "Swarm IIを終了してから操作してください。": [
+    "AnalogControl.cs",
+    "PhysicalKeys.cs"
+  ],
+  "Swarm IIを終了してから現在値を読んでください。変更は反映ボタンで送信します。": [
+    "HeadsetControl.cs"
+  ],
+  "Swarm IIを終了してから設定してください。": [
+    "KeyboardControl.cs"
+  ],
+  "Swarm IIを終了してから開始してください。": [
+    "IconActions.cs"
+  ],
+  "Swarm IIを終了してください。": [
+    "AdvancedKeyboard.cs",
+    "AdvancedKeyboardVerification.cs",
+    "IconActions.cs",
+    "KeyboardIconRead.cs"
+  ],
+  "TN 斜め上＋横・反転あり": [
+    "Web/mouse-display-studio.html"
+  ],
+  "TN 横・白っぽい場合": [
+    "Web/mouse-display-studio.html"
+  ],
+  "Teamsの旧サードパーティーデバイスAPIは提供終了が案内されています。会議中の操作はショートカット方式を維持します。": [
+    "Web/app.js"
+  ],
+  "Teams・Zoom": [
+    "Web/app.js"
+  ],
+  "To Doタグを付ける・外す": [
+    "IntegrationTemplates.cs"
+  ],
+  "Turtle Beach公式の説明": [
+    "Web/app.js"
+  ],
+  "Turtle Beach非公式　Command Series KB7 ディスプレイ背景エディター": [
+    "Web/kb7-background.html"
+  ],
+  "Turtle Beach非公式ディスプレイエディター": [
+    "DesktopWindow.cs",
+    "Web/index.html",
+    "community seed translations"
+  ],
+  "Turtle Beach非公式ディスプレイエディター内の画像作成ツールです。画像はこのPC内だけで処理します。本体背景への直接転送は未対応です。": [
+    "Web/kb7-background.html",
+    "Web/mouse-display-studio.html"
+  ],
+  "Twitchのチャット入力欄をクリックして使います。大文字・小文字を区別します。入力だけで送信はしません。Chromeなら対象アプリをchrome.exeへ変更します。": [
+    "IntegrationTemplates.cs"
+  ],
+  "USBで接続": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "USBと2.4GHz受信機に対応。無線の読み取り前はマウスを動かしてください。": [
+    "Web/app.js"
+  ],
+  "USBケーブル": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "USBケーブルで本体を接続してください。": [
+    "Web/app.js"
+  ],
+  "USB応答を取得できません。": [
+    "HeadsetControl.cs"
+  ],
+  "USB接続を確認してください": [
+    "Web/app.js"
+  ],
+  "USB機器を検出": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "USB送信に失敗しました。": [
+    "HeadsetControl.cs"
+  ],
+  "VBAエディターを切り替え": [
+    "IntegrationTemplates.cs"
+  ],
+  "W / S を選ぶ": [
+    "Web/app.js"
+  ],
+  "WebSocket応答が不正です。": [
+    "ApiIntegrations.cs"
+  ],
+  "Windowsで検出した接続口": [
+    "Web/app.js"
+  ],
+  "Windowsのスピーカーやマイクの音量を調整します。": [
+    "Web/app.js"
+  ],
+  "Windowsのスピーカー・マイク音量": [
+    "Web/app.js"
+  ],
+  "Windowsのスピーカー音量とマイク入力レベルを操作します。機器内EQとは別の設定です。": [
+    "Web/app.js"
+  ],
+  "Windowsの出力先が変わったためミキサーを停止しました。": [
+    "KeyboardMixer.cs"
+  ],
+  "Windowsの既定の出力先が変わりました。停止して設定し直してください。": [
+    "WindowsMixer.cs"
+  ],
+  "Windowsの既定の出力先で再生しているアプリを、本体のアプリ1〜6へ割り当てます。Swarm IIを終了して使ってください。「受信確認」は音量を変えずに操作だけを確認します。": [
+    "Web/app.js"
+  ],
+  "Windowsの設定を反映し、現在値を再取得しました。": [
+    "Web/app.js"
+  ],
+  "Windowsの音声アプリを読み取りました。": [
+    "Web/app.js"
+  ],
+  "Windows・便利ツール": [
+    "IntegrationTemplates.cs",
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "Windows起動時に常駐する": [
+    "TrayResident.cs",
+    "community seed translations"
+  ],
+  "Windows音声デバイスの現在値を取得しました。": [
+    "Web/app.js"
+  ],
+  "Windows音量": [
+    "LegacyMainForm.cs",
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "Word to Motionの項目1（設定が必要）": [
+    "IntegrationTemplates.cs"
+  ],
+  "Word to Motionの項目2（設定が必要）": [
+    "IntegrationTemplates.cs"
+  ],
+  "Word to Motionの項目{n}": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "Zoomで会議中の音声・映像・リアクションをAPI操作するには、Zoom内で動く連携アプリなどが必要です。この版ではショートカット方式を維持します。": [
+    "Web/app.js"
+  ],
+  "`)+editorField('起動オプション（必要なときだけ）',`": [
+    "Web/app.js"
+  ],
+  "`)+fieldRow('キーを組み合わせる',`": [
+    "Web/app.js"
+  ],
+  "`)+fieldRow('押して読み取る',`": [
+    "Web/app.js"
+  ],
+  "`)+fieldRow('画面消灯までの待機値',`": [
+    "Web/app.js"
+  ],
+  "`)+fieldRow('直接入力',`": [
+    "Web/app.js"
+  ],
+  "`)+fieldRow('起動引数',`": [
+    "Web/app.js"
+  ],
+  "`):editorField('デザイン',`": [
+    "Web/app.js"
+  ],
+  "`,'単位は未確認のため、本体の設定値で表示します。'))+extraCard('タッチ操作の振動','haptic',fieldRow('振動の強さ',`": [
+    "Web/app.js"
+  ],
+  "`,'指定したアプリが手前にあるときだけ実行する設定を引き継ぎます。')+editorField('画面名の条件（必要な場合）',`": [
+    "Web/app.js"
+  ],
+  "fieldRow('本体のアプリ '+(i+1),`": [
+    "Web/app.js"
+  ],
+  "px / 固定出力": [
+    "Web/mouse-display-studio.html"
+  ],
+  "{count} 個": [
+    "Web/app.js"
+  ],
+  "{count}か所の選択領域 · {source}": [
+    "Web/app.js"
+  ],
+  "{device} の対応状況": [
+    "Web/app.js"
+  ],
+  "{key}を含める": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "{status} · 受信 {received}回 · 反映 {applied}回": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "{target}は対象外のため変更しません。": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "{time} {target}へ反映": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "{time} 時点": [
+    "Web/app.js"
+  ],
+  "· 最終送信": [
+    "Web/app.js"
+  ],
+  "· 統合版": [
+    "Web/app.js"
+  ],
+  "· 自動検出通知を利用できません（再確認を利用）": [
+    "LegacyMainForm.cs"
+  ],
+  "↓ PNGを保存 · 220 × 76": [
+    "Web/mouse-display-studio.html"
+  ],
+  "① 1つ目": [
+    "Web/app.js"
+  ],
+  "② 2つ目": [
+    "Web/app.js"
+  ],
+  "● ブラウザ内で処理・画像の送信なし": [
+    "Web/mouse-display-studio.html"
+  ],
+  "⚠ 領域が重なっています。": [
+    "Web/kb7-background.html",
+    "Web/kb7-background.js"
+  ],
+  "。「動作を保存」で登録できます。": [
+    "Web/app.js"
+  ],
+  "「作動点を読み取る」を押してください。": [
+    "Web/app.js"
+  ],
+  "「現在の効果・色を維持」では色を変更しません。": [
+    "Web/app.js"
+  ],
+  "「現在値を読み取る」を押すと、取得できた項目を編集できます。": [
+    "Web/app.js"
+  ],
+  "「画像を選ぶ」から通話リアクションのテンプレートを選んでください。": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "「背景を調整」でプレビューをドラッグすると、切り抜く位置を動かせます。": [
+    "Web/kb7-background.html"
+  ],
+  "「音声デバイスを読み取る」を押してください。": [
+    "Web/app.js"
+  ],
+  "」の応答がありません。電源と接続先を確認してください。": [
+    "HeadsetControl.cs"
+  ],
+  "」を含む画面を手前に表示してください。": [
+    "IconActions.cs"
+  ],
+  "」を手前に表示してから押してください。": [
+    "IconActions.cs"
+  ],
+  "いいね": [
+    "IntegrationTemplates.cs",
+    "MeetingReactions.cs"
+  ],
+  "いったんミキサーを停止してから設定してください。": [
+    "KeyboardMixer.cs"
+  ],
+  "いつもの視点に、色を合わせる。": [
+    "Web/mouse-display-studio.html"
+  ],
+  "かな / International2": [
+    "PhysicalKeys.cs"
+  ],
+  "かわいい": [
+    "community seed translations"
+  ],
+  "ここを選び、本体のカスタム画像を押してください": [
+    "Web/input-check.html"
+  ],
+  "このEQを機器に反映": [
+    "HeadsetControl.cs"
+  ],
+  "このPCだけに接続": [
+    "Web/app.js"
+  ],
+  "このPCにインストールされたSwarm II": [
+    "DeviceMaps.cs"
+  ],
+  "このPCのDiscord秘密情報を削除しました。Discord側の認可は「認証済みアプリ」から取り消せます。": [
+    "DiscordOAuth.cs"
+  ],
+  "このPCのOpenAI APIキーを削除しました。": [
+    "AiStudio.cs"
+  ],
+  "このPCの「DisplayDesk.exe」を開いてください。": [
+    "Web/app.js"
+  ],
+  "このSOCD設定の形式は未対応です。": [
+    "AdvancedKeyboard.cs"
+  ],
+  "このアプリの編集データを選んでください": [
+    "Web/kb7-background.html",
+    "Web/kb7-background.js"
+  ],
+  "このキーの対応位置は未確認です。別のキーを選んでください。": [
+    "AdvancedKeyboard.cs"
+  ],
+  "このキーの画像を使う": [
+    "community seed translations"
+  ],
+  "このキーはラピッドトリガーなどのアナログ機能を使用中です。先にその機能を無効にしてください。": [
+    "AnalogControl.cs"
+  ],
+  "このキーは他のアナログ機能を使用中です。純正側で解除してから設定してください。": [
+    "AdvancedKeyboard.cs"
+  ],
+  "このキーは作動点の対応位置を確認できていません。別のキーを選んでください。": [
+    "AnalogControl.cs"
+  ],
+  "このタブを閉じられます。": [
+    "Web/app.js"
+  ],
+  "このブラウザには保存できません。「設定を書出」を使ってください": [
+    "Web/mouse-display-studio.html",
+    "Web/mouse-display-studio.js"
+  ],
+  "このプロファイルでRTを使うキーに共通です。選択した1キーだけの感度ではありません。": [
+    "Web/app.js"
+  ],
+  "このページのいいね：": [
+    "Web/reaction-check.html"
+  ],
+  "このページの入力欄は、外部のチャットへつながっていません。入力した文字はこのページ内だけに表示します。": [
+    "Web/input-check.html"
+  ],
+  "このページ内だけでボタン操作を確認します。会議への参加・外部への送信・登録済みの設定変更は行いません。": [
+    "Web/reaction-check.html"
+  ],
+  "このラピッドトリガー設定の形式は未対応です。": [
+    "AdvancedKeyboard.cs"
+  ],
+  "このリアクションボタンは外部から操作できません。アプリ上で選んでください。": [
+    "MeetingReactions.cs"
+  ],
+  "この依頼のマクロ案は生成されませんでした。内容を変更してください。": [
+    "AiStudio.cs"
+  ],
+  "この効果の明るさだけを変更できません。固定色を選んでください。": [
+    "KeyboardControl.cs"
+  ],
+  "この図は後入力優先の説明です。": [
+    "Web/app.js"
+  ],
+  "この接続元からは操作できません。": [
+    "BrowserServer.cs"
+  ],
+  "この操作について": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "この操作方法には対応していません。": [
+    "BrowserServer.cs"
+  ],
+  "この文字を含む画面だけで動かします。ブラウザーの別タブへ誤って送らないための条件です。": [
+    "Web/app.js"
+  ],
+  "この文字・図形を使う": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "この本体専用キーは変更できません。": [
+    "PhysicalKeys.cs"
+  ],
+  "この枠に変更を保存します": [
+    "community seed translations"
+  ],
+  "この枠を使用": [
+    "Web/kb7-background.html"
+  ],
+  "この機器で使える機能と制限を確認します。": [
+    "Web/app.js"
+  ],
+  "この機器に画面はありません。": [
+    "KeyboardControl.cs"
+  ],
+  "この機器の保存済み設定をZIPでダウンロードできます。元の設定ファイルは変更しません。": [
+    "Web/app.js"
+  ],
+  "この欄にフォーカスがある間だけ、最大10秒読み取ります。Esc・別の欄への移動・画面切り替えで中止します。ブラウザーやWindowsに予約されたキーは手動で選んでください。": [
+    "Web/app.js"
+  ],
+  "この照明は接続プログラムの起動中に有効です。本体の保存設定は変更しません。タブを閉じても継続するため、終了時は「本体の照明に戻す」を押してください。": [
+    "Web/app.js"
+  ],
+  "この版の直接温度取得はRyzen 9 5950X用です。": [
+    "CpuTemperature.cs"
+  ],
+  "この版はOAuthと権限の確認までです。音声設定は変更せず、登録済みのDiscord操作はショートカット方式を維持します。基本情報だけの認可ではRPC確認が拒否される場合があります。": [
+    "Web/app.js"
+  ],
+  "この画像と操作を使う": [
+    "community seed translations"
+  ],
+  "この組み合わせは登録済みです。": [
+    "Web/app.js"
+  ],
+  "この組み合わせを保存": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "この表示を保存": [
+    "community seed translations"
+  ],
+  "ご自身のAPIキーを入力してください。生成にはOpenAI側のAPI利用料金が発生します。キーはこのWindowsユーザー向けに暗号化して保存し、画面へ返しません。": [
+    "Web/app.js"
+  ],
+  "さらに深く押す": [
+    "Web/app.js"
+  ],
+  "すべて": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "すべての表情を解除": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "すべての表情を解除（設定が必要）": [
+    "IntegrationTemplates.cs"
+  ],
+  "すべての選択を解除": [
+    "IntegrationTemplates.cs"
+  ],
+  "すべて有効": [
+    "Web/kb7-background.html"
+  ],
+  "すべて無効": [
+    "Web/kb7-background.html"
+  ],
+  "と登録済み": [
+    "Web/app.js"
+  ],
+  "どちらも押していない": [
+    "Web/app.js"
+  ],
+  "なし": [
+    "community seed translations"
+  ],
+  "のAPI接続を有効にしてください。": [
+    "ApiIntegrations.cs"
+  ],
+  "のAPI操作を確認できませんでした。重複実行を避けるため自動再試行しません。アプリ側の状態を確認してください。": [
+    "ApiIntegrations.cs"
+  ],
+  "の出力値": [
+    "Web/mouse-display-studio.html",
+    "Web/mouse-display-studio.js"
+  ],
+  "の色": [
+    "Web/app.js"
+  ],
+  "の製品画像": [
+    "DeviceMaps.cs"
+  ],
+  "は対象外のため変更しません。": [
+    "KeyboardMixer.cs"
+  ],
+  "びっくり": [
+    "MeetingReactions.cs"
+  ],
+  "への切り替え：": [
+    "KeyboardControl.cs"
+  ],
+  "へ反映": [
+    "KeyboardMixer.cs"
+  ],
+  "まず無補正で保存。上段のグレーと下段の色を、いつもの操作位置から確認します。": [
+    "Web/mouse-display-studio.html"
+  ],
+  "も押す": [
+    "Web/app.js"
+  ],
+  "やりたい操作": [
+    "community seed translations"
+  ],
+  "よく使う組み合わせ": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "ろ / International1": [
+    "PhysicalKeys.cs"
+  ],
+  "を保存しました。": [
+    "Web/app.js"
+  ],
+  "を保持したまま": [
+    "Web/app.js"
+  ],
+  "を入力（": [
+    "IntegrationTemplates.cs"
+  ],
+  "を押す": [
+    "Web/app.js"
+  ],
+  "を登録します。": [
+    "Web/app.js"
+  ],
+  "を選び直し、現在値を確認してください。": [
+    "KeyboardControl.cs"
+  ],
+  "を選び直してください。": [
+    "LightingReload.cs"
+  ],
+  "アイコン": [
+    "community seed translations"
+  ],
+  "アイコンのタッチ操作：停止": [
+    "community seed translations"
+  ],
+  "アイコンのタッチ操作：有効": [
+    "community seed translations"
+  ],
+  "アイコンのデザイン": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "アイコンの動作": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "アイコンの図柄": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "アイコンの対象枠が変わったか、幅の広い枠です。読み直してください。": [
+    "DisplayTransaction.cs"
+  ],
+  "アイコンの文字": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "アイコンの背景色": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "アイコンの設定が変わっています。動作を保存し直してください。": [
+    "IconActions.cs"
+  ],
+  "アイコンは空き枠かカスタム表示枠を選んでください。既存の機能を保護します。": [
+    "DisplayTransaction.cs"
+  ],
+  "アイコンを押したとき": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "アイコン動作の指定が不正です。": [
+    "IconActions.cs"
+  ],
+  "アイコン動作の操作が不正です。": [
+    "IconActions.cs"
+  ],
+  "アイコン用ショートカットが別のアプリで使用されています:": [
+    "IconHotkeys.cs"
+  ],
+  "アイコン用ショートカットの登録が完了しませんでした。": [
+    "IconHotkeys.cs"
+  ],
+  "アイコン画像のサイズが一致しません。": [
+    "DisplayTransaction.cs"
+  ],
+  "アイコン画像を読み込めませんでした。": [
+    "Web/app.js"
+  ],
+  "アイコン表示枠の読み戻しが一致しません。": [
+    "DisplayTransaction.cs"
+  ],
+  "アイコン転送を時間制限で停止しました。表示枠の参照は変更していません。": [
+    "DisplayTransaction.cs"
+  ],
+  "アイコン間隔を優先して配置": [
+    "Web/kb7-background.html"
+  ],
+  "アクセサリーを表示・非表示": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "アクセサリーを表示・非表示（設定が必要）": [
+    "IntegrationTemplates.cs"
+  ],
+  "アクチュエーションポイント": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "アニメーションを再生": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "アニメーションを再生（設定が必要）": [
+    "IntegrationTemplates.cs"
+  ],
+  "アニメーション効果で使用します。": [
+    "Web/app.js"
+  ],
+  "アプリ": [
+    "KeyboardMixer.cs",
+    "community seed translations"
+  ],
+  "アプリ (*.exe)|*.exe": [
+    "DesktopWindow.cs"
+  ],
+  "アプリ {n}": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "アプリに表示される正確な名前": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "アプリの .exe ファイル": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "アプリのAPIで操作": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "アプリのAPI接続": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "アプリのAPI接続を設定": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "アプリのメニュー": [
+    "Web/app.js"
+  ],
+  "アプリの操作": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "アプリは6枠以内で重複なく選んでください。": [
+    "KeyboardMixer.cs"
+  ],
+  "アプリを終了": [
+    "community seed translations"
+  ],
+  "アプリを起動": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "アプリ一覧を読み取る": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "アプリ連携テンプレート": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "アプリ連携・AI作成は各サービスの設定が必要です。すべての純正ウィジェットの状態同期、Spotifyの曲名の自動表示、ファームウェア更新は未対応です。": [
+    "Web/app.js"
+  ],
+  "アングルスナップ": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "アートボードツール": [
+    "IntegrationTemplates.cs"
+  ],
+  "イコライザー": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "インストール済みSwarm IIから、このPC内だけで画像を読み込みます。": [
+    "Web/app.js"
+  ],
+  "ウィンドウ名に「": [
+    "IconActions.cs"
+  ],
+  "ウェーブ": [
+    "KeyboardControl.cs",
+    "MouseControl.cs",
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "エクスプローラー": [
+    "IntegrationTemplates.cs",
+    "community seed translations"
+  ],
+  "エクスプローラーを開く": [
+    "IntegrationTemplates.cs",
+    "community seed translations"
+  ],
+  "エディターを終了": [
+    "TrayResident.cs",
+    "community seed translations"
+  ],
+  "エディターを終了しました": [
+    "Web/app.js"
+  ],
+  "エディターを開いています…": [
+    "Web/index.html",
+    "community seed translations"
+  ],
+  "エモート名を入力：": [
+    "IntegrationTemplates.cs"
+  ],
+  "エモート名を入力：HeyGuys": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "エモート名を入力：bleedPurple": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "エモート名を入力：{name}": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "エラーを表示": [
+    "IntegrationTemplates.cs",
+    "community seed translations"
+  ],
+  "オフ": [
+    "HeadsetControl.cs",
+    "MouseControl.cs",
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "オフラインで動作 · 画像送信なし": [
+    "Web/kb7-background.html"
+  ],
+  "オン": [
+    "HeadsetControl.cs",
+    "community seed translations"
+  ],
+  "オーディオゲイン": [
+    "IntegrationTemplates.cs"
+  ],
+  "カスタム": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "カスタムアイコンのタッチ操作を一時停止": [
+    "community seed translations"
+  ],
+  "カスタムアイコンのタッチ操作を有効にする": [
+    "community seed translations"
+  ],
+  "カスタムステータスを消す": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "カスタムステータスを消す（API）": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "カスタム画像": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "カスタム画像に置き換えた標準キーについて": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "カスタム画像の作成": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "カスタム画像転送": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "カメラのオン・オフ": [
+    "IntegrationTemplates.cs",
+    "community seed translations"
+  ],
+  "カメラをキャリブレーション": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "カメラをキャリブレーション（設定が必要）": [
+    "IntegrationTemplates.cs"
+  ],
+  "カーブを直線に戻す": [
+    "Web/mouse-display-studio.html"
+  ],
+  "ガイド・番号・選択枠は書き出されません": [
+    "Web/kb7-background.html"
+  ],
+  "キャンセル": [
+    "community seed translations"
+  ],
+  "キューを保存": [
+    "IntegrationTemplates.cs"
+  ],
+  "キューを開始・一時停止": [
+    "IntegrationTemplates.cs"
+  ],
+  "キー": [
+    "AnalogControl.cs",
+    "DeviceMaps.cs",
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "キーごとのRT切替と、押す・離す動きの感度を調整。": [
+    "Web/app.js"
+  ],
+  "キーごとの照明色を選びます。": [
+    "Web/app.js"
+  ],
+  "キーとオン・オフを選んでください。": [
+    "AdvancedKeyboard.cs"
+  ],
+  "キーに触れていない": [
+    "Web/app.js"
+  ],
+  "キーの入力手順": [
+    "community seed translations"
+  ],
+  "キーの組み合わせが不正です。": [
+    "IconActions.cs"
+  ],
+  "キーの読み取りを開始": [
+    "community seed translations"
+  ],
+  "キーやアプリの操作は停止中です": [
+    "Web/app.js"
+  ],
+  "キーをA、F13、Ctrl+Shift+Sなどで入力してください。": [
+    "IconActions.cs"
+  ],
+  "キーを押しても送信は行いません。確認用の一時設定では「👍 HeyGuys」を入力します。": [
+    "Web/input-check.html"
+  ],
+  "キーを組み合わせる": [
+    "community seed translations"
+  ],
+  "キーを送信できません。管理者権限のアプリなどには送信できない場合があります。": [
+    "IconActions.cs"
+  ],
+  "キーを選び、入力が始まる深さを調整します。": [
+    "Web/app.js"
+  ],
+  "キーを選び、右側のボタンで有効・無効を保存します。": [
+    "Web/app.js"
+  ],
+  "キーを選ぶ": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "キーを選んでください": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "キーを選んでください。": [
+    "AdvancedKeyboard.cs",
+    "AnalogControl.cs",
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "キーを選んで作動点を設定": [
+    "Web/app.js"
+  ],
+  "キーボードが設定を拒否しました。": [
+    "KeyboardControl.cs"
+  ],
+  "キーボードの処理を中止しました。10秒以上待ってから現在値を確認してください。": [
+    "KeyboardControl.cs"
+  ],
+  "キーボードの処理結果を取得できません。": [
+    "KeyboardControl.cs"
+  ],
+  "キーボードの応答がありません。現在値を再取得してください。": [
+    "KeyboardControl.cs"
+  ],
+  "キーボードの操作指定が不正です。": [
+    "KeyboardControl.cs"
+  ],
+  "キーボードの照明": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "キーボードの照明効果": [
+    "Web/app.js"
+  ],
+  "キーボードの照明色": [
+    "Web/app.js"
+  ],
+  "キーボードの設定を取得できません。": [
+    "KeyboardControl.cs"
+  ],
+  "キーボードの設定を送信できません。": [
+    "KeyboardControl.cs"
+  ],
+  "キーボードの設定口を開けません。": [
+    "KeyboardControl.cs"
+  ],
+  "キーボードの設定応答がありません。少し待ってから再取得してください。": [
+    "KeyboardControl.cs"
+  ],
+  "キーボードの設定接続を1台に絞れません。": [
+    "AnalogControl.cs",
+    "PhysicalKeys.cs"
+  ],
+  "キー・表示灯・リストレストを、個別に色分け。": [
+    "Web/app.js"
+  ],
+  "キー別に指定した作動点が優先されます。ラピッドトリガーは専用の設定画面で調整できます。": [
+    "Web/app.js"
+  ],
+  "キー別の色": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "キー別作動点のレコードではありません。": [
+    "KeyboardControl.cs"
+  ],
+  "キー別作動点の形式・プロファイル・チェックサムが一致しません。": [
+    "AnalogControl.cs"
+  ],
+  "キー別作動点の操作が不正です。": [
+    "AnalogControl.cs"
+  ],
+  "キー別作動点の読み戻しが一致しません。現在値を再取得してください。": [
+    "AnalogControl.cs"
+  ],
+  "キー割り当て": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "キー割り当ての指定が不正です。": [
+    "PhysicalKeys.cs"
+  ],
+  "キー割り当ての読み戻しが一致しません。": [
+    "DisplayTransaction.cs"
+  ],
+  "キー割り当てを保存し、読み戻しを確認しました。": [
+    "Web/app.js"
+  ],
+  "キー画像：{style}": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "キー設定": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "キー設定が他で変更されています。読み直してください。": [
+    "PhysicalKeys.cs"
+  ],
+  "キー設定の読み戻しが一致しません。現在値を確認してください。": [
+    "PhysicalKeys.cs"
+  ],
+  "キー設定の項目": [
+    "Web/app.js"
+  ],
+  "クリックの反応時間": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "クール": [
+    "community seed translations"
+  ],
+  "グリッド表示": [
+    "IntegrationTemplates.cs"
+  ],
+  "グループ": [
+    "LegacySettingsPanel.cs",
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "グループ→アプリ→操作の順で選べます。選ぶとキーと対象アプリを自動入力します。「動作を保存」で選択中のカスタム画像枠に登録できます。ソフト側のキー設定は変更しません。画像を作っただけでは本体へ転送しません。会議リアクションには標準キー方式と画面操作方式（検証中）があります。API操作は接続設定後に使えます。": [
+    "Web/app.js"
+  ],
+  "グループ解除": [
+    "IntegrationTemplates.cs"
+  ],
+  "ゲーム": [
+    "IntegrationTemplates.cs",
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "ゲームEQ": [
+    "HeadsetControl.cs",
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "ゲームEQ・マイクEQ": [
+    "Web/app.js"
+  ],
+  "ゲームのイコライザー": [
+    "Web/app.js"
+  ],
+  "ゲーム／チャット比率": [
+    "HeadsetControl.cs"
+  ],
+  "コピー": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "コメントを追加": [
+    "IntegrationTemplates.cs"
+  ],
+  "コンテンツを更新": [
+    "IntegrationTemplates.cs"
+  ],
+  "サウンド": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "サウンドとマイクを、あなたの聴きやすさに。": [
+    "Web/app.js"
+  ],
+  "サンプル / HORIZON": [
+    "Web/mouse-display-studio.html"
+  ],
+  "サンプルに戻す": [
+    "Web/mouse-display-studio.html"
+  ],
+  "サンプルを試す": [
+    "Web/kb7-background.html"
+  ],
+  "サンプルを配置しました。ご自分の画像に差し替えられます": [
+    "Web/kb7-background.html",
+    "Web/kb7-background.js"
+  ],
+  "サンプル：山と月": [
+    "Web/kb7-background.html",
+    "Web/kb7-background.js"
+  ],
+  "シェイプ形成ツール": [
+    "IntegrationTemplates.cs"
+  ],
+  "システム全体": [
+    "community seed translations"
+  ],
+  "システム音": [
+    "WindowsMixer.cs",
+    "community seed translations"
+  ],
+  "ショートカットキー": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "シンプル": [
+    "community seed translations"
+  ],
+  "シーン名": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "シーン名を1つに特定できません。": [
+    "ApiIntegrations.cs"
+  ],
+  "スタンバイ値": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "ステージ": [
+    "MouseControl.cs"
+  ],
+  "ステータスを「会議中」にする（1時間）": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "ステータスを「会議中」にする（1時間）（API）": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "スピーカー": [
+    "Web/app.js"
+  ],
+  "セルの書式設定": [
+    "IntegrationTemplates.cs"
+  ],
+  "セルを編集": [
+    "IntegrationTemplates.cs"
+  ],
+  "センサー": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "センサー設定が変わりました。現在値を読み直してください。": [
+    "MouseExtended.cs"
+  ],
+  "ソースを追加": [
+    "IntegrationTemplates.cs"
+  ],
+  "タッチ通知を受信できません。": [
+    "IconActions.cs"
+  ],
+  "ダイレクトメッセージを選ぶ": [
+    "IntegrationTemplates.cs"
+  ],
+  "ダイレクト選択ツール": [
+    "IntegrationTemplates.cs"
+  ],
+  "ダブルクリック": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "ダブルクリックで初期値": [
+    "Web/mouse-display-studio.html",
+    "Web/mouse-display-studio.js"
+  ],
+  "チャットに": [
+    "IntegrationTemplates.cs"
+  ],
+  "チャットに👍を入力（いいね）": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "チャットに👏を入力（拍手）": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "チャット・チャンネルへ移動": [
+    "IntegrationTemplates.cs"
+  ],
+  "テキスト": [
+    "LocalSettings.cs"
+  ],
+  "テンキー・その他": [
+    "PhysicalKeys.cs"
+  ],
+  "テンプレートを設定欄へ入力しました。内容を確認して「動作を保存」を押してください。": [
+    "Web/app.js"
+  ],
+  "テーブルの作成": [
+    "IntegrationTemplates.cs"
+  ],
+  "ディスプレイの表示枠": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "ディスプレイ設定": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "デザインを選ぶ": [
+    "Web/app.js"
+  ],
+  "デバウンス": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "ナビゲーションを表示・非表示": [
+    "IntegrationTemplates.cs"
+  ],
+  "ノイズキャンセリング": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "ノイズキャンセリング（ANC）": [
+    "HeadsetControl.cs"
+  ],
+  "ノイズゲート": [
+    "HeadsetControl.cs",
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "ノイズゲートの強さ": [
+    "HeadsetControl.cs"
+  ],
+  "ノイズゲート切替": [
+    "HeadsetControl.cs"
+  ],
+  "ノイズプリントを取得（波形）": [
+    "IntegrationTemplates.cs"
+  ],
+  "ノイズ低減や音の聴こえ方を調整します。": [
+    "Web/app.js"
+  ],
+  "ハドルから退出": [
+    "MeetingReactions.cs"
+  ],
+  "ハドルから退出する": [
+    "MeetingReactions.cs"
+  ],
+  "ハドルのミュート切り替え": [
+    "IntegrationTemplates.cs"
+  ],
+  "ハドルを退出": [
+    "MeetingReactions.cs"
+  ],
+  "ハート": [
+    "MeetingReactions.cs"
+  ],
+  "ハートビート": [
+    "MouseControl.cs",
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "バックアップのダウンロードを開始しました。": [
+    "Web/app.js"
+  ],
+  "バックアップを保存": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "バックアップを保存しました。元の設定は変更していません。": [
+    "LegacySettingsPanel.cs"
+  ],
+  "バッテリー": [
+    "HeadsetControl.cs",
+    "community seed translations"
+  ],
+  "バッテリー未取得": [
+    "HeadsetControl.cs",
+    "community seed translations"
+  ],
+  "パネルの表示・非表示": [
+    "IntegrationTemplates.cs"
+  ],
+  "ファイルを読み込めませんでした": [
+    "Web/kb7-background.html",
+    "Web/kb7-background.js"
+  ],
+  "ファンクション": [
+    "PhysicalKeys.cs",
+    "Web/key-editor.js"
+  ],
+  "フィルターを解除": [
+    "IntegrationTemplates.cs"
+  ],
+  "ブループリント1を呼び出す（設定が必要）": [
+    "IntegrationTemplates.cs"
+  ],
+  "ブループリント2を呼び出す（設定が必要）": [
+    "IntegrationTemplates.cs"
+  ],
+  "ブループリント3を呼び出す（設定が必要）": [
+    "IntegrationTemplates.cs"
+  ],
+  "ブループリント4を呼び出す（設定が必要）": [
+    "IntegrationTemplates.cs"
+  ],
+  "ブループリント5を呼び出す（設定が必要）": [
+    "IntegrationTemplates.cs"
+  ],
+  "ブループリント{n}を呼び出す": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "プログラムのパス": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "プログラム起動": [
+    "community seed translations"
+  ],
+  "プロジェクトに新規フォルダー": [
+    "IntegrationTemplates.cs"
+  ],
+  "プロジェクト内を検索": [
+    "IntegrationTemplates.cs"
+  ],
+  "プロジェクト設定": [
+    "IntegrationTemplates.cs"
+  ],
+  "プロファイル": [
+    "KeyboardControl.cs",
+    "MouseControl.cs",
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "プロファイル {n}": [
+    "community seed translations"
+  ],
+  "プロファイルが不正です。": [
+    "KeyboardControl.cs",
+    "KeyboardIconRead.cs"
+  ],
+  "プロファイルが切り替わりました。もう一度押してください。": [
+    "KeyboardIconRead.cs"
+  ],
+  "プロファイルが変わったため表示送信を停止しました。": [
+    "DisplayTransaction.cs"
+  ],
+  "プロファイルについて": [
+    "Web/app.js"
+  ],
+  "プロファイルの切り替え応答がありません。": [
+    "KeyboardControl.cs"
+  ],
+  "プロファイルを選択": [
+    "community seed translations"
+  ],
+  "プロファイル切り替え": [
+    "Web/app.js"
+  ],
+  "ヘッドセットの状態を確認できません。電源と接続先を確認してください。": [
+    "HeadsetControl.cs"
+  ],
+  "ヘッドセット設定": [
+    "LegacyMainForm.cs"
+  ],
+  "ペンツール": [
+    "IntegrationTemplates.cs"
+  ],
+  "ページ": [
+    "IconActions.cs",
+    "community seed translations"
+  ],
+  "ページ {n}": [
+    "community seed translations"
+  ],
+  "ページパネル": [
+    "IntegrationTemplates.cs"
+  ],
+  "ページ全体表示を切り替え": [
+    "IntegrationTemplates.cs"
+  ],
+  "ホイール上": [
+    "Web/app.js"
+  ],
+  "ホイール下": [
+    "Web/app.js"
+  ],
+  "ホイール右": [
+    "Web/app.js"
+  ],
+  "ホイール左": [
+    "Web/app.js"
+  ],
+  "ホイール押し込み": [
+    "Web/app.js"
+  ],
+  "ホットキー": [
+    "community seed translations"
+  ],
+  "ホットキーの定型": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "ホットキー読み取り": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "ボイスチャンネルから切断": [
+    "MeetingReactions.cs"
+  ],
+  "ボタン": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "ボタンのプロファイルが一致しません。": [
+    "MouseExtended.cs"
+  ],
+  "ボタンの割り当ては「ボタン」タブで変更できます。選択した番号に対応する項目へ移動します。": [
+    "Web/app.js"
+  ],
+  "ボタンの変更指定が不正です。": [
+    "MouseExtended.cs"
+  ],
+  "ボタン・ダイヤル・自動電源オフを設定します。": [
+    "Web/app.js"
+  ],
+  "ボタン・振動・省電力・画面": [
+    "Web/app.js"
+  ],
+  "ボタン・電源": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "ボタン割り当て": [
+    "community seed translations"
+  ],
+  "ボタン設定へ": [
+    "Web/app.js"
+  ],
+  "ボリュームミキサー": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "ポーリングレート": [
+    "MouseControl.cs",
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "マイク": [
+    "HeadsetControl.cs",
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "マイクEQ": [
+    "HeadsetControl.cs",
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "マイクのAIノイズ低減": [
+    "HeadsetControl.cs",
+    "community seed translations"
+  ],
+  "マイクのイコライザー": [
+    "Web/app.js"
+  ],
+  "マイクのノイズゲート": [
+    "HeadsetControl.cs"
+  ],
+  "マイクのミュート切り替え": [
+    "IntegrationTemplates.cs",
+    "community seed translations"
+  ],
+  "マイクの音質・モニター・ノイズ低減を調整します。": [
+    "Web/app.js"
+  ],
+  "マイクモニター": [
+    "HeadsetControl.cs",
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "マイクモニターの音量": [
+    "HeadsetControl.cs"
+  ],
+  "マイクモニター・AIノイズ低減・ノイズゲート": [
+    "Web/app.js"
+  ],
+  "マイク入力": [
+    "Web/app.js"
+  ],
+  "マウスがPCへ情報を送る頻度を設定します。": [
+    "Web/app.js"
+  ],
+  "マウスの各ボタンに操作を割り当てます。": [
+    "Web/app.js"
+  ],
+  "マウスの液晶用に、画像のサイズと色を調整。": [
+    "Web/mouse-display-studio.html"
+  ],
+  "マウスの照明": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "マウス設定（有線）": [
+    "LegacyMainForm.cs"
+  ],
+  "マクロ": [
+    "community seed translations"
+  ],
+  "マクロの手順がありません。": [
+    "AiStudio.cs"
+  ],
+  "マクロや登録したパスなどが含まれる場合があります。ファイルはこのPC内だけで処理します。": [
+    "Web/app.js"
+  ],
+  "マクロ手順の形式が不正です。": [
+    "AiStudio.cs"
+  ],
+  "マクロ案に未対応の項目があります。": [
+    "AiStudio.cs"
+  ],
+  "マクロ案の大きさが不正です。": [
+    "AiStudio.cs"
+  ],
+  "マクロ案の生成が完了しませんでした。説明を短くして再度お試しください。": [
+    "AiStudio.cs"
+  ],
+  "マクロ案の説明が不正です。": [
+    "AiStudio.cs"
+  ],
+  "マーカーを追加": [
+    "IntegrationTemplates.cs"
+  ],
+  "ミキサーのアプリ{n}": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "ミキサーの対象が不正です。": [
+    "KeyboardMixer.cs"
+  ],
+  "ミキサーの操作が不正です。": [
+    "KeyboardMixer.cs"
+  ],
+  "ミキサーの状態が不正です。": [
+    "KeyboardMixer.cs"
+  ],
+  "ミキサーを停止": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "ミュート": [
+    "KeyboardMixer.cs",
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "ミュートにする": [
+    "LegacyAudioPanel.cs",
+    "Web/app.js"
+  ],
+  "ミュートを解除": [
+    "LegacyAudioPanel.cs"
+  ],
+  "ミュート切替": [
+    "LegacyAudioPanel.cs"
+  ],
+  "ミュート解除": [
+    "KeyboardMixer.cs"
+  ],
+  "メッセージを検索": [
+    "IntegrationTemplates.cs"
+  ],
+  "メディア": [
+    "Web/key-editor.js"
+  ],
+  "メモ帳": [
+    "IntegrationTemplates.cs",
+    "community seed translations"
+  ],
+  "メモ帳を開く": [
+    "IntegrationTemplates.cs",
+    "community seed translations"
+  ],
+  "メールを新規作成（下書き）": [
+    "IntegrationTemplates.cs"
+  ],
+  "メール・予定を検索": [
+    "IntegrationTemplates.cs"
+  ],
+  "メール画面へ移動": [
+    "IntegrationTemplates.cs"
+  ],
+  "ライブラリモジュール": [
+    "IntegrationTemplates.cs"
+  ],
+  "ライブ照明を停止し、本体照明への復帰を送信しました。": [
+    "Web/app.js"
+  ],
+  "ラピッドトリガー": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "ラベル1で絞り込み": [
+    "IntegrationTemplates.cs"
+  ],
+  "リアクション": [
+    "MeetingReactions.cs"
+  ],
+  "リアクションの候補が複数あるため選択しませんでした。": [
+    "MeetingReactions.cs"
+  ],
+  "リアクションの操作を試す": [
+    "Web/reaction-check.html"
+  ],
+  "リアクションを試す": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "リアクションを送信": [
+    "MeetingReactions.cs"
+  ],
+  "リアクションボタンを操作（送信結果未確認）": [
+    "IconActions.cs"
+  ],
+  "リアクション一覧は開きましたが、指定の絵文字を確認できません。アプリ上で選んでください。自動再送はしません。": [
+    "MeetingReactions.cs"
+  ],
+  "リアクション操作が時間切れになりました。自動再送はしません。": [
+    "MeetingReactions.cs"
+  ],
+  "リアクション確認の指定が不正です。": [
+    "BrowserServer.cs"
+  ],
+  "リストレスト": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "リストレスト 右": [
+    "KeyboardLeds.cs",
+    "Web/app.js"
+  ],
+  "リストレスト 左": [
+    "KeyboardLeds.cs",
+    "Web/app.js"
+  ],
+  "リセット": [
+    "community seed translations"
+  ],
+  "リンク・リンク解除": [
+    "IntegrationTemplates.cs"
+  ],
+  "ルーペ表示": [
+    "IntegrationTemplates.cs"
+  ],
+  "レイヤーが不正です。": [
+    "PhysicalKeyData.cs"
+  ],
+  "レイヤーを複製": [
+    "IntegrationTemplates.cs"
+  ],
+  "レイヤーパネル": [
+    "IntegrationTemplates.cs"
+  ],
+  "ログを表示": [
+    "IntegrationTemplates.cs",
+    "community seed translations"
+  ],
+  "ローカル接続を終了しました。": [
+    "TrayResident.cs"
+  ],
+  "・枠": [
+    "IconActions.cs"
+  ],
+  "一時停止": [
+    "community seed translations"
+  ],
+  "一時切替で保存済み照明を再読み込み": [
+    "community seed translations"
+  ],
+  "一覧からキーを選んでください。": [
+    "Web/key-editor.js"
+  ],
+  "一覧を読み取ってください。": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "一部の設定は変更済みの可能性があります。": [
+    "HeadsetControl.cs"
+  ],
+  "一部の項目は応答がなく使用できません。": [
+    "HeadsetControl.cs"
+  ],
+  "上": [
+    "community seed translations"
+  ],
+  "上から（mm）": [
+    "Web/kb7-background.html",
+    "Web/kb7-background.js"
+  ],
+  "上のセルを下へコピー": [
+    "IntegrationTemplates.cs"
+  ],
+  "上の階層へ移動": [
+    "IntegrationTemplates.cs"
+  ],
+  "上スクロール": [
+    "Web/app.js"
+  ],
+  "上下": [
+    "Web/kb7-background.html",
+    "Web/kb7-background.js"
+  ],
+  "上下の明るさは、書き出す画像の上端から下端へなだらかに適用します。回転・反転による向きの変更後にかかります。": [
+    "Web/mouse-display-studio.html"
+  ],
+  "上下反転": [
+    "Web/mouse-display-studio.html",
+    "community seed translations"
+  ],
+  "上余白（mm）": [
+    "Web/kb7-background.html",
+    "Web/kb7-background.js"
+  ],
+  "上側ボタン": [
+    "Web/app.js"
+  ],
+  "上面・側面を選んで設定します。": [
+    "Web/app.js"
+  ],
+  "下": [
+    "community seed translations"
+  ],
+  "下スクロール": [
+    "Web/app.js"
+  ],
+  "下余白（mm）": [
+    "Web/kb7-background.html",
+    "Web/kb7-background.js"
+  ],
+  "下側ダイヤル": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "下側ダイヤルの機能": [
+    "HeadsetControl.cs"
+  ],
+  "両方を離す": [
+    "Web/app.js"
+  ],
+  "中": [
+    "community seed translations"
+  ],
+  "中央": [
+    "Web/mouse-display-studio.html"
+  ],
+  "中央クリック": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "中止しました": [
+    "Web/app.js"
+  ],
+  "予定を新規作成（入力画面）": [
+    "IntegrationTemplates.cs"
+  ],
+  "予定表へ移動": [
+    "IntegrationTemplates.cs"
+  ],
+  "今回は単一キーの保存に対応しています。複数キーのホットキーやマクロの登録欄ではありません。": [
+    "Web/app.js"
+  ],
+  "他の枠は変更しません": [
+    "community seed translations"
+  ],
+  "他の省電力設定との組み合わせを保護するため、この項目は表示のみです。": [
+    "Web/app.js"
+  ],
+  "以前の登録は実行しません。この画面で保存し直してください。": [
+    "Web/app.js"
+  ],
+  "件の保存項目。元の設定は変更していません。": [
+    "LegacySettingsPanel.cs"
+  ],
+  "会話へ移動": [
+    "IntegrationTemplates.cs"
+  ],
+  "会話を探す・新しいチャット": [
+    "IntegrationTemplates.cs"
+  ],
+  "会話・チャンネルへ移動": [
+    "IntegrationTemplates.cs"
+  ],
+  "会議から退出": [
+    "MeetingReactions.cs"
+  ],
+  "会議で挙手・手を下げる": [
+    "IntegrationTemplates.cs"
+  ],
+  "会議にいいねを送る": [
+    "IntegrationTemplates.cs"
+  ],
+  "会議にお祝いを送る": [
+    "IntegrationTemplates.cs"
+  ],
+  "会議にハートを送る": [
+    "IntegrationTemplates.cs"
+  ],
+  "会議に拍手を送る（音付き）": [
+    "IntegrationTemplates.cs"
+  ],
+  "会議に笑顔を送る": [
+    "IntegrationTemplates.cs"
+  ],
+  "会議に驚きを送る": [
+    "IntegrationTemplates.cs"
+  ],
+  "会議のリアクション一覧を開く": [
+    "IntegrationTemplates.cs"
+  ],
+  "会議チャットを開く・閉じる": [
+    "IntegrationTemplates.cs"
+  ],
+  "会議・チャット": [
+    "IntegrationTemplates.cs",
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "会議中": [
+    "ApiIntegrations.cs"
+  ],
+  "位置": [
+    "Web/kb7-background.html",
+    "Web/kb7-background.js"
+  ],
+  "位置 01": [
+    "Web/kb7-background.html"
+  ],
+  "位置と領域の横幅は480÷57、縦の高さは800÷93でmmからpxへ換算します。横16.5mm・縦16.7mmの領域は約139×144pxです。幅と高さをそれぞれ実測値に合わせてください。": [
+    "Web/kb7-background.html"
+  ],
+  "位置はディスプレイ左上からのmm。プレビューでも枠をドラッグして移動できます。": [
+    "Web/kb7-background.html"
+  ],
+  "位置をリセット": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "位置をリセット（設定が必要）": [
+    "IntegrationTemplates.cs"
+  ],
+  "位置を整列に戻す": [
+    "Web/kb7-background.html"
+  ],
+  "低音ブースト": [
+    "HeadsetControl.cs"
+  ],
+  "何もしない（画像だけ）": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "余白": [
+    "Web/mouse-display-studio.html"
+  ],
+  "余白を優先して均等配置": [
+    "Web/kb7-background.html"
+  ],
+  "作動点": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "作動点の操作指定が不正です。": [
+    "AnalogControl.cs"
+  ],
+  "作動点の読み戻しが一致しません。現在値を確認してください。": [
+    "AnalogControl.cs"
+  ],
+  "作動点は0.1〜3.2 mmです。": [
+    "AnalogControl.cs"
+  ],
+  "作動点を0.1〜3.2 mmで入力してください。": [
+    "Web/app.js"
+  ],
+  "作動点を読み取る": [
+    "Web/app.js"
+  ],
+  "作動点レコードの形式が一致しません。": [
+    "AnalogControl.cs"
+  ],
+  "作動点設定が変わっています。読み直してください。": [
+    "AnalogControl.cs"
+  ],
+  "使い方・制限": [
+    "Web/app.js"
+  ],
+  "使用する": [
+    "Web/app.js"
+  ],
+  "使用するステージ": [
+    "MouseControl.cs"
+  ],
+  "使用中のMC7プロファイルを確認できません。": [
+    "DisplayTransaction.cs"
+  ],
+  "使用中のプロファイルが変わったため、表示送信を停止しました。": [
+    "DisplayTransaction.cs"
+  ],
+  "使用中のプロファイルを読み取る": [
+    "community seed translations"
+  ],
+  "使用率・温度": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "使用率・温度の更新": [
+    "Web/app.js"
+  ],
+  "使用率・温度を設定": [
+    "community seed translations"
+  ],
+  "例：EXCEL.EXE": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "保存": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "保存しただけでは本体の割り当てを変更しません。テンプレートから「（API）」の付いた操作を選び、動作を保存してください。APIの失敗時は自動再送しません。": [
+    "Web/app.js"
+  ],
+  "保存したカメラ姿勢に切り替え": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "保存したカメラ姿勢に切り替え（設定が必要）": [
+    "IntegrationTemplates.cs"
+  ],
+  "保存した画像をマウス付属ソフトから転送してください。静止画のみ対応。GIFは読み込み時の1フレームを使います。": [
+    "Web/mouse-display-studio.html"
+  ],
+  "保存した秘密情報を消去しました。": [
+    "ApiIntegrations.cs"
+  ],
+  "保存するのは選択したキーの押し込み側の作動点だけです。他のキーと、キーを離す側の設定は保持します。「共通設定に戻す」で、このキーの個別指定を解除します。": [
+    "Web/app.js"
+  ],
+  "保存するまで本体には反映しません": [
+    "community seed translations"
+  ],
+  "保存できません:": [
+    "LegacySettingsPanel.cs"
+  ],
+  "保存に失敗しました": [
+    "Web/mouse-display-studio.html",
+    "Web/mouse-display-studio.js"
+  ],
+  "保存エラー": [
+    "LegacyMainForm.cs"
+  ],
+  "保存データ": [
+    "LocalSettings.cs"
+  ],
+  "保存ファイルが見つかりませんでした。": [
+    "Web/app.js"
+  ],
+  "保存ファイルを確認": [
+    "Web/app.js"
+  ],
+  "保存・診断": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "保存中…": [
+    "community seed translations"
+  ],
+  "保存先はこのブラウザ。JSON書出で別環境へ移せます。画像は保存されません。": [
+    "Web/mouse-display-studio.html"
+  ],
+  "保存内容を再確認": [
+    "LegacySettingsPanel.cs"
+  ],
+  "保存内容を確認できません:": [
+    "LegacySettingsPanel.cs"
+  ],
+  "保存前の設定と照合し、反映後に読み戻します。": [
+    "Web/app.js"
+  ],
+  "保存後に照明を再読み込みする（反映されない場合のみ）": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "保存操作が不正です。": [
+    "PhysicalKeys.cs"
+  ],
+  "保存済みの内容": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "保存済みの設定がありません": [
+    "Web/mouse-display-studio.html",
+    "Web/mouse-display-studio.js"
+  ],
+  "保存済みの項目": [
+    "Web/app.js"
+  ],
+  "保存済み設定": [
+    "LegacyMainForm.cs"
+  ],
+  "保存済み設定が見つかりません。": [
+    "LocalSettings.cs"
+  ],
+  "保存済み設定は見つかりませんでした。": [
+    "LegacySettingsPanel.cs"
+  ],
+  "保存画像を読み取れません。": [
+    "DisplayTilePreviews.cs"
+  ],
+  "保存項目": [
+    "LegacySettingsPanel.cs"
+  ],
+  "修飾キー": [
+    "PhysicalKeys.cs",
+    "Web/app.js"
+  ],
+  "修飾キーが押されています。キーを離してからアイコンを押してください。": [
+    "IconActions.cs"
+  ],
+  "修飾キーはCtrl・Shift・Alt・Winを重複なく指定してください。": [
+    "IconActions.cs"
+  ],
+  "修飾キーを離してからエモートを押してください。": [
+    "IconActions.cs"
+  ],
+  "個のHID接続口を検出": [
+    "LegacyMainForm.cs"
+  ],
+  "個別の色": [
+    "Web/app.js"
+  ],
+  "個別色は固定色か呼吸を選んで指定してください。": [
+    "KeyboardControl.cs"
+  ],
+  "個別色を反映": [
+    "Web/app.js"
+  ],
+  "候補を作成しています。画像生成には数分かかる場合があります。画面を閉じても生成を続けます。": [
+    "Web/app.js"
+  ],
+  "値は説明用の例です。実際に保存する感度は「共通のRT感度」で確認してください。": [
+    "Web/app.js"
+  ],
+  "停止": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "停止中": [
+    "Web/app.js"
+  ],
+  "元に戻す": [
+    "IntegrationTemplates.cs",
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "元のプロファイルに戻しましたが、照明の再読み込みを確認できません。": [
+    "LightingReload.cs"
+  ],
+  "元のプロファイルへ戻せませんでした。本体でプロファイル": [
+    "LightingReload.cs"
+  ],
+  "元のレコードへの復元が一致しません。": [
+    "AdvancedKeyboardVerification.cs"
+  ],
+  "元の透過をそのまま使う": [
+    "Web/app.js"
+  ],
+  "元の透過を保持（背景透明）": [
+    "community seed translations"
+  ],
+  "先にCPU・RAM・GPUの表示枠を追加してください。": [
+    "DeviceTelemetry.cs"
+  ],
+  "先にDeviceDeskの「CPU温度を有効にする」を押してください。": [
+    "CpuTemperatureEntry.cs"
+  ],
+  "先にOpenAI APIキーを設定してください。": [
+    "AiStudio.cs"
+  ],
+  "先に、この枠へカスタム画像を転送してください。": [
+    "IconActions.cs"
+  ],
+  "先にアプリIDとClient Secretを保存してください。": [
+    "DiscordOAuth.cs"
+  ],
+  "先に接続設定を保存・有効化してください。": [
+    "ApiIntegrations.cs"
+  ],
+  "先に画像を選んでください。": [
+    "Web/app.js"
+  ],
+  "入出力 / Feature": [
+    "LegacyMainForm.cs"
+  ],
+  "入力  ·": [
+    "WindowsAudio.cs"
+  ],
+  "入力する絵文字・エモート": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "入力する絵文字・文字": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "入力はOFFです。": [
+    "Web/app.js"
+  ],
+  "入力を待っています。": [
+    "Web/input-check.html"
+  ],
+  "入力を試す": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "入力レベル": [
+    "Web/app.js"
+  ],
+  "入力内容をOpenAIに送信し、API利用料金が発生することを確認しました": [
+    "Web/app.js"
+  ],
+  "入力欄へ挿入するだけです。Enterや自動送信は含みません。Twitchのエモート名は大文字・小文字を区別します。任意の絵文字やエモート名に変更できます。": [
+    "Web/app.js"
+  ],
+  "入力欄を空にして待機": [
+    "Web/input-check.html"
+  ],
+  "入力確認": [
+    "community seed translations"
+  ],
+  "入力確認の指定が不正です。": [
+    "BrowserServer.cs"
+  ],
+  "入力確認を開く": [
+    "community seed translations"
+  ],
+  "入力階調": [
+    "Web/mouse-display-studio.html",
+    "Web/mouse-display-studio.js"
+  ],
+  "全キー共通の作動点を0.1〜3.2 mmで設定します。選択中のプロファイルが対象です。": [
+    "Web/app.js"
+  ],
+  "全キー共通の作動点を反映しました。キー別の設定は保持しています。": [
+    "Web/app.js"
+  ],
+  "全キー共通の作動点を変更する": [
+    "Web/app.js"
+  ],
+  "全体": [
+    "KeyboardMixer.cs"
+  ],
+  "全体の音量": [
+    "WindowsMixer.cs"
+  ],
+  "全体を埋める（切り抜き）": [
+    "Web/mouse-display-studio.html"
+  ],
+  "全体音量": [
+    "KeyboardMixer.cs",
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "全体音量はチェックした場合だけ対象になります。アプリを再起動した場合や出力先を変更した場合は、停止して一覧を読み直してください。本体のアプリ名・アイコンは以前の表示が残るため、この画面の番号と割り当てを確認してください。": [
+    "Web/app.js"
+  ],
+  "全体音量も操作する": [
+    "Web/app.js"
+  ],
+  "公式IPCでRPC認証を確認しました。音声設定の変更は行っていません。": [
+    "DiscordOAuth.cs"
+  ],
+  "公式IPCで確認したRPC権限": [
+    "Web/app.js"
+  ],
+  "公式の説明": [
+    "Web/app.js"
+  ],
+  "公式の説明を開く ↗": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "共通・キー別の作動点": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "内容を編集": [
+    "community seed translations"
+  ],
+  "内蔵アイコンと、DeviceDeskが保存した転送画像をプレビューします。本体画面の映像ではありません。数値・再生状態などは同期しません。保存のないカスタム画像は「画像なし」と表示します。": [
+    "Web/app.js"
+  ],
+  "内蔵アイコンの元データを読み取れません。": [
+    "DisplayTilePreviews.cs"
+  ],
+  "内蔵画像を確認できません:": [
+    "DisplayTilePreviews.cs"
+  ],
+  "内部キー": [
+    "AdvancedKeyboard.cs"
+  ],
+  "再び使うときは、DisplayDeskの起動ファイルを開いてください。": [
+    "Web/app.js"
+  ],
+  "再割り当て": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "再取得": [
+    "community seed translations"
+  ],
+  "再生・停止": [
+    "IntegrationTemplates.cs"
+  ],
+  "再生／一時停止": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "再確認": [
+    "LegacyMainForm.cs"
+  ],
+  "再読み込み後の照明取得：": [
+    "KeyboardControl.cs"
+  ],
+  "再読み込み後の照明設定が変わっています。現在値を確認してください。": [
+    "KeyboardControl.cs"
+  ],
+  "写真だけでは液晶の特性を測定できません。このプレビューは書き出す画像そのものです。操作時の見え方を再現するものではありません。色の反転が単純でない場合は「明るさ別カーブ」で調整してください。視野角によって失われる階調は完全には復元できません。": [
+    "Web/mouse-display-studio.html"
+  ],
+  "処理に失敗しました。": [
+    "Web/app.js"
+  ],
+  "出力  ·": [
+    "WindowsAudio.cs"
+  ],
+  "出力先かアプリが変わりました。一覧を読み直してください。": [
+    "KeyboardMixer.cs"
+  ],
+  "出力：RGB · 220 × 76 px · 不透明背景": [
+    "Web/mouse-display-studio.html"
+  ],
+  "切り抜きをリセット": [
+    "Web/kb7-background.html"
+  ],
+  "切り抜き位置が不正です": [
+    "Web/kb7-background.html",
+    "Web/kb7-background.js"
+  ],
+  "切断": [
+    "MeetingReactions.cs"
+  ],
+  "初期設定：TN液晶を斜め上・横方向から見て色が反転する場合を想定した仮設定です。角度や液晶の実測に基づく値ではありません。反転せず白っぽい場合は「TN 横」を選んでください。上下・RGBゲインは偏りを決めつけず中立にしています。": [
+    "Web/mouse-display-studio.html"
+  ],
+  "初期配置に戻しました": [
+    "Web/kb7-background.html",
+    "Web/kb7-background.js"
+  ],
+  "初期配置に戻す": [
+    "Web/kb7-background.html"
+  ],
+  "別のDeviceDeskがMC7を操作中です。": [
+    "MouseControl.cs"
+  ],
+  "別のDeviceDeskがキーボードを操作中です。": [
+    "KeyboardControl.cs"
+  ],
+  "別のDeviceDeskが機器を操作中です。": [
+    "HeadsetControl.cs"
+  ],
+  "別のアナログ機能（": [
+    "Web/app.js"
+  ],
+  "別のキーと組み合わされています。先にその組み合わせを解除してください。": [
+    "AdvancedKeyboard.cs"
+  ],
+  "別のハードウェア計測処理中のためCPU温度の取得を見送りました。": [
+    "CpuTemperature.cs"
+  ],
+  "別の機器処理が進行中です。完了してから操作してください。": [
+    "BrowserServer.cs"
+  ],
+  "利用できます": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "前のプロファイル": [
+    "Web/app.js"
+  ],
+  "前のペインへ": [
+    "IntegrationTemplates.cs"
+  ],
+  "前のマーカーへ": [
+    "IntegrationTemplates.cs"
+  ],
+  "前の曲": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "前側サイドボタン": [
+    "Web/app.js"
+  ],
+  "割り当てたアプリが終了したため停止しました。一覧を読み直してください。": [
+    "KeyboardMixer.cs"
+  ],
+  "割り当てたアプリが終了しました。一覧を読み直して開始してください。": [
+    "KeyboardMixer.cs"
+  ],
+  "割り当てなし": [
+    "Web/app.js"
+  ],
+  "割り当て先のキーを一覧から選んでください。": [
+    "PhysicalKeys.cs"
+  ],
+  "割り当て先を選ぶ": [
+    "Web/app.js"
+  ],
+  "効果": [
+    "KeyboardControl.cs",
+    "MouseControl.cs",
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "動きの図解を見る": [
+    "Web/app.js"
+  ],
+  "動作": [
+    "community seed translations"
+  ],
+  "動作を保存": [
+    "community seed translations"
+  ],
+  "動作を保存してから開始してください。以前の登録は保存し直す必要があります。": [
+    "IconActions.cs"
+  ],
+  "単一キー": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "単一キーを指定してください。": [
+    "IconActions.cs"
+  ],
+  "印刷プレビュー": [
+    "IntegrationTemplates.cs"
+  ],
+  "参加者一覧を開く・閉じる": [
+    "IntegrationTemplates.cs"
+  ],
+  "参照…": [
+    "community seed translations"
+  ],
+  "反応": [
+    "MeetingReactions.cs"
+  ],
+  "反映": [
+    "HeadsetControl.cs"
+  ],
+  "反映できません:": [
+    "LegacyAudioPanel.cs"
+  ],
+  "反映後は読み戻して確認します。": [
+    "Web/app.js"
+  ],
+  "取り消せる変更はありません。": [
+    "Web/app.js"
+  ],
+  "取り除く色の許容差": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "取得した値": [
+    "Web/app.js"
+  ],
+  "取得できた設定だけを編集します。未解析の割り当ては保持します。": [
+    "Web/app.js"
+  ],
+  "取得できた項目だけを編集します。": [
+    "Web/app.js"
+  ],
+  "取得中（2秒間隔）": [
+    "CpuTemperature.cs"
+  ],
+  "取得済み": [
+    "Web/app.js"
+  ],
+  "受信確認を開始": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "受信確認中（Windowsの音量は変更しません）": [
+    "Web/app.js"
+  ],
+  "口を開けた顔": [
+    "MeetingReactions.cs"
+  ],
+  "右クリック": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "右スクロール": [
+    "Web/app.js"
+  ],
+  "右余白（mm）": [
+    "Web/kb7-background.html",
+    "Web/kb7-background.js"
+  ],
+  "各10バンド、0.5 dB単位。": [
+    "Web/app.js"
+  ],
+  "名前なし": [
+    "community seed translations"
+  ],
+  "名前を付ける前に画像を選んで保存してください。": [
+    "Web/app.js"
+  ],
+  "名前を消す": [
+    "community seed translations"
+  ],
+  "名前を表示しない場合は空欄にします。": [
+    "Web/app.js"
+  ],
+  "周囲の音を抑える強さを調整": [
+    "Web/app.js"
+  ],
+  "周波数ごとの音量を調整します。": [
+    "Web/app.js"
+  ],
+  "周辺減光モードを切り替え": [
+    "IntegrationTemplates.cs"
+  ],
+  "呼吸": [
+    "KeyboardControl.cs",
+    "MouseControl.cs",
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "喜びの表情": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "喜びの表情（設定が必要）": [
+    "IntegrationTemplates.cs"
+  ],
+  "回": [
+    "Web/input-check.html",
+    "Web/reaction-check.html"
+  ],
+  "回転：": [
+    "Web/mouse-display-studio.html",
+    "Web/mouse-display-studio.js"
+  ],
+  "図形をグループ化": [
+    "IntegrationTemplates.cs"
+  ],
+  "図形を右に90度回転": [
+    "IntegrationTemplates.cs"
+  ],
+  "図形を左に90度回転": [
+    "IntegrationTemplates.cs"
+  ],
+  "図形を最前面へ": [
+    "IntegrationTemplates.cs"
+  ],
+  "図形を複製": [
+    "IntegrationTemplates.cs"
+  ],
+  "図柄": [
+    "Web/app.js"
+  ],
+  "固定色": [
+    "KeyboardControl.cs",
+    "MouseControl.cs",
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "固定色・呼吸・ウェーブ。常駐中だけ有効で、本体への永続保存は行いません。": [
+    "Web/app.js"
+  ],
+  "在席状態を自動に戻す": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "在席状態を自動に戻す（API）": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "基本": [
+    "PhysicalKeys.cs"
+  ],
+  "塗りつぶしダイアログ": [
+    "IntegrationTemplates.cs"
+  ],
+  "塗る色": [
+    "Web/app.js"
+  ],
+  "変形を繰り返す": [
+    "IntegrationTemplates.cs"
+  ],
+  "変換": [
+    "PhysicalKeys.cs"
+  ],
+  "変更あり・未保存": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "変更した項目だけを反映します。": [
+    "Web/app.js"
+  ],
+  "変更するキーを選んでください。": [
+    "AnalogControl.cs"
+  ],
+  "変更の対応": [
+    "Web/app.js"
+  ],
+  "変更はありません。": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "変更はありません。設定の送信を省略しました。": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "変更を反映し、現在値を再取得しました。": [
+    "LegacyAudioPanel.cs"
+  ],
+  "変更内容が不正です。": [
+    "HeadsetControl.cs"
+  ],
+  "変更前の値がありません。": [
+    "HeadsetControl.cs"
+  ],
+  "変更前の値を確認し、設定を反映しています…": [
+    "HeadsetControl.cs"
+  ],
+  "変更履歴をオン・オフ": [
+    "IntegrationTemplates.cs"
+  ],
+  "変更後のイメージ": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "変更済みの可能性があります。": [
+    "AnalogControl.cs"
+  ],
+  "変更済みの可能性があります。再取得してください。": [
+    "AdvancedKeyboard.cs"
+  ],
+  "変更済みの可能性があります。設定を再取得してください。": [
+    "PhysicalKeys.cs"
+  ],
+  "外周の単色背景を取り除く": [
+    "community seed translations"
+  ],
+  "大きさ": [
+    "LegacySettingsPanel.cs"
+  ],
+  "好きな画像に適用して保存": [
+    "Web/mouse-display-studio.html"
+  ],
+  "好きな画像を表示したまま、キー・ショートカット・マクロ・アプリ起動・絵文字入力を使えます。画像を転送した枠を選び、動作を保存して「カスタムアイコンのタッチ操作を有効にする」を押してください。Swarm IIは終了してください。": [
+    "Web/app.js"
+  ],
+  "嬉し泣き": [
+    "MeetingReactions.cs"
+  ],
+  "実機で合わせる手順": [
+    "Web/mouse-display-studio.html"
+  ],
+  "実機に合わせる": [
+    "Web/kb7-background.html"
+  ],
+  "実行中の操作を中止": [
+    "community seed translations"
+  ],
+  "実行完了": [
+    "IconActions.cs"
+  ],
+  "実装済み・実機確認が必要": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "実際に付与されたOAuth権限": [
+    "Web/app.js"
+  ],
+  "寸法とピクセルについて": [
+    "Web/kb7-background.html"
+  ],
+  "寸法の設定が不正です": [
+    "Web/kb7-background.html",
+    "Web/kb7-background.js"
+  ],
+  "対処方法を閉じる": [
+    "community seed translations"
+  ],
+  "対応していないAPI操作です。": [
+    "ApiIntegrations.cs"
+  ],
+  "対応していない設定です。": [
+    "AdvancedKeyboard.cs",
+    "HeadsetControl.cs",
+    "KeyboardControl.cs"
+  ],
+  "対応しているキーを選んでください。": [
+    "Web/app.js"
+  ],
+  "対応するAMDドライバーが見つかりません。": [
+    "HostMetrics.cs"
+  ],
+  "対応するStealth Pro IIの通信口ではありません。": [
+    "HeadsetControl.cs"
+  ],
+  "対応するキーボードの設定口を1つに絞れません。接続を確認してください。": [
+    "KeyboardControl.cs"
+  ],
+  "対応位置を確認できていないキーです。": [
+    "PhysicalKeys.cs"
+  ],
+  "対応位置未確認": [
+    "Web/app.js"
+  ],
+  "対応状況": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "対象のHID接続口は見つかりませんでした": [
+    "LegacyMainForm.cs"
+  ],
+  "対象のWindows音声デバイスが見つかりませんでした。": [
+    "LegacyAudioPanel.cs"
+  ],
+  "対象のキーボードではありません。": [
+    "AnalogControl.cs",
+    "KeyboardControl.cs",
+    "PhysicalKeyData.cs"
+  ],
+  "対象の機器を選んでください。": [
+    "BrowserServer.cs"
+  ],
+  "対象アプリ": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "対象アプリ「": [
+    "IconActions.cs"
+  ],
+  "対象アプリか「全体音量も操作する」を選んでください。": [
+    "KeyboardMixer.cs"
+  ],
+  "対象アプリが必要です。": [
+    "AiStudio.cs"
+  ],
+  "対象アプリの再生セッションが終了しました。音量は変更していません。アプリ一覧を読み直してください。": [
+    "WindowsMixer.cs"
+  ],
+  "対象ウィンドウ名": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "対象機器が一致しません。": [
+    "IconActions.cs"
+  ],
+  "対象機器・プロファイルが不正です。": [
+    "AdvancedKeyboard.cs"
+  ],
+  "専用のCPU温度補助を直接開き、Windowsの管理者承認をしてください。": [
+    "CpuTemperatureBridge.cs"
+  ],
+  "専用アプリから開いてください": [
+    "Web/app.js"
+  ],
+  "専用ウィンドウが開きます。": [
+    "Web/app.js"
+  ],
+  "小さな環境音を抑える": [
+    "Web/app.js"
+  ],
+  "小数点": [
+    "KeyboardLeds.cs",
+    "Web/app.js"
+  ],
+  "少し押し直すと、再び入力ONになります。": [
+    "Web/app.js"
+  ],
+  "左から（mm）": [
+    "Web/kb7-background.html",
+    "Web/kb7-background.js"
+  ],
+  "左クリック": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "左スクロール": [
+    "Web/app.js"
+  ],
+  "左余白（mm）": [
+    "Web/kb7-background.html",
+    "Web/kb7-background.js"
+  ],
+  "左右": [
+    "Web/kb7-background.html",
+    "Web/kb7-background.js"
+  ],
+  "左右反転": [
+    "Web/mouse-display-studio.html",
+    "community seed translations"
+  ],
+  "市松模様は透明部分の確認用です。本体側では透明部分が黒く見える場合があります。": [
+    "Web/app.js"
+  ],
+  "常駐動作は停止中": [
+    "Web/app.js"
+  ],
+  "常駐動作を受け付け中": [
+    "Web/app.js"
+  ],
+  "幅の広いMC7表示枠を確認できません。": [
+    "DisplayControl.cs"
+  ],
+  "幅の広い表示枠はSwarm IIで解除してから編集してください。": [
+    "DisplayTransaction.cs"
+  ],
+  "形式": [
+    "LegacySettingsPanel.cs"
+  ],
+  "待機": [
+    "Web/app.js"
+  ],
+  "待機までの時間": [
+    "Web/app.js"
+  ],
+  "待機時間や省電力モードを設定します。": [
+    "Web/app.js"
+  ],
+  "後側サイドボタン": [
+    "Web/app.js"
+  ],
+  "復元用の画面キーが一致しません。": [
+    "DisplayTransaction.cs"
+  ],
+  "復元用の画面キーが不正です。": [
+    "DisplayTransaction.cs"
+  ],
+  "復元用の画面キー形式が不正です。": [
+    "DisplayTransaction.cs"
+  ],
+  "必要なときだけ指定": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "応答速度": [
+    "MouseControl.cs",
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "応答速度を反映": [
+    "MouseControl.cs"
+  ],
+  "怒りの表情": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "怒りの表情（設定が必要）": [
+    "IntegrationTemplates.cs"
+  ],
+  "悲しみの表情": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "悲しみの表情（設定が必要）": [
+    "IntegrationTemplates.cs"
+  ],
+  "愛": [
+    "MeetingReactions.cs"
+  ],
+  "感度だけを保存してもRT対象のキーは増えません。": [
+    "Web/app.js"
+  ],
+  "戻す": [
+    "Web/app.js"
+  ],
+  "戻る": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "押したときの動作": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "押して読み取る": [
+    "community seed translations"
+  ],
+  "押し直す": [
+    "Web/app.js"
+  ],
+  "押し込む": [
+    "Web/app.js"
+  ],
+  "押し込んでいる間は入力ONを維持します。": [
+    "Web/app.js"
+  ],
+  "押す": [
+    "Web/app.js"
+  ],
+  "押す → 入力ON ／ 少し戻す → OFF ／ 再び押す → ON": [
+    "Web/app.js"
+  ],
+  "押す深さ（下ほど深い）": [
+    "Web/app.js"
+  ],
+  "押下": [
+    "IconActions.cs"
+  ],
+  "拍手": [
+    "IntegrationTemplates.cs",
+    "MeetingReactions.cs"
+  ],
+  "拡大": [
+    "Web/kb7-background.html",
+    "Web/kb7-background.js",
+    "Web/mouse-display-studio.html"
+  ],
+  "拡大率が不正です": [
+    "Web/kb7-background.html",
+    "Web/kb7-background.js"
+  ],
+  "指定すると、そのアプリが手前にあるときだけ動きます。": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "指定すると、そのアプリが手前にあるときだけ動きます。空欄では現在の操作先に送ります。": [
+    "Web/app.js"
+  ],
+  "指定シーンへ切り替え": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "指定シーンへ切り替え（API）": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "指定シーンへ切り替え（設定が必要）": [
+    "IntegrationTemplates.cs"
+  ],
+  "指定ページへ移動": [
+    "IntegrationTemplates.cs"
+  ],
+  "指定モデルに切り替え": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "指定モデルに切り替え（設定が必要）": [
+    "IntegrationTemplates.cs"
+  ],
+  "指定モデル・画像生成の利用権限・リクエスト内容を確認してください。": [
+    "AiStudio.cs"
+  ],
+  "指定背景に切り替え": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "指定背景に切り替え（設定が必要）": [
+    "IntegrationTemplates.cs"
+  ],
+  "挙手・手を下げる": [
+    "IntegrationTemplates.cs"
+  ],
+  "接続": [
+    "LegacyMainForm.cs",
+    "community seed translations"
+  ],
+  "接続が変わりました。作動点を読み直してください。": [
+    "AnalogControl.cs"
+  ],
+  "接続が変わりました。現在値を読み直してください。": [
+    "KeyboardControl.cs"
+  ],
+  "接続が変わりました。画面設定を読み直してください。": [
+    "DisplayTransaction.cs"
+  ],
+  "接続が認証されていません。起動ファイルから開き直してください。": [
+    "BrowserServer.cs"
+  ],
+  "接続できません。アプリ側のAPI設定・ポート・秘密情報を確認してください。": [
+    "ApiIntegrations.cs"
+  ],
+  "接続と診断": [
+    "Web/app.js"
+  ],
+  "接続は無効です。": [
+    "ApiIntegrations.cs"
+  ],
+  "接続を再確認": [
+    "community seed translations"
+  ],
+  "接続を確認できません。起動ファイルから開き直してください。": [
+    "Web/app.js"
+  ],
+  "接続を終了しました": [
+    "Web/app.js"
+  ],
+  "接続テスト": [
+    "community seed translations"
+  ],
+  "接続プログラムを確認してください。": [
+    "Web/app.js"
+  ],
+  "接続ポートは1024〜65535で指定してください。": [
+    "ApiIntegrations.cs"
+  ],
+  "接続先が不正です。": [
+    "ApiIntegrations.cs"
+  ],
+  "接続口": [
+    "LegacyMainForm.cs"
+  ],
+  "接続情報の確認に失敗しました:": [
+    "LegacyMainForm.cs"
+  ],
+  "接続情報を取得済み": [
+    "LegacyMainForm.cs"
+  ],
+  "接続情報を更新しました。": [
+    "Web/app.js"
+  ],
+  "接続情報を確認しています…": [
+    "LegacyMainForm.cs"
+  ],
+  "接続情報を確認できませんでした": [
+    "LegacyMainForm.cs"
+  ],
+  "接続方法": [
+    "Web/app.js"
+  ],
+  "接続用の秘密情報がありません。": [
+    "ApiIntegrations.cs"
+  ],
+  "接続用トークンを指定してください。": [
+    "ApiIntegrations.cs"
+  ],
+  "接続確認はまだ行っていません。": [
+    "ApiIntegrations.cs"
+  ],
+  "操作": [
+    "community seed translations"
+  ],
+  "操作が不正です。": [
+    "HeadsetControl.cs"
+  ],
+  "操作が続いています。少し待ってから押してください。": [
+    "ApiIntegrations.cs"
+  ],
+  "操作が見つかりません。": [
+    "BrowserServer.cs"
+  ],
+  "操作するアプリを限定する": [
+    "Web/app.js"
+  ],
+  "操作する対象を選んで開始します。本体の名前・アイコンの同期は未対応です。": [
+    "Web/app.js"
+  ],
+  "操作の指定が不正です。": [
+    "AdvancedKeyboard.cs"
+  ],
+  "操作を選択してください": [
+    "Web/app.js"
+  ],
+  "操作画面が切り替わったため、リアクションを中止しました。": [
+    "MeetingReactions.cs"
+  ],
+  "改ページを挿入": [
+    "IntegrationTemplates.cs"
+  ],
+  "改行や制御キーは登録できません。送信は入力先で行ってください。": [
+    "EmoteText.cs"
+  ],
+  "数字": [
+    "Web/key-editor.js"
+  ],
+  "文字": [
+    "LocalSettings.cs",
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "文字や図形で作る": [
+    "Web/app.js"
+  ],
+  "文字を入力するだけです。Enterでの送信は行いません。": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "文字キー": [
+    "Web/app.js"
+  ],
+  "文字スタイルパネル": [
+    "IntegrationTemplates.cs"
+  ],
+  "文字パネル": [
+    "IntegrationTemplates.cs"
+  ],
+  "文字・数字": [
+    "PhysicalKeys.cs"
+  ],
+  "文章モデルへのアクセスを確認しました。生成は行っていません。画像モデルの権限は生成時に確認されます。": [
+    "AiStudio.cs"
+  ],
+  "斜めの移動を直線へ補正します。": [
+    "Web/app.js"
+  ],
+  "新しいスライド": [
+    "IntegrationTemplates.cs"
+  ],
+  "新しいセクション": [
+    "IntegrationTemplates.cs"
+  ],
+  "新しいページ": [
+    "IntegrationTemplates.cs"
+  ],
+  "新規シーケンス": [
+    "IntegrationTemplates.cs"
+  ],
+  "既存のRT・ReacTap設定を保護するため、このプロファイルの変更検証を省略しました。": [
+    "AdvancedKeyboardVerification.cs"
+  ],
+  "既存の割り当てを維持": [
+    "Web/app.js"
+  ],
+  "日本語": [
+    "PhysicalKeys.cs"
+  ],
+  "明るさ": [
+    "Web/mouse-display-studio.html",
+    "Web/mouse-display-studio.js",
+    "community seed translations"
+  ],
+  "明るさ0% · 本体の照明は消灯設定です": [
+    "Web/app.js"
+  ],
+  "明るさ0%のため消灯設定です。": [
+    "Web/app.js"
+  ],
+  "明るさ50%で点灯する": [
+    "community seed translations"
+  ],
+  "明るさを0%で保存すると消灯します。": [
+    "Web/app.js"
+  ],
+  "明るさ別カーブ": [
+    "Web/mouse-display-studio.html"
+  ],
+  "明るさ（%）": [
+    "KeyboardControl.cs",
+    "MouseControl.cs",
+    "community seed translations"
+  ],
+  "明暗が逆なら「色反転」から。カーブで黒→白の順に見えるよう調整し、RGBとガンマを詰めます。": [
+    "Web/mouse-display-studio.html"
+  ],
+  "星3以上で絞り込み": [
+    "IntegrationTemplates.cs"
+  ],
+  "時間切れ：もう一度開始できます": [
+    "Web/app.js"
+  ],
+  "暗部を持ち上げる": [
+    "Web/mouse-display-studio.html"
+  ],
+  "更新": [
+    "community seed translations"
+  ],
+  "更新用トークンがありません。認証し直してください。": [
+    "DiscordOAuth.cs"
+  ],
+  "書き出し": [
+    "Web/kb7-background.html"
+  ],
+  "書き出しに失敗しました": [
+    "Web/kb7-background.html",
+    "Web/kb7-background.js"
+  ],
+  "書き出し画面": [
+    "IntegrationTemplates.cs"
+  ],
+  "最初から": [
+    "Web/app.js"
+  ],
+  "最初からスライドショー": [
+    "IntegrationTemplates.cs"
+  ],
+  "最初にアプリ側でAPIを有効にし、ここで設定を保存してください。「接続を確認」は読み取り専用で、録画・通話・ステータスを変更しません。秘密情報はこのWindowsユーザー向けに暗号化して保存します。": [
+    "Web/app.js"
+  ],
+  "最後のメッセージへ移動": [
+    "IntegrationTemplates.cs"
+  ],
+  "最終接続確認": [
+    "LegacyMainForm.cs"
+  ],
+  "最終送信 {time}": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "有効": [
+    "MouseControl.cs",
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "有効なDPIステージを選んでください。": [
+    "MouseControl.cs"
+  ],
+  "有線のみ": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "未使用のカスタムアイコン領域がありません。既存の画像は上書きしません。": [
+    "DisplayTransaction.cs"
+  ],
+  "未反映の変更あり": [
+    "Web/app.js"
+  ],
+  "未取得": [
+    "HeadsetControl.cs",
+    "Web/app.js"
+  ],
+  "未対応": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "未対応のECO値です。": [
+    "MouseExtended.cs"
+  ],
+  "未対応のMC7センサー形式です。": [
+    "MouseControl.cs"
+  ],
+  "未対応のMC7設定です。": [
+    "MouseControl.cs"
+  ],
+  "未対応のキーです:": [
+    "IconActions.cs"
+  ],
+  "未対応のデバウンス値です。": [
+    "MouseExtended.cs"
+  ],
+  "未対応のボタン機能です。": [
+    "MouseExtended.cs"
+  ],
+  "未対応の作動点です。": [
+    "AnalogControl.cs"
+  ],
+  "未対応の待機値です。": [
+    "MouseExtended.cs"
+  ],
+  "未対応の応答速度です。": [
+    "MouseExtended.cs"
+  ],
+  "未対応の振動値です。": [
+    "MouseExtended.cs"
+  ],
+  "未対応の画面設定です。": [
+    "MouseExtended.cs"
+  ],
+  "未対応の製品画像です。": [
+    "DeviceMaps.cs"
+  ],
+  "未対応・IME入力は手動で選んでください": [
+    "Web/app.js"
+  ],
+  "未接続": [
+    "Web/app.js"
+  ],
+  "未検出": [
+    "LegacyMainForm.cs",
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "未確認": [
+    "LegacyMainForm.cs"
+  ],
+  "未確認のKB7画面コマンドです。": [
+    "KeyboardStream.cs"
+  ],
+  "未確認のMC7コマンドは送信しません。": [
+    "MouseControl.cs"
+  ],
+  "未確認のキーボードコマンドです。": [
+    "KeyboardControl.cs"
+  ],
+  "未確認の作動点レコードです。": [
+    "KeyboardControl.cs"
+  ],
+  "未確認の画像転送パケットです。": [
+    "MouseControl.cs"
+  ],
+  "未確認の画面レコードです。": [
+    "KeyboardControl.cs"
+  ],
+  "未確認の読取コマンドです。": [
+    "HeadsetControl.cs"
+  ],
+  "未設定・無効": [
+    "ApiIntegrations.cs"
+  ],
+  "未選択": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "本体からの入力": [
+    "Web/app.js"
+  ],
+  "本体から音量操作を受け付け中": [
+    "Web/app.js"
+  ],
+  "本体が返した設定に対して反映します。": [
+    "Web/app.js"
+  ],
+  "本体で使用中のプロファイルに計測枠を保存してから開始してください。取得できない値は「—」で表示します。": [
+    "Web/app.js"
+  ],
+  "本体で使用中のプロファイルを取得できません。": [
+    "Web/app.js"
+  ],
+  "本体で使用中：プロファイル {n}": [
+    "Web/app.js"
+  ],
+  "本体と同じ並びです。変更したい枠をクリックしてください。": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "本体にキー設定を書き込むと画像が黒くなります。KB7では「アイコンを押したとき」に動作を登録し、常駐動作を開始してください。MC7の画像付き動作は未対応です。": [
+    "IconActions.cs"
+  ],
+  "本体に保存する物理キーの割り当てです。ディスプレイ枠の操作や作動点は変更しません。保存後は、このアプリを終了しても本体側で動作します。": [
+    "Web/app.js"
+  ],
+  "本体に保存できないキーです。": [
+    "IconActions.cs"
+  ],
+  "本体に保存できるのは単一キーです。": [
+    "IconActions.cs"
+  ],
+  "本体に表示する名前": [
+    "Web/app.js"
+  ],
+  "本体に表示する項目": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "本体のGame Modeレイヤーで動作します。通常レイヤーやFN側では有効になりません。設定保存では本体のレイヤーを切り替えません。": [
+    "Web/app.js"
+  ],
+  "本体のアプリ {n}": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "本体のスライダーに、Windowsの音量操作を割り当てます。": [
+    "Web/app.js"
+  ],
+  "本体のプロファイル状態が不正です。": [
+    "LightingReload.cs"
+  ],
+  "本体の照明に戻す": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "本体の自動更新を開始": [
+    "Web/app.js"
+  ],
+  "本体の表示": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "本体の表示を読み取る": [
+    "community seed translations"
+  ],
+  "本体の表示を読み直す": [
+    "community seed translations"
+  ],
+  "本体の表示を読み込んでいます…": [
+    "Web/app.js"
+  ],
+  "本体の音量操作を開始": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "本体をGame Modeレイヤーに切り替えて使用してください。設定しただけではレイヤーを切り替えません。": [
+    "AdvancedKeyboard.cs"
+  ],
+  "本体を接続してください": [
+    "community seed translations"
+  ],
+  "本体を更新中": [
+    "Web/app.js"
+  ],
+  "本体ディスプレイ": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "本体専用キー": [
+    "PhysicalKeys.cs"
+  ],
+  "本体機能・複合設定（保持） [": [
+    "PhysicalKeys.cs"
+  ],
+  "本体画面の明るさやタッチ時の振動を調整します。": [
+    "Web/app.js"
+  ],
+  "本体表示名": [
+    "community seed translations"
+  ],
+  "枠": [
+    "Web/app.js"
+  ],
+  "枠 {n}": [
+    "community seed translations"
+  ],
+  "枠いっぱいに切り抜く": [
+    "Web/kb7-background.html",
+    "community seed translations"
+  ],
+  "枠に合わせて変形": [
+    "Web/kb7-background.html"
+  ],
+  "枠の設定が不正です": [
+    "Web/kb7-background.html",
+    "Web/kb7-background.js"
+  ],
+  "枠を選ぶ": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "枠を選択して画像を追加。使わない位置は「この枠を使用」をオフにします。": [
+    "Web/kb7-background.html"
+  ],
+  "枠を選択・移動": [
+    "Web/kb7-background.html"
+  ],
+  "検出 ·": [
+    "LegacyMainForm.cs"
+  ],
+  "検出済み・記述情報の解析不可": [
+    "HidInventory.cs"
+  ],
+  "検出済み・記述情報取得不可": [
+    "HidInventory.cs"
+  ],
+  "検出済み・詳細取得不可 (": [
+    "HidInventory.cs"
+  ],
+  "検出済み・識別情報の照合不可": [
+    "HidInventory.cs"
+  ],
+  "検出済み・通信未検証": [
+    "HidInventory.cs"
+  ],
+  "検索": [
+    "IntegrationTemplates.cs",
+    "community seed translations"
+  ],
+  "検証が値の変更になっていません。": [
+    "AdvancedKeyboardVerification.cs"
+  ],
+  "検証の読み戻しが一致しません:": [
+    "AdvancedKeyboardVerification.cs"
+  ],
+  "検証対象が不正です。": [
+    "AdvancedKeyboardVerification.cs"
+  ],
+  "検証対象を1台に絞れません。": [
+    "AdvancedKeyboardVerification.cs"
+  ],
+  "検証用プロファイルが使用中です。別のプロファイルを指定してください。": [
+    "AdvancedKeyboardVerification.cs"
+  ],
+  "構成を読み取ると、アプリ連携テンプレートを選べます。": [
+    "Web/app.js"
+  ],
+  "標準キー": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "標準キーの画像変更は、元のキーに対応する設定で行ってください。": [
+    "StandardKeyImages.cs"
+  ],
+  "標準キー用の画像": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "標準キー画像の指定が不正です。": [
+    "BrowserServer.cs"
+  ],
+  "標準スタイルに戻す": [
+    "IntegrationTemplates.cs",
+    "community seed translations"
+  ],
+  "横16.5mm・縦16.7mmを初期値に、横3・縦4で配置。幅と高さは別々に変更できます。余白優先では、上下左右の余白から間隔を自動計算します。選択した枠は個別に微調整できます。": [
+    "Web/kb7-background.html"
+  ],
+  "横の間隔（mm）": [
+    "Web/kb7-background.html",
+    "Web/kb7-background.js"
+  ],
+  "横軸＝反転処理後の明るさ、縦軸＝送る明るさ。各点を0〜255で指定。反転補正を行った後に適用します。": [
+    "Web/mouse-display-studio.html"
+  ],
+  "機器からRT・SOCDの設定を取得しました。": [
+    "Web/app.js"
+  ],
+  "機器から「": [
+    "HeadsetControl.cs"
+  ],
+  "機器から現在値を取得しました。": [
+    "Web/app.js"
+  ],
+  "機器から現在値を読む": [
+    "HeadsetControl.cs",
+    "KeyboardControl.cs",
+    "MouseControl.cs"
+  ],
+  "機器が切り替わりました。現在値を読み直してください。": [
+    "KeyboardControl.cs"
+  ],
+  "機器で使用中のプロファイルを選び、画面構成を読み直してください。": [
+    "DeviceTelemetry.cs"
+  ],
+  "機器に反映": [
+    "community seed translations"
+  ],
+  "機器に接続するため、": [
+    "Web/app.js"
+  ],
+  "機器の保存済み設定を使って編集。": [
+    "Web/app.js"
+  ],
+  "機器の内部設定とは別に操作します。": [
+    "Web/app.js"
+  ],
+  "機器の処理が完了したら閉じます…": [
+    "LegacyMainForm.cs"
+  ],
+  "機器の接続が変わりました。設定を読み直してください。": [
+    "AdvancedKeyboard.cs"
+  ],
+  "機器の接続が変わりました。読み直してください。": [
+    "PhysicalKeys.cs"
+  ],
+  "機器の現在値を読み取っています…": [
+    "HeadsetControl.cs"
+  ],
+  "機器の読み取り後に選べます。": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "機器の通信口を開けません。": [
+    "HeadsetControl.cs"
+  ],
+  "機器への送信は停止中": [
+    "Web/app.js"
+  ],
+  "機器を接続して設定を読み取ると、画像からキーを選べます。": [
+    "Web/app.js"
+  ],
+  "機器を選択": [
+    "Web/app.js"
+  ],
+  "機器側でも同じプロファイルを選ぶと、照明に反映されます。": [
+    "Web/app.js"
+  ],
+  "機器処理の結果を取得できません。": [
+    "HeadsetControl.cs"
+  ],
+  "機器処理を中止しました。適用状態は不明です。接続と現在値を確認してください。": [
+    "HeadsetControl.cs"
+  ],
+  "機器設定が変わりました。現在値を読み直してから変更してください。": [
+    "KeyboardControl.cs"
+  ],
+  "機器設定はこのPC内で処理 · 変更は「反映」や「開始」で適用します · 統合版 0.11.0": [
+    "Web/app.js"
+  ],
+  "機器設定はこのPC内で処理 · 変更は「反映」や「開始」で適用します · 統合版 {version}": [
+    "Web/app.js"
+  ],
+  "機器通信の競合を避けるため、Swarm IIとNeapを終了してから操作してください。": [
+    "HeadsetControl.cs"
+  ],
+  "機能": [
+    "Web/app.js"
+  ],
+  "次のEQプリセット": [
+    "HeadsetControl.cs"
+  ],
+  "次のデータベースウィンドウへ": [
+    "IntegrationTemplates.cs"
+  ],
+  "次のパネルへ移動": [
+    "IntegrationTemplates.cs"
+  ],
+  "次のプロファイル": [
+    "Web/app.js"
+  ],
+  "次のペインへ": [
+    "IntegrationTemplates.cs"
+  ],
+  "次のマーカーへ": [
+    "IntegrationTemplates.cs"
+  ],
+  "次の動き →": [
+    "Web/app.js"
+  ],
+  "次の曲": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "段落スタイルパネル": [
+    "IntegrationTemplates.cs"
+  ],
+  "段落パネル": [
+    "IntegrationTemplates.cs"
+  ],
+  "比較表示": [
+    "IntegrationTemplates.cs"
+  ],
+  "波形・マルチトラック切り替え": [
+    "IntegrationTemplates.cs"
+  ],
+  "消音": [
+    "Web/app.js"
+  ],
+  "温度取得モジュールがありません。": [
+    "CpuTemperature.cs"
+  ],
+  "温度補助の接続情報が不正です。": [
+    "CpuTemperatureEntry.cs"
+  ],
+  "点滅": [
+    "MouseControl.cs",
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "無効": [
+    "HeadsetControl.cs",
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "無効にすると、このキーの通常の作動点へ戻ります。": [
+    "Web/app.js"
+  ],
+  "無効（何も入力しない）": [
+    "PhysicalKeys.cs"
+  ],
+  "無変換": [
+    "PhysicalKeys.cs"
+  ],
+  "無線マウスから一致する設定を受信できません。マウスを動かして再取得してください。": [
+    "MouseControl.cs"
+  ],
+  "無線受信機が準備要求を拒否しました。": [
+    "MouseControl.cs"
+  ],
+  "無線受信機の": [
+    "MouseControl.cs"
+  ],
+  "無線受信機の設定準備に失敗しました。": [
+    "MouseControl.cs"
+  ],
+  "無線照明の2回の読み取りが一致しません。": [
+    "MouseExtended.cs"
+  ],
+  "無線送信機を検出": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "無補正": [
+    "Web/mouse-display-studio.html"
+  ],
+  "無補正の調整用PNG": [
+    "Web/mouse-display-studio.html"
+  ],
+  "照明": [
+    "MouseControl.cs",
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "照明が反映されないとき": [
+    "community seed translations"
+  ],
+  "照明の再読み込みが選ばれていません。": [
+    "KeyboardControl.cs"
+  ],
+  "照明の再読み込み先を確認できません。": [
+    "LightingReload.cs"
+  ],
+  "照明の指定値が範囲外です。": [
+    "MouseControl.cs"
+  ],
+  "照明の有効状態が不明です。": [
+    "MouseControl.cs"
+  ],
+  "照明の現在値を取得しています…": [
+    "KeyboardControl.cs"
+  ],
+  "照明の色と明るさを、機器に保存します。": [
+    "Web/app.js"
+  ],
+  "照明の色や効果を調整します。": [
+    "Web/app.js"
+  ],
+  "照明の設定値が範囲外です。": [
+    "KeyboardControl.cs"
+  ],
+  "照明の読み取り先を選べません。": [
+    "KeyboardControl.cs"
+  ],
+  "照明は取得できません:": [
+    "MouseExtended.cs"
+  ],
+  "照明を再読み込みし、元のプロファイルへの復帰を確認しました。": [
+    "Web/app.js"
+  ],
+  "照明を反映": [
+    "MouseControl.cs",
+    "Web/app.js"
+  ],
+  "照明を機器に反映": [
+    "KeyboardControl.cs",
+    "community seed translations"
+  ],
+  "照明データの形式・プロファイル・チェックサムが一致しません。": [
+    "KeyboardControl.cs"
+  ],
+  "照明データを送信しています。実際の発色は機器をご確認ください。本体保存は変更していません。": [
+    "Web/app.js"
+  ],
+  "照明・キー別の色": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "照明・キー別の色・製品画像": [
+    "Web/app.js"
+  ],
+  "照明処理を時間内に完了できませんでした。本体でプロファイル": [
+    "KeyboardControl.cs"
+  ],
+  "照明設定": [
+    "LegacyMainForm.cs"
+  ],
+  "照明設定が変わったか取得できません。現在値を読み直してください。": [
+    "MouseExtended.cs"
+  ],
+  "照明設定を保存しました。": [
+    "Web/app.js"
+  ],
+  "照明設定を反映し、機器からの読み戻しで一致を確認しました。": [
+    "KeyboardControl.cs"
+  ],
+  "照明設定を確認して反映しています。キーを押さずにお待ちください…": [
+    "KeyboardControl.cs"
+  ],
+  "照明設定を送信しましたが読み戻しが一致しません。現在値を確認してください。": [
+    "KeyboardControl.cs"
+  ],
+  "照明速度": [
+    "Web/app.js"
+  ],
+  "照明速度は1〜10です。": [
+    "KeyboardControl.cs"
+  ],
+  "物理キーの再割り当て": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "物理キーの割り当てを、画像から選んで本体に保存。": [
+    "Web/app.js"
+  ],
+  "状態": [
+    "LegacyMainForm.cs",
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "現像モジュール": [
+    "IntegrationTemplates.cs"
+  ],
+  "現在のスライドから再生": [
+    "IntegrationTemplates.cs"
+  ],
+  "現在のページを読み上げ": [
+    "IntegrationTemplates.cs"
+  ],
+  "現在の効果・色を維持": [
+    "KeyboardControl.cs",
+    "Web/app.js"
+  ],
+  "現在の動作": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "現在の対象を検索": [
+    "IntegrationTemplates.cs"
+  ],
+  "現在の設定を取得する": [
+    "Web/app.js"
+  ],
+  "現在の音量": [
+    "LegacyAudioPanel.cs"
+  ],
+  "現在値を再取得": [
+    "LegacyAudioPanel.cs"
+  ],
+  "現在値を取得しました。": [
+    "HeadsetControl.cs",
+    "MouseControl.cs"
+  ],
+  "現在値を取得しました。KP7の照明変更は実機で一致を確認できていないため、読み取り専用です。": [
+    "KeyboardControl.cs"
+  ],
+  "現在値を取得しました。効果・色を変更する場合は上で選んでください。": [
+    "KeyboardControl.cs"
+  ],
+  "現在値を取得しました。選択した音声デバイスだけを操作します。": [
+    "LegacyAudioPanel.cs"
+  ],
+  "現在値を取得できません:": [
+    "LegacyAudioPanel.cs"
+  ],
+  "現在値を読み取り、色を変更できるキーを選んでください。": [
+    "Web/app.js"
+  ],
+  "現在値を読み取る": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "現在値を読み取ると、照明を編集できます。": [
+    "Web/app.js"
+  ],
+  "現在値を読み取ると個別の色を編集できます。": [
+    "Web/app.js"
+  ],
+  "現在値を読み直してください。": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "生成が進行中です。完了するか中止してから次を作成してください。": [
+    "AiStudio.cs"
+  ],
+  "生成された候補": [
+    "Web/app.js"
+  ],
+  "生成を中止しました。API側ですでに処理されている場合、料金が発生することがあります。": [
+    "AiStudio.cs"
+  ],
+  "生成中は設定を変更できません。": [
+    "AiStudio.cs"
+  ],
+  "生成画像が大きすぎます。": [
+    "AiStudio.cs"
+  ],
+  "生成画像の大きさが不正です。": [
+    "AiStudio.cs"
+  ],
+  "生成画像数が不正です。": [
+    "AiStudio.cs"
+  ],
+  "生成結果を取得・検証できませんでした。通信・モデルの利用権限を確認してください。料金の重複を避けるため自動再試行しません。": [
+    "AiStudio.cs"
+  ],
+  "画像": [
+    "community seed translations"
+  ],
+  "画像からRTを使うキーを選ぶ": [
+    "Web/app.js"
+  ],
+  "画像からキーを選び、同じキーの設定を切り替えて編集できます。": [
+    "Web/app.js"
+  ],
+  "画像からキーを選んでください。": [
+    "Web/app.js"
+  ],
+  "画像から組み合わせる2キーを選ぶ": [
+    "Web/app.js"
+  ],
+  "画像かキー設定が変わっています。読み直してください。": [
+    "DisplayTransaction.cs"
+  ],
+  "画像がありません。": [
+    "AiStudio.cs"
+  ],
+  "画像が大きすぎます。": [
+    "DisplayTilePreviews.cs"
+  ],
+  "画像が大きすぎます。3200万画素以下に縮小してください": [
+    "Web/mouse-display-studio.html",
+    "Web/mouse-display-studio.js"
+  ],
+  "画像で2つのキーを選んでください。": [
+    "Web/app.js"
+  ],
+  "画像とプレビュー": [
+    "Web/mouse-display-studio.html",
+    "community seed translations"
+  ],
+  "画像と動作を保存": [
+    "community seed translations"
+  ],
+  "画像と配置を含む編集データを保存しました": [
+    "Web/kb7-background.html",
+    "Web/kb7-background.js"
+  ],
+  "画像なし": [
+    "community seed translations"
+  ],
+  "画像にする標準キー": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "画像のキーやボタンをクリックして、編集対象を選びます。": [
+    "Web/app.js"
+  ],
+  "画像のキーをクリックしてください。": [
+    "Web/app.js"
+  ],
+  "画像のキーをクリックするか、一覧から選びます。": [
+    "Web/app.js"
+  ],
+  "画像のキーを選ぶだけでは本体へ送信しません。グレーの領域は選択できません。": [
+    "Web/app.js"
+  ],
+  "画像のサイズが一致しません。": [
+    "DisplayTilePreviews.cs"
+  ],
+  "画像のサイズが大きすぎます。": [
+    "DeviceMaps.cs"
+  ],
+  "画像の参照が変わっています。動作を保存し直してください。": [
+    "IconActions.cs"
+  ],
+  "画像の参照番号の読み戻しが一致しません。": [
+    "DisplayTransaction.cs"
+  ],
+  "画像の収め方": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "画像の外周の背景色を取り除く": [
+    "Web/app.js"
+  ],
+  "画像の種類": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "画像の背景": [
+    "community seed translations"
+  ],
+  "画像の背景の処理": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "画像の設定が変わっています。読み直してください。": [
+    "DisplayTransaction.cs"
+  ],
+  "画像の転送は完了しましたが、PC側のプレビュー保存に失敗しました。": [
+    "DisplayTransaction.cs"
+  ],
+  "画像の選択だけでは保存しません。": [
+    "Web/app.js"
+  ],
+  "画像はこのPC内で編集・PNG保存・本体転送できます。0%は透明、100%は不透明です。透過PNGは「透過部分を背景色で埋める」を選び、背景色と背景の不透明度を調整してください。0%で元の透過、50%で半透明の背景、100%で塗りつぶします。不透明な絵柄はそのまま、半透明の輪郭は背景になじませます。「元の透過を保持」では背景色・背景の不透明度は適用しません。白背景などを取り除く場合は「外周の単色背景を取り除く」と許容差を使います。画像全体の不透明度は背景を合成した後の全体に効きます。市松模様は透過確認用で、転送画像には含みません。本体側の描画によっては透過部分が黒く見える場合があります。転送は空き枠かカスタム画像枠を選び、本体表示名は空欄にできます。入力する場合は半角文字を使ってください。MC7の転送にはUSB有線接続が必要です。転送中はUSBケーブルを抜かないでください。KB7は下の「アイコンを押したとき」でショートカットなどを登録できます。画像の変更後は動作も保存し直してください。MC7の画像付き動作は未対応です。": [
+    "Web/app.js"
+  ],
+  "画像は保存しました。動作を保存できませんでした：": [
+    "Web/app.js"
+  ],
+  "画像は背景透明で作成します。「背景の不透明度」で背景色を付けられます。KB7のPrint Screen・Scroll Lock・Pause・Insert・Home・Page Up・Delete・End・Page Down枠は、画像転送時に元のキー動作も常駐用として保存します。それ以外のキーはカスタム画像枠へ転送し、下の「動作を保存」で登録してください。KB7の表示枠にあるPrintScreenなどの標準キーをカスタム画像に置き換えると、その枠のキー操作には「カスタムアイコンのタッチ操作を有効にする」と、このアプリの常駐が必要です。一時停止中やアプリ終了後は、画像が表示されていても、その枠から標準キーを入力できません。": [
+    "Web/app.js"
+  ],
+  "画像や動作を選んでください": [
+    "community seed translations"
+  ],
+  "画像をこのPC内で編集し、ファイルに保存します。機器への接続は不要です。": [
+    "Web/app.js"
+  ],
+  "画像をクリックすると、背景透明の状態で編集に入ります。": [
+    "Web/app.js"
+  ],
+  "画像をドラッグして位置を調整。拡大率で切り抜き範囲を変更できます。": [
+    "Web/mouse-display-studio.html"
+  ],
+  "画像を保持して動作を保存しました。カスタムアイコンのタッチ操作を有効にするすると使えます。": [
+    "Web/app.js"
+  ],
+  "画像を外す": [
+    "Web/kb7-background.html",
+    "community seed translations"
+  ],
+  "画像を拡大": [
+    "Web/app.js"
+  ],
+  "画像を縮小": [
+    "Web/app.js"
+  ],
+  "画像を読み込みました。色の補正設定は維持しています": [
+    "Web/mouse-display-studio.html",
+    "Web/mouse-display-studio.js"
+  ],
+  "画像を読み込み中…": [
+    "community seed translations"
+  ],
+  "画像を読み込めません。PNG・JPEG・WebPなどをお試しください。": [
+    "Web/kb7-background.html",
+    "Web/kb7-background.js"
+  ],
+  "画像を読み込めません。PNG・JPEG・WebP・BMPなどを選んでください": [
+    "Web/mouse-display-studio.html",
+    "Web/mouse-display-studio.js"
+  ],
+  "画像を選ぶ": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "画像を選ぶか、背景色を設定": [
+    "Web/kb7-background.html",
+    "Web/kb7-background.js"
+  ],
+  "画像を選ぶとここに表示されます": [
+    "Web/app.js"
+  ],
+  "画像を配置する": [
+    "Web/kb7-background.html",
+    "community seed translations"
+  ],
+  "画像を黒くすることが確認された設定は引き続き拒否します。": [
+    "Web/app.js"
+  ],
+  "画像エディターが見つかりません。": [
+    "BrowserServer.cs"
+  ],
+  "画像エディターの構成が不正です。": [
+    "BrowserServer.cs"
+  ],
+  "画像エディターを開始できませんでした：": [
+    "Web/kb7-background.html",
+    "Web/kb7-background.js",
+    "Web/mouse-display-studio.html",
+    "Web/mouse-display-studio.js"
+  ],
+  "画像スタジオ": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "画像データが短すぎます。": [
+    "DeviceMaps.cs"
+  ],
+  "画像データの保存がありません。本体からの画像読み戻しは未対応です。": [
+    "DisplayTilePreviews.cs"
+  ],
+  "画像データの形式が不正です": [
+    "Web/kb7-background.html",
+    "Web/kb7-background.js"
+  ],
+  "画像ファイルを選ぶ": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "画像ファイルを選んでください": [
+    "Web/kb7-background.html",
+    "Web/kb7-background.js"
+  ],
+  "画像・表示名の変更時はMC7本体をUSBケーブルで接続してください。": [
+    "DisplayTransaction.cs"
+  ],
+  "画像・配置・切り抜きをまとめて保存できます。作業は自動保存されません。": [
+    "Web/kb7-background.html"
+  ],
+  "画像付きのキー・マクロ・アプリ連携は常駐中に動きます。": [
+    "Web/app.js"
+  ],
+  "画像付きのキー・マクロ実行": [
+    "Web/app.js"
+  ],
+  "画像付きの操作を受け付けています": [
+    "Web/app.js"
+  ],
+  "画像付きマクロはKB7に対応しています。": [
+    "Web/app.js"
+  ],
+  "画像全体の不透明度": [
+    "community seed translations"
+  ],
+  "画像全体を収める": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "画像全体を薄くする": [
+    "Web/app.js"
+  ],
+  "画像参照の指定が不正です。": [
+    "DisplayTilePreviews.cs"
+  ],
+  "画像枠の構成が変わっています。": [
+    "DisplayTransaction.cs"
+  ],
+  "画像表示に戻す": [
+    "Web/app.js"
+  ],
+  "画像表示用の枠を選んでください。": [
+    "DisplayLabels.cs"
+  ],
+  "画面に合わせる": [
+    "Web/app.js"
+  ],
+  "画面の内容": [
+    "community seed translations"
+  ],
+  "画面の明るさ": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "画面の設定が変わっています。読み直してください。": [
+    "DisplayTransaction.cs"
+  ],
+  "画面を手前にして「リアクションの操作を試す」を押してください。": [
+    "Web/reaction-check.html"
+  ],
+  "画面キーの復元を確認できません。": [
+    "DisplayTransaction.cs"
+  ],
+  "画面キー設定が変わりました。読み直してください。": [
+    "DisplayTransaction.cs"
+  ],
+  "画面データが見つかりません。": [
+    "BrowserServer.cs"
+  ],
+  "画面・振動": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "画面名に含まれる文字": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "画面構成を保存し、読み戻しで一致を確認しました。": [
+    "Web/app.js"
+  ],
+  "画面構成を読み取る": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "画面設定が変わっています。読み直してください。": [
+    "IconActions.cs"
+  ],
+  "画面設定の値が不正です。": [
+    "MouseExtended.cs"
+  ],
+  "画面設定の指定が不正です。": [
+    "DisplayTransaction.cs"
+  ],
+  "画面設定の操作指定が不正です。": [
+    "DisplayControl.cs"
+  ],
+  "画面設定の読み戻しが一致しません。": [
+    "DisplayTransaction.cs"
+  ],
+  "画面設定を選択できません。": [
+    "KeyboardControl.cs"
+  ],
+  "異なるキーを選んでください。": [
+    "AdvancedKeyboard.cs",
+    "Web/app.js"
+  ],
+  "異なる設定ページの一括変更には対応していません。": [
+    "HeadsetControl.cs"
+  ],
+  "登録済み": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "白っぽさを抑える": [
+    "Web/mouse-display-studio.html"
+  ],
+  "監視の指定が不正です。": [
+    "HostMetrics.cs"
+  ],
+  "監視フォルダーを追加": [
+    "IntegrationTemplates.cs"
+  ],
+  "直前に変更した1キーだけを戻します。プロファイル・レイヤーを変えると、この一時的な取り消し履歴は消去します。": [
+    "Web/app.js"
+  ],
+  "直前の変更を戻す": [
+    "KeyboardControl.cs",
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "直前の照明変更を戻す": [
+    "Web/app.js"
+  ],
+  "直接入力": [
+    "community seed translations"
+  ],
+  "直線と角度の補正": [
+    "Web/app.js"
+  ],
+  "省電力": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "確認できません": [
+    "LegacyMainForm.cs"
+  ],
+  "確認中": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "確認中…": [
+    "Web/reaction-check.js"
+  ],
+  "確認用の退出ボタン（動作なし）": [
+    "Web/reaction-check.html"
+  ],
+  "確認用リアクション一覧": [
+    "Web/reaction-check.html"
+  ],
+  "秘密情報が不正です。": [
+    "ApiIntegrations.cs"
+  ],
+  "移動・編集": [
+    "PhysicalKeys.cs"
+  ],
+  "空き枠": [
+    "community seed translations"
+  ],
+  "空き枠にする": [
+    "community seed translations"
+  ],
+  "空欄なら名前なし": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "笑い": [
+    "MeetingReactions.cs"
+  ],
+  "笑う": [
+    "MeetingReactions.cs"
+  ],
+  "管理者承認がキャンセルされました。CPU温度補助を直接開くと再試行できます。": [
+    "CpuTemperatureBridge.cs"
+  ],
+  "素材を読み込む": [
+    "IntegrationTemplates.cs"
+  ],
+  "紫は工場出荷時と異なる割り当て、黄色は選択中です。グレーの本体専用キーは変更できません。": [
+    "Web/app.js"
+  ],
+  "紫：入力として採用 ／ 薄い紫：押しているが優先されない": [
+    "Web/app.js"
+  ],
+  "終了したアプリ": [
+    "WindowsMixer.cs"
+  ],
+  "終了・再選択が必要": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "組み合わせのキー": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "組み合わせの登録と、全体の有効化は別の操作です。方式は後入力優先です。": [
+    "Web/app.js"
+  ],
+  "組み合わせはありません。": [
+    "Web/app.js"
+  ],
+  "組み合わせる2つのキーを選んでください。": [
+    "AdvancedKeyboard.cs"
+  ],
+  "組み合わせる2キー": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "組み合わせを押してください（Escで中止）": [
+    "Web/app.js"
+  ],
+  "結合枠": [
+    "Web/app.js"
+  ],
+  "統合版で使える設定と制限です。接続先のファームウェアや機器の状態によって、取得できない項目は操作できません。": [
+    "Web/app.js"
+  ],
+  "絵文字とエモート名の入力を確認しました。": [
+    "Web/input-check.js"
+  ],
+  "絵文字の入力を試す": [
+    "Web/input-check.html",
+    "community seed translations"
+  ],
+  "絵文字の文字形式が不正です。": [
+    "EmoteText.cs"
+  ],
+  "絵文字を最後まで入力できませんでした。入力欄を確認してください。自動で再送はしません。": [
+    "IconActions.cs"
+  ],
+  "絵文字リアクション": [
+    "MeetingReactions.cs"
+  ],
+  "絵文字・エモート": [
+    "community seed translations"
+  ],
+  "絵文字・エモートは1〜128文字で入力してください。": [
+    "EmoteText.cs"
+  ],
+  "絵文字・エモートを入力": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "編集したプロファイルとレイヤーを本体側でも選んでください。この画面では本体のモードを切り替えません。": [
+    "Web/app.js"
+  ],
+  "編集すると、機器のプリセットはカスタム状態になります。": [
+    "Web/app.js"
+  ],
+  "編集するレイヤー": [
+    "Web/app.js"
+  ],
+  "編集する項目": [
+    "Web/app.js"
+  ],
+  "編集を再開": [
+    "Web/kb7-background.html"
+  ],
+  "編集データを保存": [
+    "Web/kb7-background.html",
+    "community seed translations"
+  ],
+  "編集データを読み込みました": [
+    "Web/kb7-background.html",
+    "Web/kb7-background.js"
+  ],
+  "編集データを読み込む": [
+    "Web/kb7-background.html",
+    "community seed translations"
+  ],
+  "編集・移動": [
+    "Web/key-editor.js"
+  ],
+  "編集中の内容を保てるよう、アプリ内の専用ウィンドウで開きます。機器を接続しなくても使えます。": [
+    "Web/app.js"
+  ],
+  "編集先の設定は、本体側でそのプロファイルを使うと表示されます。": [
+    "Web/app.js"
+  ],
+  "編集対象": [
+    "Web/app.js"
+  ],
+  "編集対象のプロファイル": [
+    "community seed translations"
+  ],
+  "編集画面に合わせて表示": [
+    "IntegrationTemplates.cs"
+  ],
+  "縦の間隔（mm）": [
+    "Web/kb7-background.html",
+    "Web/kb7-background.js"
+  ],
+  "縦横比を変えて合わせる": [
+    "Web/mouse-display-studio.html",
+    "community seed translations"
+  ],
+  "署名付き温度取得モジュールを読み込めません（": [
+    "CpuTemperature.cs"
+  ],
+  "背景と有効な枠の画像を合成して、480×800pxのPNGとして保存します。画像を入れていない枠には背景がそのまま残ります。": [
+    "Web/kb7-background.html"
+  ],
+  "背景の不透明度": [
+    "Web/app.js"
+  ],
+  "背景の扱い": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "背景をつくる": [
+    "Web/kb7-background.html"
+  ],
+  "背景を調整": [
+    "Web/kb7-background.html",
+    "community seed translations"
+  ],
+  "背景エディター": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "背景エディターを開く": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "背景・名前": [
+    "community seed translations"
+  ],
+  "背景色": [
+    "Web/kb7-background.html",
+    "community seed translations"
+  ],
+  "背景色の許容差": [
+    "community seed translations"
+  ],
+  "背景色を付ける・透明度を調整": [
+    "Web/app.js"
+  ],
+  "背景透明の機能アイコンを作成しました。背景色を付ける場合は不透明度を調整してください。「選択した枠へ画像を転送」で本体へ送れます。画像変更後は動作も保存し直してください。": [
+    "Web/app.js"
+  ],
+  "背景透明の画像です。選んだあと「この画像と操作を使う」を押し、保存してください。背景色や不透明度は「背景・名前」で調整できます。": [
+    "Web/app.js"
+  ],
+  "自分で登録したアプリのClient Secretを入力してください。Botトークンではありません。": [
+    "DiscordOAuth.cs"
+  ],
+  "自分のDiscordアプリで認可する方式です。Developer Portalでアプリを作成し、OAuth2のRedirectsへ下記のRedirect URIを登録してください。Client SecretはBotトークンとは別の値です。個人用のアプリを使い、秘密情報を配布しないでください。": [
+    "Web/app.js"
+  ],
+  "自分の声の聴こえ方とノイズ低減": [
+    "Web/app.js"
+  ],
+  "自分の画像": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "自動更新を停止": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "自動電源オフ": [
+    "HeadsetControl.cs",
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "自動（USB優先）": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "自由変形": [
+    "IntegrationTemplates.cs"
+  ],
+  "色": [
+    "KeyboardControl.cs",
+    "MouseControl.cs",
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "色と視野角の補正": [
+    "Web/mouse-display-studio.html",
+    "community seed translations"
+  ],
+  "色と階調を合わせる": [
+    "Web/mouse-display-studio.html"
+  ],
+  "色の変更後、下の反映ボタンを押してください。作動点は現時点では全キー共通です。": [
+    "Web/app.js"
+  ],
+  "色の変更後、反映ボタンを押してください。作動点は「キー設定」の「作動点」で調整できます。": [
+    "Web/app.js"
+  ],
+  "色の対応位置未確認": [
+    "Web/app.js"
+  ],
+  "色の補正をリセットしました": [
+    "Web/mouse-display-studio.html",
+    "Web/mouse-display-studio.js"
+  ],
+  "色や効果を保存しても、明るさを上げるまで点灯しません。": [
+    "Web/app.js"
+  ],
+  "色や明るさを機器で調整。": [
+    "Web/app.js"
+  ],
+  "色を変更するキー": [
+    "Web/app.js"
+  ],
+  "色を読み直してください。": [
+    "Web/app.js"
+  ],
+  "色を読み直す": [
+    "community seed translations"
+  ],
+  "色を選ぶ": [
+    "KeyboardControl.cs",
+    "MouseControl.cs",
+    "community seed translations"
+  ],
+  "色・明るさ・効果": [
+    "Web/app.js"
+  ],
+  "色反転から調整": [
+    "Web/mouse-display-studio.html"
+  ],
+  "色（RGB）を反転する": [
+    "Web/mouse-display-studio.html"
+  ],
+  "英字": [
+    "Web/key-editor.js"
+  ],
+  "英字・数字・Fキー・矢印・修飾キー・テンキー・日本語キー、または「無効」を選べます。文字の出方はWindowsのキーボード配列設定に従います。": [
+    "Web/app.js"
+  ],
+  "表情を切り替え": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "表情を切り替え（設定が必要）": [
+    "IntegrationTemplates.cs"
+  ],
+  "表示する内容": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "表示する項目を選んで「この表示を保存」を押し、その後で自動更新を開始してください。": [
+    "Web/app.js"
+  ],
+  "表示名の読み戻しが一致しません。": [
+    "DisplayTransaction.cs"
+  ],
+  "表示名を更新しました。画像データの再転送は行っていません。": [
+    "DisplayTransaction.cs"
+  ],
+  "表示後に機器設定が変わりました。現在値を読み直してから変更してください。": [
+    "HeadsetControl.cs"
+  ],
+  "表示枠かウィジェットが不正です。": [
+    "DisplayTransaction.cs"
+  ],
+  "表示枠の構成が変わっています。": [
+    "DisplayTransaction.cs"
+  ],
+  "表示枠は本体へ保存します。画像付きのキー・アプリ連携はDisplayDeskの常駐中に動作します。": [
+    "Web/app.js"
+  ],
+  "表示枠を選び、画像やタッチ操作を編集します。": [
+    "Web/app.js"
+  ],
+  "表示枠・アイコン": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "表示枠・カスタム画像・キー操作": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "表示灯": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "表示送信の指定が不正です。": [
+    "DeviceTelemetry.cs"
+  ],
+  "補助の自動起動ができません（": [
+    "CpuTemperatureBridge.cs"
+  ],
+  "補正は画像を選び直しても維持します。設定を保存しておくと、別の画像でも同じ補正を使えます。": [
+    "Web/mouse-display-studio.html"
+  ],
+  "補正リセット": [
+    "Web/mouse-display-studio.html",
+    "community seed translations"
+  ],
+  "補正前 / 配置後": [
+    "Web/mouse-display-studio.html"
+  ],
+  "補正後 / 1画像px＝1 CSS px": [
+    "Web/mouse-display-studio.html"
+  ],
+  "補正後・書き出す画像": [
+    "Web/mouse-display-studio.html"
+  ],
+  "補正角度": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "補正設定をこのブラウザに保存しました": [
+    "Web/mouse-display-studio.html",
+    "Web/mouse-display-studio.js"
+  ],
+  "補正設定を読み込みました": [
+    "Web/mouse-display-studio.html",
+    "Web/mouse-display-studio.js"
+  ],
+  "製品画像": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "製品画像から、設定するキーやボタンを選びます。": [
+    "Web/app.js"
+  ],
+  "製品画像からキーを選ぶ": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "製品画像から選ぶ": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "製品画像の指定が不正です。": [
+    "DeviceMaps.cs"
+  ],
+  "製品画像を読み込む": [
+    "Web/app.js"
+  ],
+  "製品画像・ディスプレイ枠": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "複数のキーを順に入力": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "複数選ぶと、この位置から順に有効な枠へ配置します。": [
+    "Web/kb7-background.html"
+  ],
+  "要求のサイズが不正です。": [
+    "BrowserServer.cs"
+  ],
+  "見出し1にする": [
+    "IntegrationTemplates.cs"
+  ],
+  "視野角補正は、実機を見ながら。": [
+    "Web/mouse-display-studio.html"
+  ],
+  "親指を上げる": [
+    "MeetingReactions.cs"
+  ],
+  "親指パドル": [
+    "Web/app.js"
+  ],
+  "角丸（枠幅の%）": [
+    "Web/kb7-background.html"
+  ],
+  "角度補正やクリックの反応時間を調整します。": [
+    "Web/app.js"
+  ],
+  "角度補正を有効にする": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "角度設定を取得できません。": [
+    "MouseExtended.cs"
+  ],
+  "解除する": [
+    "Web/app.js"
+  ],
+  "計測中にプロファイルが変わりました。": [
+    "KeyboardIconRead.cs"
+  ],
+  "計測値がありません。": [
+    "DisplayTransaction.cs"
+  ],
+  "計測値が範囲外です。": [
+    "DisplayTransaction.cs"
+  ],
+  "計測処理は一時停止しています。": [
+    "HostMetrics.cs"
+  ],
+  "計測情報を取得できません。": [
+    "HostMetrics.cs"
+  ],
+  "計測要求が不正です。": [
+    "HostMetrics.cs"
+  ],
+  "設定が他で変わっています。読み直してください。": [
+    "AdvancedKeyboard.cs"
+  ],
+  "設定が変更済みの可能性があります。": [
+    "KeyboardControl.cs",
+    "MouseExtended.cs"
+  ],
+  "設定が変更済みの可能性があります。読み直してください。": [
+    "DisplayTransaction.cs"
+  ],
+  "設定に変更はありません。送信を省略しました。": [
+    "KeyboardControl.cs",
+    "MouseControl.cs"
+  ],
+  "設定のバックアップ": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "設定のバックアップと診断結果を保存します。": [
+    "Web/app.js"
+  ],
+  "設定の取得": [
+    "Web/app.js"
+  ],
+  "設定の形式が不正です": [
+    "Web/kb7-background.html",
+    "Web/kb7-background.js"
+  ],
+  "設定の形式・プロファイル・チェックサムが一致しません。変更は送信していません。": [
+    "AdvancedKeyboard.cs"
+  ],
+  "設定の種類": [
+    "Web/app.js"
+  ],
+  "設定の読み取りで本体の内容は変わりません。": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "設定はこのPCに保存 · Turtle Beach非公式ディスプレイエディター {version} · 統合版": [
+    "Web/app.js"
+  ],
+  "設定は保存しました。": [
+    "community seed translations"
+  ],
+  "設定は保存しました。使用中のプロファイルと異なるか、プロファイルが1つのため、自動再読み込みは行っていません。": [
+    "KeyboardControl.cs"
+  ],
+  "設定は保存しましたが、操作を開始できませんでした：": [
+    "Web/app.js"
+  ],
+  "設定は未取得": [
+    "Web/app.js"
+  ],
+  "設定をバックアップ": [
+    "LegacySettingsPanel.cs"
+  ],
+  "設定を保存": [
+    "Web/mouse-display-studio.html",
+    "community seed translations"
+  ],
+  "設定を保存し、読み戻しで一致を確認しました。": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "設定を保存しました。Redirect URIをDiscord側にも登録し、「Discordで認証」を押してください。": [
+    "DiscordOAuth.cs"
+  ],
+  "設定を保存しました。接続を確認してください。": [
+    "ApiIntegrations.cs"
+  ],
+  "設定を保存しました。生成ボタンを押したときだけOpenAIへ送信します。": [
+    "AiStudio.cs"
+  ],
+  "設定を保存（明るさ0%・消灯）": [
+    "Web/app.js"
+  ],
+  "設定を反映し、機器からの読み戻しで一致を確認しました。": [
+    "MouseControl.cs"
+  ],
+  "設定を反映し、読み戻しで一致を確認しました。": [
+    "Web/app.js"
+  ],
+  "設定を取得済み": [
+    "Web/app.js"
+  ],
+  "設定を取込": [
+    "Web/mouse-display-studio.html"
+  ],
+  "設定を書き換えずに保存します。": [
+    "Web/app.js"
+  ],
+  "設定を書出": [
+    "Web/mouse-display-studio.html",
+    "community seed translations"
+  ],
+  "設定を読み込めません。「設定を取込」をお試しください": [
+    "Web/mouse-display-studio.html",
+    "Web/mouse-display-studio.js"
+  ],
+  "設定を読込": [
+    "Web/mouse-display-studio.html",
+    "community seed translations"
+  ],
+  "設定を送信しましたが一致を確認できません。現在値を読み直してください。": [
+    "HeadsetControl.cs"
+  ],
+  "設定コマンドが長すぎます。": [
+    "HeadsetControl.cs"
+  ],
+  "設定データの外部送信なし": [
+    "Web/app.js"
+  ],
+  "設定バックアップ|*.zip": [
+    "LegacySettingsPanel.cs"
+  ],
+  "設定値が範囲外です:": [
+    "MouseExtended.cs"
+  ],
+  "設定値が範囲外です。": [
+    "HeadsetControl.cs"
+  ],
+  "設定処理中のため今回の押下を見送りました。もう一度押してください。": [
+    "IconActions.cs"
+  ],
+  "設定接続を1台に絞れません。": [
+    "AdvancedKeyboard.cs"
+  ],
+  "設定操作が不正です。": [
+    "AdvancedKeyboard.cs"
+  ],
+  "設定準備": [
+    "MouseControl.cs",
+    "community seed translations"
+  ],
+  "設定画面を開く": [
+    "TrayResident.cs",
+    "community seed translations"
+  ],
+  "設定番号が不正です。": [
+    "HeadsetControl.cs"
+  ],
+  "設定項目の指定が一致しません。": [
+    "MouseExtended.cs"
+  ],
+  "診断結果を保存": [
+    "LegacyMainForm.cs",
+    "community seed translations"
+  ],
+  "診断結果を保存しました。": [
+    "LegacyMainForm.cs"
+  ],
+  "認可する権限を選んでください。": [
+    "DiscordOAuth.cs"
+  ],
+  "認証": [
+    "community seed translations"
+  ],
+  "認証の完了を待つか、先に認証を中止してください。": [
+    "DiscordOAuth.cs"
+  ],
+  "認証の応答を読み取れませんでした。もう一度開始してください。": [
+    "DiscordOAuth.cs"
+  ],
+  "認証を中止しました。以前の認可があれば保持しています。": [
+    "DiscordOAuth.cs"
+  ],
+  "認証コードを交換できません。アプリID・Client Secret・Redirect URI・権限を確認してください。": [
+    "DiscordOAuth.cs"
+  ],
+  "認証待ち受けが終了しました。再度開始してください。": [
+    "DiscordOAuth.cs"
+  ],
+  "認証用ポートを開けません。別のポート番号を選び、Discord側のRedirect URIも変更してください。": [
+    "DiscordOAuth.cs"
+  ],
+  "認証結果を受け付けました": [
+    "DiscordOAuth.cs"
+  ],
+  "認証結果を確認できません": [
+    "DiscordOAuth.cs"
+  ],
+  "説明用のデモです。本体設定は変更しません。": [
+    "Web/app.js"
+  ],
+  "読みやすく折り返し表示": [
+    "IntegrationTemplates.cs"
+  ],
+  "読み上げを一時停止": [
+    "IntegrationTemplates.cs"
+  ],
+  "読み上げを停止": [
+    "IntegrationTemplates.cs"
+  ],
+  "読み取った値": [
+    "community seed translations"
+  ],
+  "読み取り専用": [
+    "Web/app.js"
+  ],
+  "読み取り：": [
+    "Web/app.js"
+  ],
+  "読み戻しが一致しません。現在値を確認してください。": [
+    "AdvancedKeyboard.cs"
+  ],
+  "読み込みできませんでした：": [
+    "Web/kb7-background.html",
+    "Web/kb7-background.js"
+  ],
+  "読み込み中…": [
+    "community seed translations"
+  ],
+  "読み込めません:": [
+    "LegacySettingsPanel.cs"
+  ],
+  "調整用パターン": [
+    "Web/mouse-display-studio.html",
+    "Web/mouse-display-studio.js"
+  ],
+  "調整用画像に切り替えました。現在の補正を適用しています": [
+    "Web/mouse-display-studio.html",
+    "Web/mouse-display-studio.js"
+  ],
+  "調整用画像をマウスに表示": [
+    "Web/mouse-display-studio.html"
+  ],
+  "調整用画像を表示": [
+    "Web/mouse-display-studio.html"
+  ],
+  "貼り付け": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "賛成": [
+    "MeetingReactions.cs"
+  ],
+  "質問タグを付ける・外す": [
+    "IntegrationTemplates.cs"
+  ],
+  "赤いハート": [
+    "MeetingReactions.cs"
+  ],
+  "起動するアプリ": [
+    "community seed translations"
+  ],
+  "起動するアプリを選択": [
+    "DesktopWindow.cs",
+    "community seed translations"
+  ],
+  "起動アイコン：{style}": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "起動アプリの場所を取得できません。": [
+    "Foundation.cs"
+  ],
+  "起動オプション（必要なときだけ）": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "起動引数": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "足音": [
+    "HeadsetControl.cs"
+  ],
+  "足音や銃声などを聴き取りやすく": [
+    "Web/app.js"
+  ],
+  "転送中に設定が変わりました。新しい画像は表示枠に割り当てていません。": [
+    "DisplayTransaction.cs"
+  ],
+  "転送結果と画像の参照が一致しません。": [
+    "DisplayTilePreviews.cs"
+  ],
+  "返信を作成（下書き）": [
+    "IntegrationTemplates.cs"
+  ],
+  "返信入力欄へ移動": [
+    "IntegrationTemplates.cs"
+  ],
+  "追加設定が変わったか取得できません。現在値を読み直してください。": [
+    "MouseExtended.cs"
+  ],
+  "追加設定の応答形式が一致しません:": [
+    "MouseExtended.cs"
+  ],
+  "退出": [
+    "MeetingReactions.cs"
+  ],
+  "送るキー": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "送るキー・待機時間・対象アプリを確認しました": [
+    "Web/app.js"
+  ],
+  "送信中 · 約5秒間隔": [
+    "Web/app.js"
+  ],
+  "透過部分を背景色で埋める": [
+    "community seed translations"
+  ],
+  "通常": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "通常の作動点": [
+    "Web/app.js"
+  ],
+  "通常の画面で起動し直す必要があります。DeviceDeskを終了し、DeviceDesk-Web.exeを直接開いてください。管理者権限は不要です。": [
+    "IconHotkeys.cs"
+  ],
+  "通常はオフのまま保存してください。色や効果が反映されない場合に使用します。使用中のプロファイルを一時的に切り替え、元に戻して照明効果を更新します。反映中はキーから手を離してください。切り替え中はキー設定も一時的に変わります。本体側のプロファイル切替と同じ動作です。": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "通常レイヤー": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "通常レイヤーには左クリックと右クリックを残してください。": [
+    "MouseExtended.cs"
+  ],
+  "通常・FN・Game Mode・Easy-Shiftの単一キーを本体へ保存します。Modeなどの専用キーは保持します。": [
+    "Web/app.js"
+  ],
+  "通常・FN・Game Mode・Easy-Shiftの単一キーを本体へ保存します。本体専用キーは保持します。": [
+    "Web/app.js"
+  ],
+  "通常動作への復帰": [
+    "MouseControl.cs"
+  ],
+  "通知の一時停止を解除": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "通知の一時停止を解除（API）": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "通知を30分間停止": [
+    "ApiIntegrations.cs",
+    "Web/app.js"
+  ],
+  "通知を30分間停止（API）": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "通知を閉じる": [
+    "community seed translations"
+  ],
+  "通話から退出": [
+    "MeetingReactions.cs"
+  ],
+  "通話にいいねを送る": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "通話にいいねを送る（画面操作・検証中）": [
+    "IntegrationTemplates.cs"
+  ],
+  "通話にハートを送る": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "通話にハートを送る（画面操作・検証中）": [
+    "IntegrationTemplates.cs"
+  ],
+  "通話に拍手を送る": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "通話に拍手を送る（画面操作・検証中）": [
+    "IntegrationTemplates.cs"
+  ],
+  "通話に笑いを送る": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "通話に笑いを送る（画面操作・検証中）": [
+    "IntegrationTemplates.cs"
+  ],
+  "通話に驚きを送る": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "通話に驚きを送る（画面操作・検証中）": [
+    "IntegrationTemplates.cs"
+  ],
+  "通話のリアクション（試験中）": [
+    "Web/app.js"
+  ],
+  "通話の画面を手前に表示してください。指定のリアクションボタンを確認できなければ停止します。実アプリでの送信は未検証です。標準キーを使えるZoomはZoomのテンプレートから選べます。": [
+    "Web/app.js"
+  ],
+  "通話の退出ボタンを確認できません。対象の通話画面を手前に表示してください。送信していません。": [
+    "MeetingReactions.cs"
+  ],
+  "通話を終了": [
+    "MeetingReactions.cs"
+  ],
+  "通話リアクションのボタンを一意に確認できません。アプリの表示によっては未対応です。送信していません。": [
+    "MeetingReactions.cs"
+  ],
+  "通話リアクションの操作確認": [
+    "Web/reaction-check.html"
+  ],
+  "通話中のリアクションを画面のボタンから選ぶ試験機能です。チャット本文の入力ではありません。通話画面を手前に表示します。退出ボタン・リアクション一覧・指定の絵文字を確認できたときだけ操作します。表示言語は日本語・英語向けで、アプリの版や表示によって未対応の場合は停止します。実アプリでの送信は未検証です。Google Meetはブラウザー名と画面名を確認してください。": [
+    "IntegrationTemplates.cs"
+  ],
+  "通話画面の要素が多いため、操作を中止しました。通話を別ウィンドウで開いてください。": [
+    "MeetingReactions.cs"
+  ],
+  "通話画面を手前にして使う試験機能です。実アプリでの送信は未検証です。": [
+    "Web/app.js"
+  ],
+  "通話画面を絞り込めませんでした。": [
+    "MeetingReactions.cs"
+  ],
+  "速度": [
+    "community seed translations"
+  ],
+  "速度・デュレーション": [
+    "IntegrationTemplates.cs"
+  ],
+  "速度（1〜10）": [
+    "MouseControl.cs"
+  ],
+  "連携アプリ": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "連携アプリのグループ": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "連携テンプレート": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "進む": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "過去のDeviceDesk転送時の保存画像": [
+    "ApplicationRuntime.cs"
+  ],
+  "選び直して": [
+    "LightingReload.cs"
+  ],
+  "選んだキーの作動点を反映し、読み戻して確認しました。": [
+    "Web/app.js"
+  ],
+  "選んだキーの色": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "選んだキーの色だけを変更します。保存すると照明効果は固定色になります。": [
+    "Web/app.js"
+  ],
+  "選んだキーの色をライブ照明へ反映しました。": [
+    "Web/app.js"
+  ],
+  "選んだキーの色を反映": [
+    "community seed translations"
+  ],
+  "選んだプロファイルを0.1〜3.2 mmで設定します。": [
+    "Web/app.js"
+  ],
+  "選んだ保存スロットを編集します。": [
+    "Web/app.js"
+  ],
+  "選んだ対象だけ、本体からの音量操作を受け付けます。": [
+    "Web/app.js"
+  ],
+  "選択": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "選択したキー": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "選択したスライドを複製": [
+    "IntegrationTemplates.cs"
+  ],
+  "選択した場所": [
+    "Web/app.js"
+  ],
+  "選択した機器が切断または変更されています。現在値を読み直してください。": [
+    "HeadsetControl.cs"
+  ],
+  "選択した音声デバイスだけを変更します。": [
+    "Web/app.js"
+  ],
+  "選択をクリア": [
+    "Web/app.js"
+  ],
+  "選択を解除": [
+    "IntegrationTemplates.cs",
+    "community seed translations"
+  ],
+  "選択ツール": [
+    "IntegrationTemplates.cs"
+  ],
+  "選択中": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "選択中のプロファイルに保存します。ほかのキーの割り当ては変更しません。": [
+    "Web/app.js"
+  ],
+  "選択範囲からグラフを作成": [
+    "IntegrationTemplates.cs"
+  ],
+  "選択項目の名前を変更": [
+    "IntegrationTemplates.cs"
+  ],
+  "選択項目を複製": [
+    "IntegrationTemplates.cs"
+  ],
+  "配信・VTuber": [
+    "IntegrationTemplates.cs",
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "配列": [
+    "Web/app.js"
+  ],
+  "配置": [
+    "Web/mouse-display-studio.html",
+    "community seed translations"
+  ],
+  "配置ガイドを表示": [
+    "Web/kb7-background.html",
+    "community seed translations"
+  ],
+  "配置位置が不正です": [
+    "Web/kb7-background.html",
+    "Web/kb7-background.js"
+  ],
+  "重要タグを付ける・外す": [
+    "IntegrationTemplates.cs"
+  ],
+  "銃声": [
+    "HeadsetControl.cs"
+  ],
+  "録画の一時停止・再開": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "録画の一時停止・再開（API）": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "録画の一時停止・再開（設定が必要）": [
+    "IntegrationTemplates.cs",
+    "community seed translations"
+  ],
+  "録画の開始・停止": [
+    "ApiIntegrations.cs",
+    "Web/app.js"
+  ],
+  "録画の開始・停止（API）": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "録画の開始・停止（設定が必要）": [
+    "IntegrationTemplates.cs",
+    "community seed translations"
+  ],
+  "閉じる": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "開始": [
+    "community seed translations"
+  ],
+  "開始すると、ここでキーを押せます": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "開始位置 1.2mm": [
+    "Web/app.js"
+  ],
+  "開始位置1.2mm、押し込み・離し側の感度0.4mm、離し側の検知ありの例です。": [
+    "Web/app.js"
+  ],
+  "開始位置に到達して入力ONになります。": [
+    "Web/app.js"
+  ],
+  "開始位置は0.1〜3.2mm、上下の感度は0.1〜1.0mmです。": [
+    "AdvancedKeyboard.cs"
+  ],
+  "開始位置まで戻さなくても、戻した量で入力OFFになります。": [
+    "Web/app.js"
+  ],
+  "関数の挿入": [
+    "IntegrationTemplates.cs"
+  ],
+  "離した": [
+    "IconActions.cs"
+  ],
+  "離席中にする": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "離席中にする（API）": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "電卓": [
+    "IntegrationTemplates.cs",
+    "community seed translations"
+  ],
+  "電卓を開く": [
+    "IntegrationTemplates.cs",
+    "community seed translations"
+  ],
+  "電源・操作": [
+    "HeadsetControl.cs"
+  ],
+  "静止画 · ドラッグ＆ドロップにも対応": [
+    "Web/mouse-display-studio.html"
+  ],
+  "非公式ディスプレイエディター": [
+    "Web/app.js"
+  ],
+  "非公式ディスプレイエディター · 統合版": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "非公式ディスプレイエディター — 確認画面": [
+    "DesktopWindow.cs"
+  ],
+  "非公式ディスプレイエディター — 終了中": [
+    "TrayResident.cs"
+  ],
+  "非公式ディスプレイエディター（常駐中）": [
+    "TrayResident.cs"
+  ],
+  "音声アプリ": [
+    "WindowsMixer.cs"
+  ],
+  "音声アプリの数を確認できません。": [
+    "WindowsMixer.cs"
+  ],
+  "音声ソースのミュート切り替え": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "音声ソースのミュート切り替え（API）": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "音声ソースの参照が不正です。": [
+    "ApiIntegrations.cs"
+  ],
+  "音声ソースを1つに特定できません。": [
+    "ApiIntegrations.cs"
+  ],
+  "音声ソース名": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "音声デバイス": [
+    "WindowsAudio.cs"
+  ],
+  "音声デバイスが変わりました。再取得してください。": [
+    "BrowserServer.cs"
+  ],
+  "音声デバイスを取得できません:": [
+    "LegacyAudioPanel.cs"
+  ],
+  "音声デバイスを読み取る": [
+    "Web/app.js"
+  ],
+  "音声ミュートの切り替え": [
+    "IntegrationTemplates.cs"
+  ],
+  "音声リップシンクを切り替え": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "音声リップシンクを切り替え（設定が必要）": [
+    "IntegrationTemplates.cs"
+  ],
+  "音声操作が不正です。": [
+    "BrowserServer.cs"
+  ],
+  "音声読み上げを有効・無効": [
+    "IntegrationTemplates.cs"
+  ],
+  "音量": [
+    "LegacyAudioPanel.cs",
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "音量 —": [
+    "LegacyAudioPanel.cs"
+  ],
+  "音量の範囲が不正です。": [
+    "KeyboardMixer.cs"
+  ],
+  "音量を反映": [
+    "LegacyAudioPanel.cs",
+    "Web/app.js"
+  ],
+  "音量を変更しない受信確認を開始しました。": [
+    "Web/app.js"
+  ],
+  "音量ミキサー": [
+    "Web/app.js"
+  ],
+  "音量上げ": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "音量下げ": [
+    "Web/app.js",
+    "community seed translations"
+  ],
+  "音量操作の指定が不正です。": [
+    "WindowsMixer.cs"
+  ],
+  "項目を反映し、機器からの読み戻しで一致を確認しました。": [
+    "HeadsetControl.cs"
+  ],
+  "領域": [
+    "Web/app.js"
+  ],
+  "領域の横幅（mm）": [
+    "Web/kb7-background.html",
+    "Web/kb7-background.js"
+  ],
+  "領域の高さ（mm）": [
+    "Web/kb7-background.html",
+    "Web/kb7-background.js"
+  ],
+  "驚き": [
+    "MeetingReactions.cs"
+  ],
+  "高速読み取りが通常読み取りと一致しません。": [
+    "KeyboardIconRead.cs"
+  ],
+  "高音ブースト": [
+    "HeadsetControl.cs"
+  ],
+  "（API）": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "（ミュート）": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "（待機中）": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "（有効な枠数を超えた画像は省略）": [
+    "Web/kb7-background.html",
+    "Web/kb7-background.js"
+  ],
+  "（画面操作・検証中）": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "（設定が必要）": [
+    "Web/app.js",
+    "IntegrationTemplates.cs"
+  ],
+  "）。2.4GHzモードでマウスを動かしてから再取得してください。": [
+    "MouseControl.cs"
+  ],
+  "）。DeviceDesk-CPU-Host.exeを直接開いてください。": [
+    "CpuTemperatureBridge.cs"
+  ],
+  "＋ この位置に画像を追加": [
+    "Web/kb7-background.html"
+  ],
+  "＋ 上": [
+    "Web/app.js"
+  ],
+  "＋ 下": [
+    "Web/app.js"
+  ],
+  "＋ 画像を選ぶ": [
+    "Web/mouse-display-studio.html"
+  ],
+  "＋ 背景画像を選択": [
+    "Web/kb7-background.html"
+  ],
+  "：RT有効": [
+    "Web/app.js"
+  ],
+  "：RT無効": [
+    "Web/app.js"
+  ],
+  "👍 いいね（このページだけ）": [
+    "Web/reaction-check.js"
+  ],
+  "Forza LINK": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "マップを開く": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "持ち物を開く": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "スコアボードを開く": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "ありがとうを伝える": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "回復が必要を伝える": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "集合を呼びかける": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "アルティメット状況を伝える": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "コミュニケーションメニュー": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "フォトモードを開く": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "フォトモード内で撮影": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "フォトモードを開いて撮影": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "ジャーナルを開く": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "一時停止・再開": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "時間速度1": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "時間速度2": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "時間速度3": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "フォト・シネマカメラ": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "コックピット視点": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "外部視点": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "ランディングギア": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "スクリーンショット": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "エンジン始動・停止": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "エンジン→ライトを切り替え": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "ライトを切り替え": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "ワイパー": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "ハザードランプ": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "クルーズコントロール": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "サイドミラー表示": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "ルートアドバイザー": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "車内カメラ": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "追従カメラ": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "カメラを切り替え": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "後方を確認": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "ピット情報を表示": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "HUDを切り替え": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "カメラ→HUDを切り替え": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "リプレイを表示": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "車両を切り替え": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "ヘルパーを切り替え": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "作業機を上げ下げ": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "フラップを下げる": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "フラップを上げる": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "フラップを切り替え": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "オートパイロット": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "アクティブポーズ": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "ニーボードを開く": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "クラクション": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "ラジオを切り替え": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "計測開始・スプリット": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "計測の一時停止・再開": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "スプリットを戻す": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "スプリットをスキップ": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "計測をリセット": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "ボイスチャットを切り替え": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "UIを隠して撮影・UIを戻す": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "パーティー挨拶マクロ": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "パーティーお礼マクロ": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "エリアマップを開く": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "クイックメニュー": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "ショートカット枠1": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "ショートカット枠2": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "ショートカット枠3": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "任務を開く": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "武器を確認": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "エモートメニュー": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "一時停止→フォトカメラ": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "ドライブ・レース": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "フライト・戦闘機": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "街づくり": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "作業シミュレーター": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "ハンティング": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "サンドボックス": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "その他": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "ゲーム側の準備": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "キー設定が必要": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "標準キーのテンプレート": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "ゲームの.exeを選ぶ": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "操作するゲームの.exeを選んでください。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "対象アプリ欄にゲームの.exe名を入力してください。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "対象ゲームの.exeを選び、操作内容を確認してから保存してください。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "ゲーム内マクロの登録例": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "この例文はゲーム内のマクロ管理へ登録します。ここから直接実行しません。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "登録例をTXTで保存": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "操作するゲームの実行ファイルを選択": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "鉄道・街づくり": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "A列車で行こう9": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "A列車で行こう はじまる観光計画": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "列車一覧を開く": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "ダイヤを開く": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "線路メニューを開く": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "表示階層を上げる": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "表示階層を下げる": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "町の中心を選択": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "待機中の町人を選択": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "待機中の軍事ユニットを選択": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "技術ツリーを開く": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "スコア・プレイヤー一覧": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "ゲームメニューを開く": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "フォトモードを開いた状態で押してください。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "LiveSplit側でGlobal Hotkeysを有効にし、同じキーを設定します。対象.exeはLiveSplitではなく計測するゲームを指定してください。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "ゲーム内のマクロ管理へ例文を登録し、ホットバーに置いて同じキーを割り当ててください。実行するとパーティーチャットへ送信します。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "通常のプレイ画面から使います。フォトモードを開き、約1秒後に撮影します。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "エンジンとライトの現在状態は読み取りません。停車中に使い、状態を確認してください。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "エンジンにCtrl+Shift+F4、ライトにCtrl+Shift+F3を登録した場合の手順です。現在状態は読み取りません。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "カメラ切替にCtrl+Shift+F1、HUD切替にCtrl+Shift+F5を登録した場合の手順です。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "一時停止にCtrl+Shift+F1、フォトカメラにCtrl+Shift+F5を登録した場合の手順です。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "提案キーです。ゲーム内の既存キーに合わせて編集するか、ゲーム側で同じキーを割り当ててください。機体・車種・バージョンで設定は異なります。対象ゲームを手前にして使います。実機動作は未確認です。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "公式のPC操作説明でキーを確認したテンプレートです。独自にキーを変更している場合は合わせて編集してください。対象ゲームを手前にして使います。実機動作は未確認です。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "公式のPC操作説明でキーを確認したテンプレートです。独自にキーを変更している場合は合わせて編集してください。対象ゲームを手前にして使います。実機動作は未確認です。 フォトモードを開いた状態で押してください。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "提案キーです。ゲーム内の既存キーに合わせて編集するか、ゲーム側で同じキーを割り当ててください。機体・車種・バージョンで設定は異なります。対象ゲームを手前にして使います。実機動作は未確認です。 LiveSplit側でGlobal Hotkeysを有効にし、同じキーを設定します。対象.exeはLiveSplitではなく計測するゲームを指定してください。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "公式のPC操作説明でキーを確認したテンプレートです。独自にキーを変更している場合は合わせて編集してください。対象ゲームを手前にして使います。実機動作は未確認です。 UIが表示された状態で使います。中断で非表示のままならScrollLockで戻せます。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "提案キーです。ゲーム内の既存キーに合わせて編集するか、ゲーム側で同じキーを割り当ててください。機体・車種・バージョンで設定は異なります。対象ゲームを手前にして使います。実機動作は未確認です。 ゲーム内のマクロ管理へ例文を登録し、ホットバーに置いて同じキーを割り当ててください。実行するとパーティーチャットへ送信します。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "公式のPC操作説明でキーを確認したテンプレートです。独自にキーを変更している場合は合わせて編集してください。対象ゲームを手前にして使います。実機動作は未確認です。 UIが表示された状態で使います。中断で非表示のままならF1で戻せます。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "公式のPC操作説明でキーを確認したテンプレートです。独自にキーを変更している場合は合わせて編集してください。対象ゲームを手前にして使います。実機動作は未確認です。 通常のプレイ画面から使います。フォトモードを開き、約1秒後に撮影します。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "公式のPC操作説明でキーを確認したテンプレートです。独自にキーを変更している場合は合わせて編集してください。対象ゲームを手前にして使います。実機動作は未確認です。 エンジンとライトの現在状態は読み取りません。停車中に使い、状態を確認してください。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "提案キーです。ゲーム内の既存キーに合わせて編集するか、ゲーム側で同じキーを割り当ててください。機体・車種・バージョンで設定は異なります。対象ゲームを手前にして使います。実機動作は未確認です。 一時停止にCtrl+Shift+F1、フォトカメラにCtrl+Shift+F5を登録した場合の手順です。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "提案キーです。ゲーム内の既存キーに合わせて編集するか、ゲーム側で同じキーを割り当ててください。機体・車種・バージョンで設定は異なります。対象ゲームを手前にして使います。実機動作は未確認です。 エンジンにCtrl+Shift+F4、ライトにCtrl+Shift+F3を登録した場合の手順です。現在状態は読み取りません。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "提案キーです。ゲーム内の既存キーに合わせて編集するか、ゲーム側で同じキーを割り当ててください。機体・車種・バージョンで設定は異なります。対象ゲームを手前にして使います。実機動作は未確認です。 カメラ切替にCtrl+Shift+F1、HUD切替にCtrl+Shift+F5を登録した場合の手順です。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "スクリーンショットを3枚撮影": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "UIを隠して3枚撮影・元に戻す": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "フォトモードを開いて3枚撮影": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "出発準備：エンジン・ライト・ミラー": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "雨天準備：ライト・ワイパー": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "停車後：ハザード・エンジン停止": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "作業開始：作業機を下げて起動": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "作業終了：停止して作業機を上げる": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "作業機を展開・下降・起動": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "録画開始→RTA計測開始": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "RTA一時停止→録画一時停止": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "最終スプリット→録画停止": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "Steamでスクリーンショットを3枚撮影": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "挨拶チャット＋お辞儀": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "お礼チャット＋お辞儀": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "準備確認の案内＋レディチェック": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "開始案内＋10秒カウントダウン": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "複数手順マクロ": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "単一操作": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "ゲーム内マクロ登録例": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "実行前に確認": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "マクロの手順": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "待機 {ms} ms": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "状態を読み取らないため、開始条件と待ち時間を確認して使ってください。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "撮影": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "UIを隠す": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "UIを戻す": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "エンジンを切り替える": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "ライトを切り替える": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "ミラーを切り替える": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "ワイパーを切り替える": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "ハザードを切り替える": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "作業機を下げる": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "作業機を上げる": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "作業機を展開する": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "作業機を起動する": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "作業機を停止する": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "OBS録画を開始する": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "OBS録画を一時停止する": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "OBS録画を停止する": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "計測を一時停止する": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "最終スプリットを記録する": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "通常のプレイ画面で使います。保存完了の判定は行いません。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "UIが表示された状態で開始します。中断で非表示のままならF1で戻してください。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "UIが表示された状態で開始します。中断で非表示のままならScrollLockで戻してください。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "通常のプレイ画面から使います。撮影後はフォトモードに留まります。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "停車中、エンジン停止・ライト消灯・ミラー非表示から使います。状態は読み取りません。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "ライト消灯・ワイパー停止から使います。速度や天候は判定しません。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "完全停車して駐車ブレーキを掛け、エンジン稼働・ハザード消灯から使います。ブレーキ操作は含みません。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "対応する作業機を選択し、展開済み・上昇・停止状態から使います。F1のヘルプでV・Bの機能を確認してください。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "対応する作業機を選択し、下降・稼働状態から使います。F1のヘルプでB・Vの機能を確認してください。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "折り畳み・上昇・停止状態の対応作業機を選びます。F1でX・V・Bを確認し、展開時間に合わせWAITを変更してください。状態は読み取りません。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "Steamから起動し、Steamオーバーレイと撮影キーF12を有効にしてください。ゲーム内のF12との競合を確認します。保存完了は判定しません。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "FFXIVのマクロ管理へ登録し、ホットバーに置いて指定キーを割り当てます。実行するとパーティーチャットやエモート、準備確認・カウントダウンが動作します。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "LiveSplitのGlobal Hotkeysを有効にします。OBSのホットキーも登録し、ゲームを手前にして使います。録画・計測の状態は読み取りません。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "OBS録画開始＝Ctrl+Alt+F9、LiveSplit開始／スプリット＝Ctrl+Shift+F6。録画停止・未計測から使います。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "LiveSplit一時停止＝Ctrl+Shift+F7、OBS録画一時停止＝Ctrl+Alt+F10。計測・録画中から使います。OBSで一時停止可能な録画設定が必要です。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "LiveSplit開始／スプリット＝Ctrl+Shift+F6、OBS録画停止＝Ctrl+Alt+F11。最終区間の計測中に使います。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "LiveSplitのGlobal Hotkeysを有効にします。OBSのホットキーも登録し、ゲームを手前にして使います。録画・計測の状態は読み取りません。 OBS録画開始＝Ctrl+Alt+F9、LiveSplit開始／スプリット＝Ctrl+Shift+F6。録画停止・未計測から使います。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "LiveSplitのGlobal Hotkeysを有効にします。OBSのホットキーも登録し、ゲームを手前にして使います。録画・計測の状態は読み取りません。 LiveSplit一時停止＝Ctrl+Shift+F7、OBS録画一時停止＝Ctrl+Alt+F10。計測・録画中から使います。OBSで一時停止可能な録画設定が必要です。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "LiveSplitのGlobal Hotkeysを有効にします。OBSのホットキーも登録し、ゲームを手前にして使います。録画・計測の状態は読み取りません。 LiveSplit開始／スプリット＝Ctrl+Shift+F6、OBS録画停止＝Ctrl+Alt+F11。最終区間の計測中に使います。": [
+    "Templates/games.json",
+    "Web/app.js"
+  ],
+  "テンプレートの手順": [
+    "Web/app.js"
+  ],
+  "キーと待ち時間は「押したときの動作」で編集できます。": [
+    "Web/app.js"
+  ],
+  "アクション・RPG": [
+    "Templates/games.json"
+  ],
+  "キャラクター画面を開く": [
+    "Templates/games.json"
+  ],
+  "クエストを開く": [
+    "Templates/games.json"
+  ],
+  "ジェスチャーメニューを開く": [
+    "Templates/games.json"
+  ],
+  "スキル画面を開く": [
+    "Templates/games.json"
+  ],
+  "ステータスメニューを開く": [
+    "Templates/games.json"
+  ],
+  "タウンポータル": [
+    "Templates/games.json"
+  ],
+  "パッシブスキルを開く": [
+    "Templates/games.json"
+  ],
+  "ロックオンを切り替え": [
+    "Templates/games.json"
+  ],
+  "ワールドマップを開く": [
+    "Templates/games.json"
+  ],
+  "使用アイテムを切り替え": [
+    "Templates/games.json"
+  ],
+  "使用アイテムを逆順に切り替え": [
+    "Templates/games.json"
+  ],
+  "前のアイテムへ切替→使用": [
+    "Templates/games.json"
+  ],
+  "次のアイテムへ切替→使用": [
+    "Templates/games.json"
+  ],
+  "右手→左手の武器を切り替え": [
+    "Templates/games.json"
+  ],
+  "右手武器を切り替え": [
+    "Templates/games.json"
+  ],
+  "左手武器を切り替え": [
+    "Templates/games.json"
+  ],
+  "武器セットを切り替え": [
+    "Templates/games.json"
+  ],
+  "残影メニューを開く": [
+    "Templates/games.json"
+  ],
+  "準備アイテム1→2を使用": [
+    "Templates/games.json"
+  ],
+  "準備用の仙術1→2を使用": [
+    "Templates/games.json"
+  ],
+  "義手忍具を切り替え": [
+    "Templates/games.json"
+  ],
+  "調べる・話す": [
+    "Templates/games.json"
+  ],
+  "道具を切り替え": [
+    "Templates/games.json"
+  ],
+  "道具を切替→使用": [
+    "Templates/games.json"
+  ],
+  "選択中のアイテムを使用": [
+    "Templates/games.json"
+  ],
+  "選択中の道具を使用": [
+    "Templates/games.json"
+  ],
+  "魔法を切り替え": [
+    "Templates/games.json"
+  ],
+  "提案キーです。ゲーム内のキー設定で同じキーを登録するか、エディターのキーを現在のゲーム設定に合わせてください。対象ゲームを手前にして使います。実機動作は未確認です。": [
+    "Templates/games.json"
+  ],
+  "キーボード形式にし、手順に表示されたパレットと枠に使いたいアイテム・定型文などを登録してください。押すと登録内容を実行します。ショートカット設定を変えた場合はキーと待ち時間も合わせてください。": [
+    "Templates/games.json"
+  ],
+  "現在選択中の次のアイテムを1回使用します。並び順と所持数を確認し、通常のプレイ画面で使ってください。使用できたかは判定しません。": [
+    "Templates/games.json"
+  ],
+  "現在選択中の1つ前のアイテムを1回使用します。並び順と所持数を確認し、通常のプレイ画面で使ってください。使用できたかは判定しません。": [
+    "Templates/games.json"
+  ],
+  "右手・左手の武器をそれぞれ1つ先へ切り替えます。両手持ち・騎乗・メニュー表示中は使わず、装備欄に切り替え先があることを確認してください。状態は読み取りません。": [
+    "Templates/games.json"
+  ],
+  "ショートカット1・2に順番に使いたい準備用アイテムを登録します。キーボード・マウス操作設定で使い、使用動作に合わせWAITを調整してください。所持数や効果は読み取りません。": [
+    "Templates/games.json"
+  ],
+  "Shift+1側へ道具を切り替えて1回使用します。並び順と所持数を確認し、通常のプレイ画面で使ってください。使用できたかは判定しません。": [
+    "Templates/games.json"
+  ],
+  "仙術1・2に順番に使う準備用の仙術を登録します。使用条件を満たす場所で、発動時間に合わせWAITを調整してください。氣勢や効果は読み取りません。": [
+    "Templates/games.json"
+  ],
+  "パレット1を開く": [
+    "Templates/games.json"
+  ],
+  "パレット2を開く": [
+    "Templates/games.json"
+  ],
+  "パレット3を開く": [
+    "Templates/games.json"
+  ],
+  "パレット4を開く": [
+    "Templates/games.json"
+  ],
+  "枠1を実行": [
+    "Templates/games.json"
+  ],
+  "枠2を実行": [
+    "Templates/games.json"
+  ],
+  "枠3を実行": [
+    "Templates/games.json"
+  ],
+  "枠4を実行": [
+    "Templates/games.json"
+  ],
+  "仙術1を使用": [
+    "Templates/games.json"
+  ],
+  "仙術2を使用": [
+    "Templates/games.json"
+  ],
+  "仙術3を使用": [
+    "Templates/games.json"
+  ],
+  "仙術4を使用": [
+    "Templates/games.json"
+  ],
+  "ショートカット枠4": [
+    "Templates/games.json"
+  ],
+  "パレット1→枠1を実行": [
+    "Templates/games.json"
+  ],
+  "パレット1→枠2を実行": [
+    "Templates/games.json"
+  ],
+  "パレット2→枠1を実行": [
+    "Templates/games.json"
+  ],
+  "本体に近い表示": [
+    "Web/app.js",
+    "DisplayBackgroundPreview.cs"
+  ],
+  "枠一覧": [
+    "Web/app.js",
+    "DisplayBackgroundPreview.cs"
+  ],
+  "大きく表示": [
+    "Web/app.js",
+    "DisplayBackgroundPreview.cs"
+  ],
+  "画像の取得元と制限": [
+    "Web/app.js",
+    "DisplayBackgroundPreview.cs"
+  ],
+  "保存背景を表示": [
+    "Web/app.js",
+    "DisplayBackgroundPreview.cs"
+  ],
+  "背景を黒地にする": [
+    "Web/app.js",
+    "DisplayBackgroundPreview.cs"
+  ],
+  "保存画像の全画面プレビュー": [
+    "Web/app.js",
+    "DisplayBackgroundPreview.cs"
+  ],
+  "保存画像のプレビュー": [
+    "Web/app.js",
+    "DisplayBackgroundPreview.cs"
+  ],
+  "変更したい枠をクリックしてください。": [
+    "Web/app.js",
+    "DisplayBackgroundPreview.cs"
+  ],
+  "Swarm IIに保存された背景": [
+    "Web/app.js",
+    "DisplayBackgroundPreview.cs"
+  ],
+  "保存背景が見つかりません。黒地で表示します。": [
+    "Web/app.js",
+    "DisplayBackgroundPreview.cs"
+  ],
+  "保存背景を読み取れません。黒地で表示します。": [
+    "Web/app.js",
+    "DisplayBackgroundPreview.cs"
+  ],
+  "保存背景の表示です。本体の現在の背景との一致は未確認です。": [
+    "Web/app.js",
+    "DisplayBackgroundPreview.cs"
+  ],
+  "転送時に保存したカスタム画像と、純正の静止アイコンを表示します。本体からの画像読み戻しではありません。ほかのアプリで画像を変更すると一致しない場合があります。": [
+    "Web/app.js",
+    "DisplayBackgroundPreview.cs"
+  ],
+  "配置は本体に近い比率です。数値・アニメーション・再生状態は同期しません。": [
+    "Web/app.js",
+    "DisplayBackgroundPreview.cs"
+  ],
+  "本体画面の映像ではありません。背景や画像の取得元は左側の説明を確認してください。": [
+    "Web/app.js",
+    "DisplayBackgroundPreview.cs"
+  ],
+  "本体の背景画像": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "背景は全プロファイル共通です。表示枠の画像とキー割り当ては保持します。": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "現在の背景設定を読む": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "USBを接続し直して再取得": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "本体は純正背景を選択中です。": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "本体はカスタム背景を選択中です。": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "未対応の背景番号です。": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "最初に現在の背景設定を読み取ってください。": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "本体への反映にはUSB有線接続が必要です。": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "前回の転送が途中の可能性があります。USBを抜き差ししてから再取得してください。": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "背景画像を選ぶ": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "変更後の背景プレビューです。保存するまで本体は変わりません。": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "画面いっぱいに切り抜く": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "拡大率": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "左右位置": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "上下位置": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "余白・透過部分の色": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "調整をリセット": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "背景をPNGで保存": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "画像を選ぶと、切り抜き位置と拡大率を調整できます。": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "純正背景へ戻す": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "本体へ背景を転送（全プロファイル共通）": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "背景画像を選んで調整し、USB接続した本体へ反映します。": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "背景を変更": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "キー入力を記録して作る": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "キー入力からマクロを作成": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "マクロ記録欄": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "記録開始を押して、この欄でキーを入力してください。": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "未記録": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "記録した手順を編集": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "記録開始": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "記録停止": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "この記録を使う": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "記録を停止しました。手順を確認・編集してください。": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "記録中：Escまたは記録停止で終了": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "未対応のキーのため停止しました。必要な手順は手動で追加してください。": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "記録の上限に達しました。手順を確認してください。": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "画像を保ったまま、常駐アプリからキーやアプリ操作を実行します。": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "背景設定を読み取りました。": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "純正背景へ切り替えました。": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "背景を転送しています。USBを接続したままお待ちください。": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "背景画像は10MB以下を選んでください。": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "背景画像の画素数が大きすぎます。": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "背景画像を選んでください。": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "純正背景": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "このアプリから転送した背景": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "この記録欄を選んでいる間だけ記録します。別のアプリへ移動すると停止します。Escは停止用です。Windowsやブラウザーの予約キー、IME入力は記録できない場合があります。": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "KEYDOWN Aで押す、KEYUP Aで離します。WAIT 100で0.1秒待ちます。最大32行・30秒。取り込んだ後に動作を保存してください。": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "転送中はUSBを抜かないでください。完了まで1〜3分ほど掛かる場合があります。元の画像データは本体から読み戻せないため、必要な元画像は保管してください。": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "PNG・JPEG・WebP・BMP · 10MBまで": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "KB7: 480 × 800px · PNG・JPEG・WebP・BMP · 10MBまで": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "MC7: 284 × 76px · PNG・JPEG・WebP・BMP · 10MBまで": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "PNGと編集データ（JSON）を保存できます。加工した画像は、この画面で背景画像として選んで本体へ転送できます。画像はこのPC内だけで処理します。": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "PNG・BMPと補正設定（JSON）を保存できます。加工した画像は、この画面で背景画像として選んで本体へ転送できます。画像はこのPC内だけで処理します。": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "背景を転送し、選択番号と表示枠の保持を確認しました。本体の表示をご確認ください。": [
+    "Web/app.js",
+    "Web/macro-recorder.js",
+    "DisplayBackground.cs"
+  ],
+  "MC7の画像タッチ操作は実機動作を確認中です。": [
+    "Web/app.js"
+  ],
+  "背景画像の転送後の表示は、まだ実機確認できていません。": [
+    "Web/app.js"
+  ],
+  "検証中": [
+    "Web/app.js"
+  ],
+  "背景転送の接続が切れました。アプリを開き直し、現在の背景設定を再取得してください。自動再送は行いません。": [
+    "Web/app.js"
+  ],
+  "保存済み背景を表示し直す": [
+    "Web/app.js"
+  ],
+  "画像を再送せず、背景の表示更新を行いました。本体をご確認ください。": [
+    "Web/app.js"
+  ],
+  "KB7の天気表示": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "天気表示の設定を開く": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "天気設定を読む": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "地域名を検索": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "地域を検索": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "地域": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "例：東京 / Tokyo": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "地域を選んでください。": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "天気の地域": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "表示先": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "天気のプロファイル": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "天気のページ": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "天気の表示枠": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "1時間ごとに自動更新": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "天気アイコンのプレビュー": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "天気を更新中です。": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "取得日時": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "本体への最終転送": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "天気設定を保存": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "天気を今すぐ更新": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "天気の自動更新をオフ": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "CPU・GPUなどの使用率・温度と、KB7の天気表示を設定します。": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "天気・整数の気温・今日の降水確率を1枠に表示します。新しく設定するときは空き枠を選んでください。変更後は「天気設定を保存」を押してください。タッチ操作は割り当てません。": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "検索はボタンを押したときだけ通信します。検索で見つからない場合は、近くの主要都市やローマ字で試してください。": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "初期状態はオフです。情報はPCに保存し、同じ表示なら転送しません。自動更新はアプリの常駐中だけ動きます。オンで保存すると約1分後から開始します。": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "画像の更新時には本体へ保存します。保存領域の耐久性は未確認です。設定した地域の座標をOpen-Meteoへ送ります。現在地の自動取得は行いません。": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "気温は予報モデルによる推定値、降水確率は地域の今日の最大値です。無料APIは非商用利用向けです。": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "天気設定を保存しました。": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "天気の自動更新を停止しました。": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "天気は前回と同じです。本体への転送を省略しました。": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "天気アイコンを更新しました。本体の表示をご確認ください。": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "天気を取得できませんでした。前回の表示を維持し、連続再試行はしません。": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "ほかの処理中のため転送を見送りました。手動更新または次の更新をお待ちください。": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "表示枠またはキー設定が変わったため、自動更新を停止しました。表示先を確認して設定を保存し直してください。": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "天気の新規設定には空き枠を選んでください。既存の画像・機能は上書きしません。": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "この枠にはタッチ操作が登録されています。別の空き枠を選んでください。": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "地域と表示先を保存してください。": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "地域が見つかりませんでした。近くの都市名で検索してください。": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "天気の更新中です。完了してから操作してください。": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "天気設定を読み込めません。設定し直してください。": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "天気設定を保存できないため、自動更新を停止しました。": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "天気": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "空き枠を確認": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "使用中": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "自動更新": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "天気をプレビュー（転送なし）": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "しばらく待ってから天気を取得してください。": [
+    "Web/app.js",
+    "WeatherDisplay.cs"
+  ],
+  "郵便番号で検索（日本）": [
+    "Web/app.js"
+  ],
+  "天気の郵便番号": [
+    "Web/app.js"
+  ],
+  "郵便番号で地域を検索": [
+    "Web/app.js"
+  ],
+  "天気アイコンの背景色": [
+    "Web/app.js"
+  ],
+  "天気アイコンの背景不透明度": [
+    "Web/app.js"
+  ],
+  "郵便番号は検索ボタンを押したときだけHeartRailsへ送信します。町域の代表座標を使用します。天気予報の解像度が町域単位になることを保証するものではありません。": [
+    "Web/app.js"
+  ],
+  "0%は背景透明、100%は指定色で塗りつぶします。天気マークと文字の濃さは変えません。スライダー操作だけでは通信・転送しません。": [
+    "Web/app.js"
+  ],
+  "出典：「位置参照情報ダウンロードサービス」（国土交通省）を加工して作成": [
+    "Web/app.js"
+  ],
+  "表示する天気情報": [
+    "Web/app.js"
+  ],
+  "天気の表示形式": [
+    "Web/app.js"
+  ],
+  "現在の天気・湿度・UV・風速": [
+    "Web/app.js"
+  ],
+  "湿度を大きく表示": [
+    "Web/app.js"
+  ],
+  "UV指数を大きく表示": [
+    "Web/app.js"
+  ],
+  "風速を大きく表示": [
+    "Web/app.js"
+  ],
+  "3時間おきの天気（4区間）": [
+    "Web/app.js"
+  ],
+  "6時間おきの天気（4区間）": [
+    "Web/app.js"
+  ],
+  "風速の単位": [
+    "Web/app.js"
+  ],
+  "kn（ノット）": [
+    "Web/app.js"
+  ],
+  "カレンダー表示": [
+    "Web/app.js"
+  ],
+  "表示するカレンダー": [
+    "Web/app.js"
+  ],
+  "接続済みのすべて": [
+    "Web/app.js"
+  ],
+  "カレンダーの表示先": [
+    "Web/app.js"
+  ],
+  "本体に表示する内容": [
+    "Web/app.js"
+  ],
+  "予定名も本体に表示": [
+    "Web/app.js"
+  ],
+  "カレンダーの背景色": [
+    "Web/app.js"
+  ],
+  "カレンダーの背景不透明度": [
+    "Web/app.js"
+  ],
+  "カレンダーを接続する": [
+    "Web/app.js"
+  ],
+  "接続設定を保存": [
+    "Web/app.js"
+  ],
+  "ブラウザーで認証": [
+    "Web/app.js"
+  ],
+  "接続を確認（読取のみ）": [
+    "Web/app.js"
+  ],
+  "このPCの接続情報を削除": [
+    "Web/app.js"
+  ],
+  "アプリ用パスワード": [
+    "Web/app.js"
+  ],
+  "Appleのアプリ用パスワードを作成する": [
+    "Web/app.js"
+  ],
+  "カレンダー設定を保存": [
+    "Web/app.js"
+  ],
+  "設定を保存してカレンダーを更新": [
+    "Web/app.js"
+  ],
+  "カレンダーの自動更新をオフ": [
+    "Web/app.js"
+  ],
+  "UV・湿度・風速と時間帯別予報は同じ天気情報を再利用します。予報は選択地域の時刻で、次の3時間／6時間の区切りから4区間を表示します。表示形式は選んだ天気枠の内容を切り替えます。": [
+    "Web/app.js"
+  ],
+  "今日の予定件数と、次の予定の開始時刻を別の1枠に表示します。Google・Outlook・iCloudを選択でき、予定の作成・変更は行いません。": [
+    "Web/app.js"
+  ],
+  "新規設定は天気と重ならない空き枠を選んでください。": [
+    "Web/app.js"
+  ],
+  "時刻はPCのタイムゾーンで表示します。取得情報は約1時間再利用し、表示が同じなら転送しません。予定変更は次回取得まで反映されません。背景調整のプレビューは設定保存後に更新します。": [
+    "Web/app.js"
+  ],
+  "Google・OutlookのAPI接続には、ご自身のデスクトップアプリ登録が必要です。iCloudはAppleのアプリ用パスワードを使います。接続設定を保存してから認証または接続確認を行ってください。": [
+    "Web/app.js"
+  ],
+  "Google CloudでCalendar APIを有効にし、OAuthクライアントを「デスクトップアプリ」で登録してください。": [
+    "Web/app.js"
+  ],
+  "Microsoft Entraでアプリを登録し、モバイルとデスクトップのリダイレクトURIに http://localhost を追加してください。委任権限はCalendars.ReadBasicです。": [
+    "Web/app.js"
+  ],
+  "Calendar ID（空欄で既定）": [
+    "Web/app.js"
+  ],
+  "カレンダー名（空欄ですべて）": [
+    "Web/app.js"
+  ],
+  "取得した予定を確認": [
+    "Web/app.js"
+  ],
+  "カレンダーの認証を中止": [
+    "Web/app.js"
+  ],
+  "カレンダーを更新中です。": [
+    "Web/app.js"
+  ],
+  "カレンダー設定を読む": [
+    "Web/app.js"
+  ],
+  "湿度": [
+    "Web/app.js"
+  ],
+  "風速": [
+    "Web/app.js"
+  ],
+  "晴れ": [
+    "Web/app.js"
+  ],
+  "曇り": [
+    "Web/app.js"
+  ],
+  "雨": [
+    "Web/app.js"
+  ],
+  "雪": [
+    "Web/app.js"
+  ],
+  "霧": [
+    "Web/app.js"
+  ],
+  "雷雨": [
+    "Web/app.js"
+  ],
+  "不明": [
+    "Web/app.js"
+  ],
+  "地域の日時": [
+    "Web/app.js"
+  ],
+  "天候": [
+    "Web/app.js"
+  ],
+  "気温": [
+    "Web/app.js"
+  ],
+  "降水確率": [
+    "Web/app.js"
+  ],
+  "時間帯別の予報": [
+    "Web/app.js"
+  ],
+  "終日": [
+    "Web/app.js"
+  ],
+  "予定あり": [
+    "Web/app.js"
+  ],
+  "接続済み": [
+    "Web/app.js"
+  ],
+  "ユーザーモジュール": [
+    "Web/app.js"
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "DisplayDesk.Foundation": {
+    "Depends": [],
+    "Sources": [
+      "Foundation.cs",
+      "HidInventory.cs",
+      "LocalSettings.cs",
+      "WindowsAudio.cs",
+      "LanguageFiles.cs",
+      "ThemeFiles.cs"
+    ],
+    "Resources": [
+      {
+        "Path": "Languages/ja.json",
+        "Name": "Languages.ja.json"
+      },
+      {
+        "Path": "Languages/en.json",
+        "Name": "Languages.en.json"
+      },
+      {
+        "Path": "Languages/ko.json",
+        "Name": "Languages.ko.json"
+      },
+      {
+        "Path": "Languages/zh-Hans.json",
+        "Name": "Languages.zh-Hans.json"
+      },
+      {
+        "Path": "Languages/zh-Hant.json",
+        "Name": "Languages.zh-Hant.json"
+      },
+      {
+        "Path": "Languages/de.json",
+        "Name": "Languages.de.json"
+      },
+      {
+        "Path": "Languages/fr.json",
+        "Name": "Languages.fr.json"
+      },
+      {
+        "Path": "Languages/it.json",
+        "Name": "Languages.it.json"
+      },
+      {
+        "Path": "Languages/es.json",
+        "Name": "Languages.es.json"
+      }
+    ]
+  },
+  "DisplayDesk.Connections": {
+    "Depends": [
+      "DisplayDesk.Foundation"
+    ],
+    "Sources": [
+      "ApiIntegrations.cs",
+      "DiscordOAuth.cs",
+      "CalendarConnections.cs",
+      "ICloudCalendar.cs",
+      "CalendarResponses.cs"
+    ],
+    "Resources": []
+  },
+  "DisplayDesk.Sensors": {
+    "Depends": [
+      "DisplayDesk.Foundation"
+    ],
+    "Sources": [
+      "CpuTemperature.cs",
+      "CpuTemperatureHost.cs",
+      "CpuTemperatureBridge.cs",
+      "HostMetrics.cs"
+    ],
+    "Resources": [
+      {
+        "Path": "Resources/AMDFamily17.bin",
+        "Name": "Hardware.AMDFamily17.bin"
+      }
+    ]
+  },
+  "DisplayDesk.WebAssets": {
+    "Depends": [],
+    "Sources": [
+      "WebAssetsMarker.cs"
+    ],
+    "Resources": [
+      {
+        "Path": "Web/index.html",
+        "Name": "Web.index.html"
+      },
+      {
+        "Path": "Web/app.js",
+        "Name": "Web.app.js"
+      },
+      {
+        "Path": "Web/key-editor.js",
+        "Name": "Web.key-editor.js"
+      },
+      {
+        "Path": "Web/image-background.js",
+        "Name": "Web.image-background.js"
+      },
+      {
+        "Path": "Web/template-icons.js",
+        "Name": "Web.template-icons.js"
+      },
+      {
+        "Path": "Web/reaction-check.html",
+        "Name": "Web.reaction-check.html"
+      },
+      {
+        "Path": "Web/reaction-check.js",
+        "Name": "Web.reaction-check.js"
+      },
+      {
+        "Path": "Web/input-check.html",
+        "Name": "Web.input-check.html"
+      },
+      {
+        "Path": "Web/input-check.js",
+        "Name": "Web.input-check.js"
+      },
+      {
+        "Path": "Web/app.css",
+        "Name": "Web.app.css"
+      },
+      {
+        "Path": "Web/kb7-background.html",
+        "Name": "Web.kb7-background.html"
+      },
+      {
+        "Path": "Web/mouse-display-studio.html",
+        "Name": "Web.mouse-display-studio.html"
+      },
+      {
+        "Path": "Web/i18n.js",
+        "Name": "Web.i18n.js"
+      },
+      {
+        "Path": "Web/i18n.css",
+        "Name": "Web.i18n.css"
+      },
+      {
+        "Path": "Web/display-preview.js",
+        "Name": "Web.display-preview.js"
+      },
+      {
+        "Path": "Web/background-editor.js",
+        "Name": "Web.background-editor.js"
+      },
+      {
+        "Path": "Web/macro-recorder.js",
+        "Name": "Web.macro-recorder.js"
+      },
+      {
+        "Path": "Web/theme.js",
+        "Name": "Web.theme.js"
+      },
+      {
+        "Path": "Web/theme.css",
+        "Name": "Web.theme.css"
+      },
+      {
+        "Path": "Web/module-engine.js",
+        "Name": "Web.module-engine.js"
+      },
+      {
+        "Path": "Web/module-worker.js",
+        "Name": "Web.module-worker.js"
+      },
+      {
+        "Path": "Web/module-studio.js",
+        "Name": "Web.module-studio.js"
+      },
+      {
+        "Path": "Web/module-studio.css",
+        "Name": "Web.module-studio.css"
+      },
+      {
+        "Path": "Web/module-auto.html",
+        "Name": "Web.module-auto.html"
+      },
+      {
+        "Path": "Web/module-auto.js",
+        "Name": "Web.module-auto.js"
+      }
+    ]
+  },
+  "DisplayDesk.Devices": {
+    "Depends": [
+      "DisplayDesk.Foundation",
+      "DisplayDesk.Connections",
+      "DisplayDesk.Sensors"
+    ],
+    "Sources": [
+      "AdvancedKeyboard.cs",
+      "AdvancedKeyboardVerification.cs",
+      "AiStudio.cs",
+      "AnalogControl.cs",
+      "DeviceMapManifest.cs",
+      "DeviceMaps.cs",
+      "DeviceTelemetry.cs",
+      "DisplayControl.cs",
+      "DisplayLabels.cs",
+      "DisplayPreviewManifest.cs",
+      "DisplayTilePreviews.cs",
+      "DisplayTransaction.cs",
+      "EmoteText.cs",
+      "HeadsetControl.cs",
+      "IconActions.cs",
+      "IntegrationTemplates.cs",
+      "KB7HostPresence.cs",
+      "KeyboardControl.cs",
+      "KeyboardIconRead.cs",
+      "KeyboardLeds.cs",
+      "KeyboardMixer.cs",
+      "KeyboardStream.cs",
+      "KeypadLive.cs",
+      "MeetingReactions.cs",
+      "MouseControl.cs",
+      "MouseExtended.cs",
+      "StandardKeyImages.cs",
+      "WindowsMixer.cs",
+      "PhysicalKeyData.cs",
+      "PhysicalKeys.cs",
+      "LightingReload.cs",
+      "GameTemplates.cs",
+      "DisplayBackgroundPreview.cs",
+      "DisplayBackground.cs",
+      "BackgroundRefresh.cs",
+      "WeatherDisplay.cs",
+      "WeatherTests.cs",
+      "WeatherMore.cs",
+      "CalendarDisplay.cs",
+      "ManagedDisplayUpdates.cs",
+      "CalendarDisplayTests.cs",
+      "InPlaceIconUpdate.cs",
+      "WeatherTiles.cs",
+      "WeatherTwoSlotTests.cs",
+      "WeatherCustomLayout.cs",
+      "CalendarTiles.cs",
+      "DashboardLayoutTests.cs",
+      "NativeStandardRestore.cs",
+      "AdobeShortcuts.cs",
+      "OfficeShortcuts.cs",
+      "DisplaySlotEditing.cs",
+      "ManagedSlotRemoval.cs",
+      "DisplayPlacementRetirement.cs",
+      "PlacementRetirementTests.cs",
+      "IconReplacementTests.cs",
+      "WorldWeatherLocations.cs",
+      "InfoFeed.cs",
+      "InfoFeedRemoval.cs",
+      "InfoFeeds.cs",
+      "InfoData.cs",
+      "InfoTiles.cs",
+      "InfoFeedTests.cs",
+      "UserModules.cs",
+      "UserModuleDisplays.cs",
+      "UserModuleDisplayTests.cs",
+      "DisplayUpdateIdle.cs",
+      "ManagedSlotRemovalTests.cs",
+      "MixerLabels.cs",
+      "MixerLabelsTests.cs",
+      "MixerDeviceNames.cs",
+      "TelemetryDelta.cs",
+      "TelemetryWorker.cs",
+      "TelemetryUpdateTests.cs"
+    ],
+    "Resources": [
+      {
+        "Path": "Templates/games.json",
+        "Name": "Templates.games.json"
+      },
+      {
+        "Path": "Templates/adobe-shortcuts.json",
+        "Name": "Templates.adobe-shortcuts.json"
+      },
+      {
+        "Path": "Templates/office-shortcuts.json",
+        "Name": "Templates.office-shortcuts.json"
+      }
+    ]
+  },
+  "DisplayDesk.Desktop": {
+    "Depends": [
+      "DisplayDesk.Foundation",
+      "DisplayDesk.Connections",
+      "DisplayDesk.Sensors",
+      "DisplayDesk.WebAssets",
+      "DisplayDesk.Devices"
+    ],
+    "Sources": [
+      "ApplicationRuntime.cs",
+      "LegacyMainForm.cs",
+      "LegacySettingsPanel.cs",
+      "LegacyAudioPanel.cs",
+      "BrowserServer.cs",
+      "TrayResident.cs",
+      "DesktopWindow.cs",
+      "ProtocolTests.cs",
+      "BrowserUploadTests.cs",
+      "ModuleWorkerHost.cs",
+      "ModuleWorkerHostTests.cs"
+    ],
+    "Resources": []
+  }
+}

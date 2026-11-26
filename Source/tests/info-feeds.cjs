@@ -1,0 +1,26 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'..'),fixture=fs.readFileSync(path.join(__dirname,'localized-panels.cjs'),'utf8').split('let code=')[0],ctx={require,__dirname,console,URLSearchParams};vm.createContext(ctx);vm.runInContext(fixture+';globalThis.fixtureScope=scope;globalThis.fixtureListeners=listeners;',ctx);const scope=ctx.fixtureScope,calls=[];
+const config={Source:'fx',Query:'USD/JPY',IntervalMinutes:60,Profile:0,Page:0,Slot:0,Slots:[0,1],Layout:'list',BackgroundColor:'#00007d',BackgroundOpacity:80,Auto:false};
+const status={Feeds:{fx:{Config:config,Items:[]},stocks:{Config:{...config,Source:'stocks',Query:'^N225'}},news:{Config:{...config,Source:'news',Query:'bbc-world'}}},StockSymbols:{'^N225':'Nikkei 225'}};
+scope.fetch=async(route,request)=>{const q=JSON.parse(request.body);calls.push({route,q});assert.equal(route,'/api/info-feeds');const data=q.Action==='preview'?{Snapshot:{Items:[{Label:'<script>test</script>',Value:'123',Detail:'<img onerror=1>',Provider:'Fixture',Time:'2026-11-26'}],Notice:'Fixture'},PreviewTiles:['data:image/png;base64,AA==']}:status;return {ok:true,status:200,json:async()=>({ok:true,data})};};
+let code=fs.readFileSync(path.join(root,'Web/app.js'),'utf8');code=code.replace('  boot();',`globalThis.__infoTest={state,ext,infoPanel,extensionAction,managedSlotOwner,displayTools,getDraft:()=>infoDraft};render=()=>{};`);vm.runInNewContext(code,scope);const t=scope.__infoTest;
+(async()=>{t.state.tab='screen';t.ext.display.KB7={Profile:0,EndpointId:'fixture',Pages:Array.from({length:3},()=>Array(12).fill(0))};t.ext.infoFeeds=status;
+assert(t.displayTools().some(([id])=>id==='info'));assert(t.infoPanel().includes('data-info-opacity'));assert.equal(calls.length,0);
+assert.equal(t.getDraft().Slots.length,0,'Unconfigured feed must not select slot 1');
+assert.match(t.infoPanel(),/data-action="info-save"[^>]*disabled/,'Saving requires a selected slot');
+const change=ctx.fixtureListeners.change.find(fn=>fn.toString().includes('data-info-slot'));
+function toggle(slot,checked){change({target:{dataset:{infoSlot:String(slot)},checked,attributes:[{name:'data-info-slot'}],hasAttribute:name=>name==='data-info-slot'}});}
+toggle(4,true);toggle(9,true);assert.equal(JSON.stringify(t.getDraft().Slots),'[4,9]');
+toggle(4,false);toggle(9,false);assert.equal(t.getDraft().Slots.length,0,'Last selected slot can be deselected');
+await t.extensionAction('info-preview',{});assert.equal(calls.length,1);assert.equal(calls[0].q.Action,'preview');assert.equal(calls[0].q.Auto,false);const html=t.infoPanel();assert(!html.includes('<script>test</script>'));assert(html.includes('&lt;script&gt;test&lt;/script&gt;'));assert(html.includes('&lt;img onerror=1&gt;'));
+assert.equal(t.getDraft().Slots.length,0,'Preview must not reselect slot 1');assert(!html.includes('NaN'));
+await t.extensionAction('info-kind',{dataset:{kind:'stocks'}});assert(t.infoPanel().includes('^N225'));assert.equal(calls.length,1);await t.extensionAction('info-save',{});assert.equal(calls.at(-1).q.Action,'save');assert(!calls.some(c=>c.q.Action==='update'));
+await t.extensionAction('info-kind',{dataset:{kind:'news'}});assert(t.infoPanel().includes('bbc-world'));assert(t.infoPanel().includes('2枠で1件'));
+status.Feeds.fx.Config={...config,EndpointId:'fixture',Slots:[5],OwnedSlots:[5]};assert.equal(t.managedSlotOwner(5),'為替レート');
+await t.extensionAction('info-kind',{dataset:{kind:'fx'}});t.infoPanel();assert.equal(JSON.stringify(t.getDraft().Slots),'[5]','Saved selection must be restored');
+t.ext.display.KB7.Pages[0][5]=190;t.ext.display.KB7.Pages[0][6]=191;status.Feeds.fx.Config.OwnedSlots=[];
+let picker=t.infoPanel();assert.match(picker,/data-info-slot="5" checked\s*>/,'Checked occupied slot can be unchecked');assert.match(picker,/data-info-slot="6"\s+disabled/,'Other occupied slots remain protected');
+toggle(5,false);assert.equal(t.getDraft().Slots.length,0);assert.match(t.infoPanel(),/data-info-slot="5"\s+disabled/,'Unselected occupied slot remains protected');toggle(8,true);assert.equal(JSON.stringify(t.getDraft().Slots),'[8]');
+t.state.device='MC7';assert(!t.displayTools().some(([id])=>id==='info'));
+console.log(JSON.stringify({Passed:true,PreviewNoDeviceWrite:true,EscapedProviderText:true,IndependentKinds:true,ExplicitUpdateRequired:true,ManagedSlotsProtected:true,UnsupportedDevicesHidden:true,NoDefaultSlot:true,LastSlotDeselectable:true,OccupiedSelectionDeselectable:true,PreviewDoesNotSelectSlot:true,SavedSelectionPreserved:true,HardwareWrites:0,ExternalRequests:0}));})().catch(e=>{console.error(e);process.exitCode=1;});

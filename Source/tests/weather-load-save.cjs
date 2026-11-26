@@ -1,0 +1,10 @@
+'use strict';const assert=require('node:assert/strict'),{scope,api:t,listeners}=require('./localized-panels.cjs');t.state.device='KB7';t.resetWeatherDraft();delete t.ext.weather;
+assert(t.weatherPanel().includes('天気設定を読む'));assert.equal(t.weatherDraft(),null,'Loading must not create a stale zero-opacity draft');
+const location={Name:'Tokyo',Latitude:35.68,Longitude:139.69};t.ext.weather={Config:{Location:location,Auto:false,Profile:0,Page:1,Slot:0,EndpointId:'fake',BackgroundOpacity:62,BackgroundColor:'#000000'},Presets:[],Preview:'data:image/png;base64,AA==',Foreground:'data:image/png;base64,AQ=='};let html=t.weatherPanel();assert.equal(t.weatherDraft().BackgroundOpacity,62);assert.equal(t.weatherDraft().Page,1);assert(html.includes('data-weather-opacity-number'));
+const original=scope.document.querySelector,fields={'[data-weather-opacity]':{value:'73'},'[data-weather-color]':{value:'#123456'},'[data-weather-auto]':{checked:false}};scope.document.querySelector=name=>fields[name]||original(name);
+// No input event: saving must capture the live controls before run() replaces them.
+t.setRender(()=>{fields['[data-weather-opacity]']={value:'0'};});let saved;
+scope.fetch=async(route,request)=>{saved=JSON.parse(request.body);return {ok:true,status:200,json:async()=>({ok:true,data:{Config:{...saved,EndpointId:'fake'},Presets:[]}})};};
+(async()=>{await t.extensionAction('weather-save',{dataset:{}});assert.equal(saved.BackgroundOpacity,73);assert.equal(saved.BackgroundColor,'#123456');assert.equal(saved.Page,1);t.weatherPanel();assert.equal(t.weatherDraft().BackgroundOpacity,73,'Confirmed saved opacity must rehydrate');
+for(const fn of listeners.change||[])fn({target:{dataset:{},value:'81',hasAttribute:name=>name==='data-weather-opacity-number'}});assert.equal(t.weatherDraft().BackgroundOpacity,81,'change-only control must update draft');
+console.log(JSON.stringify({Passed:true,LoadDoesNotCreateZeroDraft:true,SavedOpacityHydrated:true,SaveCapturesLiveValuesBeforeRender:true,ReturnedOpacityRetained:true,NumericAndChangeOnlyInput:true,HardwareWrites:0,ExternalRequests:0}));})().catch(error=>{console.error(error);process.exitCode=1;});

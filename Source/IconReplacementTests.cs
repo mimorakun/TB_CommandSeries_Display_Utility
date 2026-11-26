@@ -1,0 +1,14 @@
+using System;using System.IO;using System.Linq;
+namespace DeviceDesk {
+ internal static class IconReplacementTests {
+  internal static void Tests(string directory){foreach(string device in new[]{"KB7","MC7"}){
+   int size=device=="KB7"?584:162,page=1,slot=2,offset=device=="KB7"?6+(page*12+slot)*16:page*54+9+(3-slot)*11;var profiles=Enumerable.Range(0,5).Select(_=>new byte[size]).ToArray();profiles[0][offset+2]=1;profiles[0][offset+3]=11;profiles[0][offset+4]=3;
+   var state=new DisplayResult{Device=device,Profile=0,ActiveProfile=1,Raw="fixture-layout",KeysRaw=Convert.ToBase64String(profiles[0]),Pages=Enumerable.Range(0,3).Select(_=>new int[device=="KB7"?12:4]).ToArray()};state.Pages[page][slot]=DisplayTransaction.CustomWidget(device);var q=new DisplayRequest{Device=device,Action="icon",Profile=0,Page=page,Slot=slot,ReuseExistingImage=true,Baseline=state.Raw,KeyBaseline=state.KeysRaw};if(InPlaceIconUpdate.Validate(q,state,profiles)!=2||!InPlaceIconUpdate.Exclusive(q,state,profiles))throw new IOException("Dedicated image store was not reused");
+   // Fill all other stores: overwrite validation must still need no free slot.
+   int limit=device=="KB7"?15:20;int[] indices=Enumerable.Range(1,limit).Where(i=>i!=3).ToArray();for(int i=0;i<indices.Length;i++){int p=device=="KB7"?0:i/12,cell=device=="KB7"?i:i%12,at=device=="KB7"?6+cell*16:cell/4*54+9+(3-cell%4)*11;profiles[2+p][at+4]=(byte)indices[i];}if(InPlaceIconUpdate.Validate(q,state,profiles)!=2)throw new IOException("Full storage blocked dedicated image overwrite");
+   profiles[1][device=="KB7"?10:13]=3;if(InPlaceIconUpdate.Exclusive(q,state,profiles))throw new IOException("Shared image treated as exclusive");bool rejected=false;try{InPlaceIconUpdate.Validate(q,state,profiles);}catch(IOException){rejected=true;}if(!rejected)throw new IOException("Shared image overwritten");profiles[1][device=="KB7"?10:13]=0;
+   var pixels=new byte[(device=="KB7"?142*148:62*64)*4];for(int i=0;i<pixels.Length;i++)pixels[i]=(byte)(i*13);var before=DisplayTransaction.EncodeImage(device,pixels);var after=DisplayTransaction.EncodeImage(device,InPlaceIconUpdate.Pixels(device,DisplayTilePreviews.Png(device,pixels)));if(!before.SequenceEqual(after))throw new IOException("Recovery changed pixels or orientation");
+   var renamed=(byte[])profiles[0].Clone();renamed[offset+5]=65;if(!InPlaceIconUpdate.SameImage(Convert.ToBase64String(IconActionCodec.Record(state,page,slot)),Convert.ToBase64String(IconActionCodec.Record(new DisplayResult{Device=device,KeysRaw=Convert.ToBase64String(renamed)},page,slot))))throw new IOException("Renamed image cannot reuse cached pixels");
+  }JsonFiles.Write(Path.Combine(directory,"icon-replacement-tests.json"),new{Passed=true,Devices=2,FullStorageExclusiveReuse=true,SharedStoreProtected=true,InactiveProfileSupported=true,RenameCacheSupported=true,PixelAndRotationRecovery=true,HardwareWrites=0});}
+ }
+}

@@ -1,0 +1,32 @@
+'use strict';
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
+const web=path.resolve(process.argv[2]||path.join(__dirname,'../Web'));
+const calls=[],listeners={};
+const app={innerHTML:'',querySelector(){return null;},querySelectorAll(){return [];}};
+const scope={console,URLSearchParams,location:{hash:''},sessionStorage:{getItem(){return 'mock-session';}},document:{hidden:false,querySelector(s){return s==='#app'?app:null;},querySelectorAll(){return [];},addEventListener(name,fn){(listeners[name]??=[]).push(fn);}},window:{addEventListener(){}},setInterval(){},setTimeout(){},clearTimeout(){},DeviceDeskKeys:require(path.join(web,'key-editor.js')),DeviceDeskTemplateIcons:require(path.join(web,'template-icons.js')),DeviceDeskImageBackground:require(path.join(web,'image-background.js')),fetch:async(route,request)=>{const q=JSON.parse(request.body);calls.push({route,q});assert(['read','read-keys','status',undefined].includes(q.Action),'Navigation attempted a write: '+route);let data;
+if(route==='/api/inventory')data={Endpoints:['KB7','KP7','MC7','Stealth Pro II'].map(Device=>({Device,ProductId:Device==='MC7'?'502E':'5038'}))};
+else if(route==='/api/schema')data=[{key:'750',label:'ANC',min:0,max:1,choices:['off','on']}];
+else if(route==='/api/integration-templates')data=[];
+else if(route==='/api/display')data={Success:true,Device:q.Device,Connection:'usb',Profile:q.Profile,ActiveProfile:0,Pages:Array.from({length:3},()=>Array(q.Device==='KB7'?12:4).fill(254)),Raw:'display',KeysRaw:'keys'};
+else if(route==='/api/icon-actions')data={Active:false,Bindings:[]};
+else if(route==='/api/telemetry')data={Active:false};
+else if(route==='/api/keyboard')data={Success:true,Device:q.Device,Raw:'keyboard',Brightness:50,Speed:3,Colors:Array(101).fill(0xffffff)};
+else if(route==='/api/keypad-live')data={Active:false};
+else if(route==='/api/advanced-keyboard')data={Success:true,Device:q.Device,Profile:q.Profile,RapidRaw:'rapid',ModesRaw:'modes',SocdRaw:'socd',SocdEnabled:false,Rapid:{EndAtActuation:true,ActuationTenths:12,DownTenths:4,UpstrokeEnabled:true,UpTenths:4},Keys:[{KeyId:47,Label:'W',Mode:0},{KeyId:69,Label:'S',Mode:0}]};
+else if(route==='/api/analog')data={Success:true,Raw:'analog',TenthsMm:12};
+else if(route==='/api/map')data={Svg:'<svg/>',Regions:1};
+else if(route==='/api/mouse')data={Success:true,Connection:'wireless',Dpi:[800,1600,3200,6400,12800],Enabled:[true,true,true,true,true],StageColors:Array(5).fill(0xffffff),Extra:{},ExtraRaw:{},SensorRaw:'sensor',LightingRaw:'lighting'};
+else if(route==='/api/headset')data={Success:true,State:{'750':1,'760':50,'620':20}};
+else if(route==='/api/audio')data=[{id:'speaker',flow:0,volume:50,muted:false}];
+else if(route==='/api/metrics')data={Running:false};
+else if(route==='/api/mixer')data={Active:false,Audio:{Master:{Name:'Master',Volume:50},Apps:[]}};
+else throw Error('Unexpected route '+route);
+return {status:200,ok:true,json:async()=>({ok:true,data})};}};
+
+const code=fs.readFileSync(path.join(web,'app.js'),'utf8').replace('  boot();','  globalThis.testApi={screenTile,widgetName,state,ext};');
+vm.runInNewContext(code,scope);const t=scope.testApi;t.state.device='MC7';t.ext.page=0;
+const image='data:image/svg+xml;base64,'+Buffer.from('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><path d="M8 8h48v48H8z"/></svg>').toString('base64');
+const display={Profile:0,Pages:[[21,102,254,254]],TilePreviews:[[{ImageKey:'MC7:21'},{ImageKey:'MC7:102'},{},{}]],PreviewImages:{'MC7:21':image,'MC7:102':image}};
+for(const [slot,widget,label] of [[0,21,'Game Bar'],[1,102,'ポーリングレート']]){const html=t.screenTile(display,widget,slot);assert(html.includes('<img '));assert(html.includes('alt="'+label+'"'));assert(!html.includes('画像なし'));assert.equal(t.widgetName(widget),label);}
+assert(t.screenTile(display,254,2).includes('空き枠'));assert.equal(calls.length,0);
+console.log(JSON.stringify({Passed:true,GameBarPreview:true,PollingRatePreview:true,LabelsPreserved:true,EmptyTilePreserved:true,HardwareWrites:0}));
