@@ -1,6 +1,6 @@
 ﻿using System;using System.IO;using System.Linq;using System.Text;using System.Threading;using System.Collections.Generic;using System.Security.Cryptography;using System.Drawing;using System.Drawing.Drawing2D;using System.Web.Script.Serialization;
 namespace DeviceDesk {
- public sealed class UserModuleDisplayRequest {public string Action{get;set;}public string Id{get;set;}public string CodeHash{get;set;}public int Profile{get;set;}public int Page{get;set;}public int Slot{get;set;}public int IntervalMinutes{get;set;}public bool Auto{get;set;}public bool GrantDisplay{get;set;}}
+ public sealed class UserModuleDisplayRequest {public int AutoDelaySeconds{get;set;}public string Action{get;set;}public string Id{get;set;}public string CodeHash{get;set;}public int Profile{get;set;}public int Page{get;set;}public int Slot{get;set;}public int IntervalMinutes{get;set;}public bool Auto{get;set;}public bool GrantDisplay{get;set;}}
  internal static class UserModuleExecutionBridge {internal static Func<string,object,UserModuleCandidate> Evaluate;internal static UserModuleCandidate Run(string code,object input){var run=Evaluate;if(run==null)throw new IOException("バックグラウンド実行エンジンが準備できていません。");return run(code,input);}}
  internal sealed partial class InfoFeed {
   internal Func<InfoFeedConfig,bool> ModulePermission;
@@ -22,9 +22,10 @@ namespace DeviceDesk {
   internal bool Reserves(WeatherConfig q){return All().Any(f=>f.Value.Reserves(q));}
   internal DisplayResult ClearSlot(DisplayRequest q){var own=All().FirstOrDefault(f=>f.Value.Reserves(new WeatherConfig{EndpointId=q.EndpointId,Profile=q.Profile,Page=q.Page,Slot=q.Slot}));if(own.Value==null)throw new IOException("モジュールの配置が変わりました。");return own.Value.ClearSlot(q);}
   internal void InvalidateChanged(string id){InfoFeed own;lock(sync)if(!feeds.TryGetValue(id??"",out own))return;if(!PermissionValid(id))own.PauseModule("コードまたは権限が変更されたため、自動更新を停止しました。表示先を確認して許可し直してください。");}
-  object Status(){return new{Displays=All().ToDictionary(f=>f.Key,f=>f.Value.Status()),Device="KB7",Intervals=new[]{5,15,30,60,180,360},ImageOnly=true};}
+  object Status(){return new{Displays=All().ToDictionary(f=>f.Key,f=>f.Value.Status()),Permissions=All().ToDictionary(f=>f.Key,f=>PermissionValid(f.Key)),Device="KB7",Intervals=new[]{5,15,30,60,180,360},ImageOnly=true};}
   internal object Execute(UserModuleDisplayRequest q){if(q==null)throw new InvalidDataException("表示設定を指定してください。");if(q.Action=="status")return Status();if(q.Action=="activity"){var all=All();return new{Busy=all.Any(f=>f.Value.ModuleBusy()),Auto=all.Any(f=>f.Value.ModuleAuto()),Revision=string.Join("|",all.Select(f=>f.Value.ModuleStamp()))};}if(q.Action=="test-engine"){var result=UserModuleExecutionBridge.Run("return {title:'BACKGROUND OK',lines:['表示の更新は行いません。']};",new{now=DateTimeOffset.UtcNow.ToString("o"),data=new{}});return new{Passed=result.title=="BACKGROUND OK",HardwareWrites=0};}var feed=Get(q.Id);
    if(q.Action=="off"){feed.PauseModule("モジュールの自動更新を停止しました。");return Status();}
+   if(q.Action=="auto"){if(q.Auto&&!PermissionValid(q.Id))throw new IOException("保存済みコードと表示先を許可し直してください。");feed.Execute(new InfoFeedRequest{Action="auto",Auto=q.Auto,AutoDelaySeconds=q.AutoDelaySeconds});return Status();}
    if(q.Action=="detach"){feed.DetachModule();return Status();}
    var m=modules.ApprovedModule(q.Id);
    if(q.Action=="save"){

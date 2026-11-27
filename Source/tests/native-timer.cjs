@@ -1,0 +1,15 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'..'),fixture=fs.readFileSync(path.join(__dirname,'localized-panels.cjs'),'utf8').split('let code=')[0],ctx={require,__dirname,console,URLSearchParams};vm.createContext(ctx);vm.runInContext(fixture+';globalThis.fixtureScope=scope;globalThis.fixtureListeners=listeners;',ctx);const scope=ctx.fixtureScope,calls=[];
+const state={Config:{Profile:0,Page:1,Slot:3,Mode:'countdown',Seconds:300},Enabled:false,Running:false,Display:'05:00'};
+scope.fetch=async(route,request)=>{const q=JSON.parse(request.body);calls.push({route,q});return {ok:true,status:200,json:async()=>({ok:true,data:state})};};
+let code=fs.readFileSync(path.join(root,'Web/app.js'),'utf8');code=code.replace('  boot();',`globalThis.__timer={state,ext,nativeTimerPanel,displayTools,extensionAction,nativeTimerForm,revealSelectedDisplayItem};render=()=>{};`);vm.runInNewContext(code,scope);const t=scope.__timer;
+(async()=>{t.state.device='KB7';t.state.tab='screen';t.ext.nativeTimer=state;t.ext.display.KB7={Profile:0,EndpointId:'fixture',Pages:Array.from({length:3},()=>Array(12).fill(0))};t.ext.display.KB7.Pages[1][3]=70;t.ext.page=1;t.ext.slot=3;
+assert(t.displayTools().some(([id])=>id==='timer'));let html=t.nativeTimerPanel();assert(html.includes('data-native-mode'));assert(html.includes('value="clock"'));assert(html.includes('data-action="timer-enable"'));assert.equal(calls.length,0);
+await t.revealSelectedDisplayItem();assert.equal(t.ext.workspaceTool,'timer');assert.equal(calls.at(-1).route,'/api/native-timer');
+await t.extensionAction('timer-save',{});assert.equal(calls.at(-1).q.Action,'save');assert.equal(calls.at(-1).q.Page,1);assert.equal(calls.at(-1).q.Slot,3);assert.equal(calls.at(-1).q.Seconds,300);
+await t.extensionAction('timer-enable',{});assert.equal(calls.at(-1).q.Action,'enable');await t.extensionAction('timer-toggle',{});assert.equal(calls.at(-1).q.Action,'toggle');
+assert.equal(calls.filter(v=>v.route==='/api/display').length,0,'Starting timer never saves layout or images');
+t.state.device='MC7';assert(!t.displayTools().some(([id])=>id==='timer'),'Do not offer unverified MC7 timer runtime');
+console.log(JSON.stringify({Passed:true,NativeTimerTool:true,NativeClockMode:true,SelectedTimerFocus:true,SaveAndEnableExplicit:true,NoImageOrLayoutWriteForStart:true,Kb7Only:true}));
+})().catch(e=>{console.error(e);process.exitCode=1;});

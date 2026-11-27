@@ -1,19 +1,19 @@
-﻿using System;
+using System;
 using System.IO;
 using System.Linq;
 
 namespace DeviceDesk {
     internal static class ProtocolTests {
         internal static void Run(string directory) {
-            Directory.CreateDirectory(directory);DisplayUpdateIdle.Tests(directory);
+            Directory.CreateDirectory(directory);DisplayUpdateIdle.Tests(directory);FxConversionTests.Run(directory);NativeTimerTests.Run(directory);NativeClockRingTests.Run(directory);
             using(DisplayUpdateIdle.ForTests(()=>true))RunCore(directory);
         }
         static void RunCore(string directory) {
             Directory.CreateDirectory(directory);
-            string[] requiredRoutes={"/api/schema","/api/headset","/api/mouse","/api/keyboard","/api/keypad-live","/api/analog","/api/map","/api/mixer","/api/audio","/api/settings","/api/backup","/api/capabilities","/api/display","/api/integration-api","/api/discord-oauth","/api/ai-studio","/api/advanced-keyboard","/api/physical-keys"};
+            string[] requiredRoutes={"/api/native-timer","/api/schema","/api/headset","/api/mouse","/api/keyboard","/api/keypad-live","/api/analog","/api/map","/api/mixer","/api/audio","/api/settings","/api/backup","/api/capabilities","/api/display","/api/integration-api","/api/discord-oauth","/api/ai-studio","/api/advanced-keyboard","/api/physical-keys"};
             if(requiredRoutes.Any(r=>!BrowserServer.IntegratedRoutes.Contains(r))||BrowserServer.IntegratedRoutes.Distinct().Count()!=BrowserServer.IntegratedRoutes.Length)throw new InvalidDataException("Integrated feature route is missing or duplicated");
             JsonFiles.Write(Path.Combine(directory,"integrated-route-tests.json"),new{Passed=true,HardwareIo=false,RequiredRoutes=requiredRoutes.Length,Routes=BrowserServer.IntegratedRoutes.Length});
-            TelemetryUpdateTests.Run(directory);MixerLabelsTests.Run(directory);ManagedSlotRemovalTests.Run(directory);BrowserServer.StudioCspTests(directory);InfoFeedTests.Run(directory);UserModules.Tests(directory);UserModuleDisplayTests.Run(directory);ThemeFiles.Tests(directory);BrowserServer.ManagedSlotTests(directory);AmdGpuMetrics.Tests(directory);
+            BulkAutoTests.Run(directory);TelemetryUpdateTests.Run(directory);MixerLabelsTests.Run(directory);ManagedSlotRemovalTests.Run(directory);BrowserServer.StudioCspTests(directory);InfoFeedTests.Run(directory);UserModules.Tests(directory);UserModuleDisplayTests.Run(directory);ThemeFiles.Tests(directory);BrowserServer.ManagedSlotTests(directory);AmdGpuMetrics.Tests(directory);
             CalendarConnections.Tests(directory);ICloudCalendar.Tests(directory);WeatherMore.Tests(directory);WeatherTests.Run(directory);CalendarDisplay.Tests(directory);
             LightingReload.Tests(directory);
             PhysicalKeyCodec.Tests(directory);

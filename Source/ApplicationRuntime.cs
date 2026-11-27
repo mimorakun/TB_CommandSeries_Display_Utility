@@ -18,6 +18,7 @@ namespace DeviceDesk {
         }
         public static int Run(string[] args) {
             try {
+                if(args.Length==2&&args[0]=="--fx-calculator-tests"){FxCalculatorWindow.Tests(args[1]);return 0;}
                 if(args.Length==1&&args[0]=="--telemetry-worker"){try{return TelemetryWorker.Run();}catch{return 2;}}
                 if(args.Length==2&&args[0]=="--language-tests"){WriteJson(args[1],LanguageFiles.Tests());return 0;}
                 if(args.Length==2&&args[0]=="--desktop-check"){DesktopWindow.Check(args[1]);return 0;}

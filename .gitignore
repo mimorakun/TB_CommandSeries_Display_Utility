@@ -1,0 +1,41 @@
+# Personal settings and browser profiles
+**/LocalState/
+**/EBWebView/
+**/window-data/
+**/module-runner-data/
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.key
+*.pem
+
+# Local working folders and generated output
+/work/
+/tmp/
+/output/
+/outputs/
+**/Build/
+**/build/
+**/bin/
+**/obj/
+.vs/
+.idea/
+node_modules/
+__pycache__/
+*.log
+*.dmp
+*.user
+*.suo
+Thumbs.db
+.DS_Store
+
+# Do not globally exclude DLL/BIN/ZIP: Source/vendor and third-party
+# may contain required build inputs and corresponding source archives.
+
+# Release attachments belong on GitHub Releases
+/release-assets/
+/DisplayDesk-*-windows-x64.zip
+/DisplayDesk-*-source.zip
+/SHA256SUMS.txt

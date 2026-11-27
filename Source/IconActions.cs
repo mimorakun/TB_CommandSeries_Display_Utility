@@ -4,7 +4,7 @@ namespace DeviceDesk {
  public sealed class IconBinding {int hostKey=-1;public int HostKey {get{return hostKey;}set{hostKey=value;}}public string Device {get;set;}public int Profile {get;set;}public int Page {get;set;}public int Slot {get;set;}public string Kind {get;set;}public string Keys {get;set;}public string Macro {get;set;}public string Program {get;set;}public string Arguments {get;set;}public string Record {get;set;}public string Trigger {get;set;}public string TargetApp {get;set;}public string TargetTitle {get;set;}public string TemplateId {get;set;}public string Text {get;set;}}
  public sealed class IconActionRequest {public string Action {get;set;}public string Device {get;set;}public IconBinding Binding {get;set;}public string Baseline {get;set;}public string KeyBaseline {get;set;}}
  internal sealed class IconActionState {public string Device {get;set;}public bool Active {get;set;}public bool Executing {get;set;}public string Error {get;set;}public string LastTouch {get;set;}public string LastAction {get;set;}public double? LastLatencyMs {get;set;}public string Limitation {get;set;}public IconBinding[] Bindings {get;set;}}
- internal sealed class IconTouch {internal long ReceivedTicks;internal CancellationToken Cancellation;internal int HostKey=-1;internal int Page,Slot;internal bool Pressed;}
+ internal sealed class IconTouch {internal long ReceivedTicks;internal CancellationToken Cancellation;internal int HostKey=-1;internal int Function=5;internal int Page,Slot;internal bool Pressed;}
  internal static class IconActionCodec {
   internal const string VendorTrigger="vendor-touch-v1";
   internal const string ImageActionLimitation="本体にキー設定を書き込むと画像が黒くなります。「アイコンを押したとき」に動作を登録し、常駐動作を開始してください。";
@@ -15,7 +15,7 @@ namespace DeviceDesk {
   internal static void ValidateTitle(string title){if((title??"").Length>200||(title??"").Any(char.IsControl))throw new InvalidDataException("対象ウィンドウ名は200文字以内、改行なしで入力してください。");}
   internal static IconTouch Decode(string device,byte[] b){if(b==null||(b.Length!=8&&!(device=="KB7"&&b.Length==12)))return null;
    if(device=="MC7"){if(b[0]!=0x10||b[1]!=0x33||b[3]!=5||b[4]!=3||b[5]!=1||b[6]>1||b[7]!=0)return null;int p=(b[2]>>4)-1,s=3-(b[2]&15);return p<0||p>2||s<0||s>3?null:new IconTouch{Page=p,Slot=s,Pressed=b[6]==1};}
-   if(device=="KB7"){if(b[0]!=0x33||b[1]<1||b[1]>3||b[2]>11||b[3]!=5||b[6]!=1||b[7]>1)return null;return new IconTouch{Page=b[1]-1,Slot=b[2],Pressed=b[7]==1};}return null;
+   if(device=="KB7"){if(b[0]!=0x33||b[1]<1||b[1]>3||b[2]>11||(b[3]!=5&&b[3]!=70)||b[6]!=1||b[7]>1)return null;return new IconTouch{Function=b[3],Page=b[1]-1,Slot=b[2],Pressed=b[7]==1};}return null;
   }
   internal static byte[] Record(DisplayResult s,int page,int slot){var b=Convert.FromBase64String(s.KeysRaw);int n=s.Device=="KB7"?16:11,o=s.Device=="KB7"?6+(page*12+slot)*16:page*54+9+(3-slot)*11;return b.Skip(o).Take(n).ToArray();}
   internal static bool IsCustom(DisplayResult s,int page,int slot){if(page<0||page>=s.Pages.Length||slot<0||slot>=s.Pages[page].Length||s.Pages[page][slot]!=DisplayTransaction.CustomWidget(s.Device))return false;byte[] b=Record(s,page,slot);return b[4]>=1&&b[4]<=20&&KnownRecord(b);}
@@ -28,6 +28,7 @@ namespace DeviceDesk {
   internal static void Validate(IconBinding b){if(b==null||!new[]{"KB7","MC7"}.Contains(b.Device)||b.Profile<0||b.Profile>4||b.Page<0||b.Page>2||b.Slot<0||b.Slot>=(b.Device=="KB7"?12:4)||!new[]{"none","key","hotkey","macro","program","text","reaction","api"}.Contains(b.Kind))throw new InvalidDataException("アイコン動作の指定が不正です。");if(b.Kind=="key"){if(string.IsNullOrWhiteSpace(b.Keys))throw new InvalidDataException("単一キーを指定してください。");KeyboardRecord(b.Keys);}ValidateTarget(b.TargetApp);ValidateTitle(b.TargetTitle);if(b.Kind!="none"&&(b.TemplateId??"").StartsWith("game-",StringComparison.Ordinal)&&string.IsNullOrWhiteSpace(b.TargetApp))throw new InvalidDataException("操作するゲームの.exeを選んでください。");if((b.TemplateId??"").Length>80||(b.TemplateId??"").Any(char.IsControl))throw new InvalidDataException("テンプレートの指定が不正です。");if(b.Kind!="none"&&(b.TemplateId??"").StartsWith("chat-",StringComparison.Ordinal)&&(string.IsNullOrWhiteSpace(b.TargetTitle)||string.IsNullOrWhiteSpace(b.TargetApp)))throw new InvalidDataException("Google Chatのテンプレートは対象アプリとウィンドウ名を指定してください。");if(b.Kind=="api")IntegrationApis.ValidateOperation(b.Text,b.Arguments);if(b.Kind=="reaction")MeetingReactions.Validate(b);if(b.Kind=="text")EmoteText.Validate(b.Text);if(b.Kind=="hotkey")Chord(b.Keys);if(b.Kind=="macro")MacroLines(b.Macro);if(b.Kind=="program"){if(string.IsNullOrEmpty(b.Program)||b.Program.Length>4096||!Path.IsPathRooted(b.Program)||Path.GetPathRoot(b.Program).Length!=3||b.Program.StartsWith(@"\\")||!string.Equals(Path.GetExtension(b.Program),".exe",StringComparison.OrdinalIgnoreCase)||!File.Exists(b.Program)||b.Program.Any(char.IsControl))throw new InvalidDataException("このPCの実在する.exeファイルのフルパスを指定してください。");if((b.Arguments??"").Length>4096||(b.Arguments??"").Any(char.IsControl))throw new InvalidDataException("起動引数が不正です。");}}
  }
  internal sealed class IconActions {
+  internal Func<string,bool> HasManagedTouch;internal Func<DisplayResult,int,int,Func<string>> PrepareManagedTouch;
   sealed class InputPipe {internal SafeFileHandle Handle;internal Thread Thread;internal int Length;}
   sealed class Listener {internal CancellationTokenSource Cancel=new CancellationTokenSource();internal List<InputPipe> Pipes=new List<InputPipe>();internal IDisposable Presence;internal Endpoint Control;internal string EndpointId;internal HashSet<int> Down=new HashSet<int>();internal Dictionary<int,DateTime> Last=new Dictionary<int,DateTime>();}
   readonly SemaphoreSlim operation;readonly object sync=new object();readonly Dictionary<string,Listener> listeners=new Dictionary<string,Listener>();readonly Dictionary<string,IconActionState> states=new Dictionary<string,IconActionState>();List<IconBinding> bindings=new List<IconBinding>();int executing;CancellationTokenSource executionCancel=new CancellationTokenSource();
@@ -62,7 +63,7 @@ namespace DeviceDesk {
   void Start(string device){
    if(device!="KB7"&&device!="MC7")throw new InvalidDataException(IconActionCodec.ImageActionLimitation);IconInput.RequireDesktop();
    if(Process.GetProcessesByName("Turtle Beach Swarm II").Length>0)throw new IOException("Swarm IIを終了してから開始してください。");
-   bool stale;lock(sync){stale=listeners.ContainsKey(device)&&!State(device).Active;}if(stale)Stop(device);lock(sync){if(listeners.ContainsKey(device))return;if(!bindings.Any(b=>b.Device==device&&b.Trigger==IconActionCodec.VendorTrigger))throw new IOException("動作を保存してから開始してください。以前の登録は保存し直す必要があります。");}
+   bool managedAvailable=HasManagedTouch!=null&&HasManagedTouch(device);bool stale;lock(sync){stale=listeners.ContainsKey(device)&&!State(device).Active;}if(stale)Stop(device);lock(sync){if(listeners.ContainsKey(device))return;if(!bindings.Any(b=>b.Device==device&&b.Trigger==IconActionCodec.VendorTrigger)&&!managedAvailable)throw new IOException("動作を保存してから開始してください。以前の登録は保存し直す必要があります。");}
    var scan=HidInventory.Scan();Endpoint control;Endpoint[] input;
    if(device=="KB7"){
     input=scan.Endpoints.Where(e=>e.Device==device&&(e.UsagePage=="FF01"&&e.InputBytes==8||e.UsagePage=="FF02"&&e.InputBytes==12)).ToArray();if(input.Length!=2)throw new IOException("KB7のタッチ通知口を確認できません。KB7を1台接続してください。");control=scan.Endpoints.Single(e=>e.Device==device&&e.UsagePage=="FF03"&&e.FeatureBytes==1044);
@@ -83,17 +84,20 @@ namespace DeviceDesk {
    finally{l.Cancel.Cancel();foreach(var p in l.Pipes)try{CancelIoEx(p.Handle,IntPtr.Zero);}catch(ObjectDisposedException){}ReleasePresence(l);lock(sync){Listener actual;if(listeners.TryGetValue(device,out actual)&&actual==l)State(device).Active=false;}pipe.Handle.Dispose();}
   }
   void Dispatch(string device,Listener l,IconTouch touch){try{
-   var token=touch.Cancellation;token.ThrowIfCancellationRequested();if(l.Cancel.IsCancellationRequested)return;if(!operation.Wait(0))throw new IOException("設定処理中のため今回の押下を見送りました。もう一度押してください。");IconBinding binding=null;
+   var token=touch.Cancellation;token.ThrowIfCancellationRequested();if(l.Cancel.IsCancellationRequested)return;if(!operation.Wait(0))throw new IOException("設定処理中のため今回の押下を見送りました。もう一度押してください。");IconBinding binding=null;Func<string> managedAction=null;
    try{
     if(Process.GetProcessesByName("Turtle Beach Swarm II").Length>0)throw new IOException("Swarm IIを終了してください。");
-    IconBinding[] candidates;lock(sync)candidates=bindings.Where(b=>b.Device==device&&b.Page==touch.Page&&b.Slot==touch.Slot&&b.Trigger==IconActionCodec.VendorTrigger).ToArray();
-    if(candidates.Length>0){
+    IconBinding[] candidates;lock(sync)candidates=bindings.Where(b=>touch.Function==5&&b.Device==device&&b.Page==touch.Page&&b.Slot==touch.Slot&&b.Trigger==IconActionCodec.VendorTrigger).ToArray();
+    bool managed=device=="KB7"&&HasManagedTouch!=null&&HasManagedTouch(device);
+    if(candidates.Length>0||managed){
      DisplayResult snapshot=null;
-     if(device=="KB7")using(var session=new KeyboardSession(l.Control)){int active=session.ActiveProfile();binding=candidates.SingleOrDefault(b=>b.Profile==active);if(binding!=null)snapshot=IconReadProtocol.Snapshot(session,l.Control,active);}
+     if(device=="KB7")using(var session=new KeyboardSession(l.Control)){int active=session.ActiveProfile();binding=candidates.SingleOrDefault(b=>b.Profile==active);if(binding!=null||managed)snapshot=IconReadProtocol.Snapshot(session,l.Control,active);}
      else using(var session=new DisplayConnection(new DisplayRequest{Device="MC7",Action="read",EndpointId=l.EndpointId})){int active=session.ActiveProfile();binding=candidates.SingleOrDefault(b=>b.Profile==active);if(binding!=null)snapshot=session.ReadTouchSnapshot(active,touch.Page);}
+     if(binding==null&&managed&&PrepareManagedTouch!=null)managedAction=PrepareManagedTouch(snapshot,touch.Page,touch.Slot);
      if(binding!=null&&!IconReadProtocol.Matches(binding,snapshot))throw new IOException("アイコンの設定が変わっています。動作を保存し直してください。");
     }
    }finally{operation.Release();}
+   if(managedAction!=null&&!l.Cancel.IsCancellationRequested){token.ThrowIfCancellationRequested();string result=managedAction();lock(sync){State(device).LastAction=DateTime.Now.ToString("HH:mm:ss")+" "+result;State(device).Error=null;}return;}
    if(binding==null||l.Cancel.IsCancellationRequested)return;IconActionCodec.Validate(binding);token.ThrowIfCancellationRequested();IconInput.RequireTarget(binding.TargetApp,binding.TargetTitle);
    string apiResult=null;if(binding.Kind=="api")apiResult=IntegrationApis.Invoke(binding.Text,binding.Arguments,token);
    else if(binding.Kind=="reaction")MeetingReactions.Execute(binding,token);

@@ -265,7 +265,15 @@
       "MixerDeviceNames.cs",
       "TelemetryDelta.cs",
       "TelemetryWorker.cs",
-      "TelemetryUpdateTests.cs"
+      "TelemetryUpdateTests.cs",
+      "FxConversion.cs",
+      "FxConversionTests.cs",
+      "NativeTimer.cs",
+      "NativeTimerTests.cs",
+      "NativeTimerSlots.cs",
+      "NativeTimerSlotsTests.cs",
+      "NativeClockRingTests.cs",
+      "BulkAutoTests.cs"
     ],
     "Resources": [
       {
@@ -301,7 +309,8 @@
       "ProtocolTests.cs",
       "BrowserUploadTests.cs",
       "ModuleWorkerHost.cs",
-      "ModuleWorkerHostTests.cs"
+      "ModuleWorkerHostTests.cs",
+      "FxCalculatorWindow.cs"
     ],
     "Resources": []
   }

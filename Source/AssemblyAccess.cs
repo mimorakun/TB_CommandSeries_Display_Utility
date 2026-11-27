@@ -1,5 +1,5 @@
-﻿using System.Runtime.CompilerServices;using System.Reflection;
-[assembly:AssemblyVersion("0.28.0.0")]
+using System.Runtime.CompilerServices;using System.Reflection;
+[assembly:AssemblyVersion("0.34.0.0")]
 [assembly:InternalsVisibleTo("DisplayDesk.Foundation")]
 [assembly:InternalsVisibleTo("DisplayDesk.Connections")]
 [assembly:InternalsVisibleTo("DisplayDesk.Sensors")]

@@ -1,0 +1,14 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'..'),fixture=fs.readFileSync(path.join(__dirname,'localized-panels.cjs'),'utf8').split('let code=')[0],ctx={require,__dirname,console,URLSearchParams};vm.createContext(ctx);vm.runInContext(fixture+';globalThis.fixtureScope=scope;',ctx);const scope=ctx.fixtureScope,calls=[];
+const config={Source:'fx',Query:'USD/JPY',FxTouchMode:'convert',EndpointId:'fixture',IntervalMinutes:60,Profile:0,Page:1,Slot:4,Slots:[4],Layout:'list',BackgroundColor:'#00007d',BackgroundOpacity:80,Auto:false};
+const status={Feeds:{fx:{Config:config,Items:[],FxRates:[{Slot:4,Pair:'USD/JPY',Rate:'150.25',Date:'2026-11-27'}]},stocks:{Config:{...config,Source:'stocks'}},news:{Config:{...config,Source:'news'}}}};
+scope.fetch=async(route,request)=>{const q=JSON.parse(request.body);calls.push({route,q});return {ok:true,status:200,json:async()=>({ok:true,data:route==='/api/icon-actions'?{Device:'KB7',Active:true}:status})};};
+let code=fs.readFileSync(path.join(root,'Web/app.js'),'utf8');code=code.replace('  boot();',`globalThis.__fxTest={state,ext,infoPanel,infoFxPanel,extensionAction,getDraft:()=>infoDraft};render=()=>{};`);vm.runInNewContext(code,scope);const t=scope.__fxTest;
+(async()=>{t.state.tab='screen';t.ext.infoFeeds=status;t.ext.actions.KB7={Active:false};let html=t.infoPanel();assert(html.includes('data-info-fx-mode'));assert(html.includes('data-action="info-fx-start"'));assert(html.includes('data-action="info-fx-convert"'));assert.equal(t.getDraft().FxTouchMode,'convert');assert.equal(calls.length,0,'Rendering never writes clipboard or starts a device');
+await t.extensionAction('info-fx-start',{});assert.equal(calls.at(-1).route,'/api/icon-actions');assert.equal(calls.at(-1).q.Action,'start');assert.equal(calls.at(-1).q.Device,'KB7');
+await t.extensionAction('info-fx-convert',{dataset:{slot:'4'}});assert.equal(calls.at(-1).q.Action,'fx-convert');assert.equal(calls.at(-1).q.Slot,4);assert.equal(calls.at(-1).route,'/api/info-feeds');
+await t.extensionAction('info-fx-copy',{dataset:{slot:'4'}});assert.equal(calls.at(-1).q.Action,'fx-copy');assert.equal(calls.filter(c=>c.q.Action==='save').length,0,'Copying does not silently save or update a tile');
+const fake={Config:config,FxRates:[{Slot:4,Pair:'<script>bad</script>',Rate:'1',Date:'fixture'}]};assert(!t.infoFxPanel(t.getDraft(),fake,false).includes('<script>'),'Escape rate metadata in UI');
+console.log(JSON.stringify({Passed:true,DefaultCopyAndConvert:true,ExplicitReceiverStart:true,CopyAndConverterRoutes:true,NoClipboardDuringRender:true,NoImplicitDeviceWrite:true,EscapedMetadata:true}));
+})().catch(e=>{console.error(e);process.exitCode=1;});
