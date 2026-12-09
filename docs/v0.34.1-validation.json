@@ -1,0 +1,12 @@
+{
+  "Passed": true,
+  "Version": "0.34.1",
+  "NativeReports": 61,
+  "DeviceSpecificIdle": true,
+  "NativeInputRegistration": true,
+  "CrossInputDoesNotDefer": true,
+  "KeyboardPayloadRead": false,
+  "MousePayloadRead": false,
+  "HardwareWritesDuringTests": 0,
+  "UiLanguages": 9
+}
