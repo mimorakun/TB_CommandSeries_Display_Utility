@@ -2910,6 +2910,9 @@
     "保存済みの設定を使って、選んだ機能をまとめて有効化・停止します。": "Activa o detén las funciones seleccionadas con su configuración guardada.",
     "自動更新は約1分後から再開します。同じ画像は再送せず、入力が落ち着いてから変更した枠だけ更新します。": "Las actualizaciones se reanudan tras un minuto aproximadamente. Se omiten imágenes idénticas y se actualizan casillas modificadas cuando no hay entradas.",
     "有効にすると、登録したキー・アプリ操作をタッチで実行できます。": "Al activarlo, tocar un icono ejecuta su acción de tecla o aplicación registrada.",
-    "未保存の編集内容や配置は変更しません。新しい権限の許可・管理者補助の起動・録画や通話の操作は行いません。": "Se conservan los cambios sin guardar y la distribución. No concede permisos nuevos, inicia asistentes de administrador ni controla grabaciones o llamadas."
+    "未保存の編集内容や配置は変更しません。新しい権限の許可・管理者補助の起動・録画や通話の操作は行いません。": "Se conservan los cambios sin guardar y la distribución. No concede permisos nuevos, inicia asistentes de administrador ni controla grabaciones o llamadas.",
+    "キー入力が5秒以上止まるのを待っています。マウス操作は待機条件に含めません。": "Esperando 5 segundos sin entrada del teclado. El ratón no retrasa esta actualización.",
+    "マウスの操作が5秒以上止まるのを待っています。キー入力は待機条件に含めません。": "Esperando 5 segundos sin actividad del ratón. El teclado no retrasa esta actualización.",
+    "キーボードの画面はキー入力、マウスの画面はマウス操作が5秒以上止まると、次の確認で更新します。": "Las pantallas del teclado esperan 5 segundos sin teclear; las del ratón, 5 segundos sin usar el ratón. Se actualizan en la siguiente comprobación."
   }
 }
